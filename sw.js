@@ -1,15 +1,16 @@
-const CACHE_NAME = 'moip-gateway-v3';
+const CACHE_NAME = 'moip-gateway-v4';
 const urlsToCache = [
   '/',
   '/index.html',
+  '/manifest.json',
   '/quality.html',
   '/404.html',
   '/images/portal_hero.jpg',
   '/images/eqai_card.jpg',
   '/images/peqrule_card.jpg',
   '/images/agent_card.jpg',
-  '/icons/icon-192.png',
-  '/icons/icon-512.png'
+  '/icons/moip-ai-192.png',
+  '/icons/moip-ai-512.png'
 ];
 
 // 설치 이벤트: 정적 자원 캐싱

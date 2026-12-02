@@ -1,6 +1,6 @@
 {
-  "name": "moip.ai.kr — AI Examination Quality Gateway",
-  "short_name": "moip.ai.kr",
+  "name": "MOIP with AI",
+  "short_name": "MOIP with AI",
   "description": "지능형 심사품질 서비스로 연결되는 AI 게이트웨이. EQ AI 센터, PEQ Rule Engine, Marie AI Control Center 안내.",
   "start_url": "/",
   "display": "standalone",
@@ -9,16 +9,16 @@
   "orientation": "any",
   "icons": [
     {
-      "src": "icons/icon-192.png",
+      "src": "icons/moip-ai-192.png",
       "sizes": "192x192",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "any"
     },
     {
-      "src": "icons/icon-512.png",
+      "src": "icons/moip-ai-512.png",
       "sizes": "512x512",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "any"
     }
   ]
 }
