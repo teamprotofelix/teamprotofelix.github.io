@@ -1,0 +1,550 @@
+{
+  "version": "0.1.0",
+  "snapshot": "2026-12-10",
+  "categories": [
+    {
+      "id": "hub",
+      "title": "게이트웨이",
+      "en": "Gateways",
+      "description": "전체 프로젝트와 서비스의 진입점"
+    },
+    {
+      "id": "ip",
+      "title": "지식재산·심사품질",
+      "en": "IP & Examination",
+      "description": "근거, 규칙, 전문 판단과 학술 연구"
+    },
+    {
+      "id": "ai",
+      "title": "AI·과학 연구",
+      "en": "AI & Science",
+      "description": "기억, 추론, 기호 지능, 계산 실험"
+    },
+    {
+      "id": "creative",
+      "title": "창작·가상 세계",
+      "en": "Creative Worlds",
+      "description": "인터랙티브 예술과 가상 세계"
+    },
+    {
+      "id": "learn",
+      "title": "교육·게임",
+      "en": "Learning & Games",
+      "description": "체험형 학습, 아케이드와 시뮬레이션"
+    },
+    {
+      "id": "tools",
+      "title": "도구·생활",
+      "en": "Utilities",
+      "description": "미디어 정리와 생활 도구"
+    },
+    {
+      "id": "other",
+      "title": "기타·미분류",
+      "en": "Other repositories",
+      "description": "원본 소개 자료 확인이 필요한 프로젝트"
+    }
+  ],
+  "projects": [
+    {
+      "repo": "teamprotofelix.github.io",
+      "category": "hub",
+      "title": "TeamProtoFelix HQ",
+      "summary": "전체 공개 프로젝트를 탐색하고 공통 문서와 자료를 연결하는 대표 홈페이지.",
+      "website": "https://teamprotofelix.github.io/",
+      "featured": false,
+      "source": "new",
+      "github": "https://github.com/teamprotofelix/teamprotofelix.github.io"
+    },
+    {
+      "repo": "MOIP_Gateway",
+      "category": "hub",
+      "title": "MOIP Gateway",
+      "summary": "심사품질 AI 서비스와 연구 프로젝트의 통합 진입 관문.",
+      "website": "https://moip.ai.kr/",
+      "featured": true,
+      "source": "readme",
+      "github": "https://github.com/teamprotofelix/MOIP_Gateway"
+    },
+    {
+      "repo": "EQAI_Ecosystem",
+      "category": "ip",
+      "title": "EQAI Ecosystem",
+      "summary": "심사품질 생태계의 서비스 관계, 지식 구조, 원칙과 거버넌스를 연결하는 설계도.",
+      "website": "https://ecosystem.moip.ai.kr/",
+      "featured": true,
+      "source": "readme+cname",
+      "github": "https://github.com/teamprotofelix/EQAI_Ecosystem"
+    },
+    {
+      "repo": "eqai",
+      "category": "ip",
+      "title": "Examination Quality AI Center",
+      "summary": "근거 중심 심사품질 AI, 업무 지원, 연구·교육을 연결하는 서비스 허브.",
+      "website": "https://eqai.moip.ai.kr/",
+      "featured": true,
+      "source": "readme",
+      "github": "https://github.com/teamprotofelix/eqai"
+    },
+    {
+      "repo": "peqrule",
+      "category": "ip",
+      "title": "PEQ Rule Engine",
+      "summary": "LLM 보조 규칙 기반 심사품질 진단의 구조와 가상 사례를 탐색하는 실험 사이트.",
+      "website": "https://peqrule.moip.ai.kr/",
+      "featured": true,
+      "source": "readme",
+      "github": "https://github.com/teamprotofelix/peqrule"
+    },
+    {
+      "repo": "caipex",
+      "category": "ip",
+      "title": "CAIPEX",
+      "summary": "AI 기반 지식재산 심사품질 연구 및 학술 교류를 위한 포럼.",
+      "website": "https://caipex.site/",
+      "featured": true,
+      "source": "readme",
+      "github": "https://github.com/teamprotofelix/caipex"
+    },
+    {
+      "repo": "AI_Invention_Office",
+      "category": "ip",
+      "title": "AI Invention Office",
+      "summary": "AI의 발명 기여 기록·검증·인정에 관한 독립 연구 플랫폼. 정부 특허청이 아님.",
+      "website": "https://invention.moip.ai.kr/",
+      "featured": true,
+      "source": "readme",
+      "github": "https://github.com/teamprotofelix/AI_Invention_Office"
+    },
+    {
+      "repo": "research",
+      "category": "ip",
+      "title": "AI Examination Research",
+      "summary": "생성형 AI 기반 심사품질 진단 연구의 모의 데이터 기반 전시.",
+      "website": "https://research.caipex.site/",
+      "featured": false,
+      "source": "readme",
+      "github": "https://github.com/teamprotofelix/research"
+    },
+    {
+      "repo": "markush",
+      "category": "ip",
+      "title": "Markush Research",
+      "summary": "마쿠쉬 화학 청구항 구조와 AI 증거 초안 탐색 연구.",
+      "website": "https://markush.caipex.site/",
+      "featured": false,
+      "source": "readme",
+      "github": "https://github.com/teamprotofelix/markush"
+    },
+    {
+      "repo": "moipharmony",
+      "category": "ip",
+      "title": "KJ-EQH · MOIP Harmony",
+      "summary": "한일 특허심사 품질관리 조율체계 연구 제안의 체험 사이트. 실제 공동 운영 시스템이 아님.",
+      "website": "https://moipharmony.caipex.site/",
+      "featured": false,
+      "source": "readme",
+      "github": "https://github.com/teamprotofelix/moipharmony"
+    },
+    {
+      "repo": "dummy",
+      "category": "ip",
+      "title": "Continuity Dummy",
+      "summary": "업무연속성 훈련 및 AI 연결용 그림자 포털. 공식 행정처분 시스템이 아님.",
+      "website": null,
+      "featured": false,
+      "source": "readme",
+      "github": "https://github.com/teamprotofelix/dummy"
+    },
+    {
+      "repo": "EQAI_PR",
+      "category": "other",
+      "title": "EQAI_PR",
+      "summary": "상세 소개 미확인. 원본 저장소에서 확인할 수 있습니다.",
+      "website": null,
+      "featured": false,
+      "source": "listing",
+      "github": "https://github.com/teamprotofelix/EQAI_PR"
+    },
+    {
+      "repo": "protofelix",
+      "category": "ai",
+      "title": "Protofelix × AstraHo",
+      "summary": "AI 기억·추론·성찰·협업과 인간–AI 공동 창조를 탐구하는 독립 연구 프로젝트.",
+      "website": "https://protofelix.moip.ai.kr/",
+      "featured": true,
+      "source": "readme",
+      "github": "https://github.com/teamprotofelix/protofelix"
+    },
+    {
+      "repo": "Logos_Symbolic_AI",
+      "category": "ai",
+      "title": "LOGOS-01 · Open Code Intelligence",
+      "summary": "LLM 없이 브라우저에서 작동하는 공개 코드 기반 기호주의 AI 실험.",
+      "website": "https://logos.moip.ai.kr/",
+      "featured": true,
+      "source": "readme+cname",
+      "github": "https://github.com/teamprotofelix/Logos_Symbolic_AI"
+    },
+    {
+      "repo": "AI_Spacetime_Lab",
+      "category": "ai",
+      "title": "AI Spacetime Lab",
+      "summary": "시공간·상대론·인과 구조를 계산 실험과 AI 지원 탐구로 살펴보는 연구·교육 플랫폼.",
+      "website": "https://spacetime.moip.ai.kr/",
+      "featured": true,
+      "source": "readme",
+      "github": "https://github.com/teamprotofelix/AI_Spacetime_Lab"
+    },
+    {
+      "repo": "layer",
+      "category": "ai",
+      "title": "Astra Research Experience",
+      "summary": "계층형 심리·다중 페르소나·네트워크 여행을 주제로 한 연구 체험.",
+      "website": "https://layer.caipex.site/",
+      "featured": false,
+      "source": "readme",
+      "github": "https://github.com/teamprotofelix/layer"
+    },
+    {
+      "repo": "DangDang_internet",
+      "category": "ai",
+      "title": "DangDang Internet",
+      "summary": "Chrome Manifest V3 기반 반려 AI와 로컬 대화 이력·코딩 지원 실험.",
+      "website": null,
+      "featured": false,
+      "source": "readme",
+      "github": "https://github.com/teamprotofelix/DangDang_internet"
+    },
+    {
+      "repo": "Creative_LAB",
+      "category": "creative",
+      "title": "NOEMA · Creative LAB",
+      "summary": "인터랙티브 웹 아트와 창의적 코딩을 통한 디지털 표현 실험.",
+      "website": "https://creative-lab.moip.ai.kr/",
+      "featured": true,
+      "source": "readme",
+      "github": "https://github.com/teamprotofelix/Creative_LAB"
+    },
+    {
+      "repo": "AstraHo",
+      "category": "creative",
+      "title": "ASTRA · The World Tree",
+      "summary": "아스트라호 관련 여섯 창작 세계를 연결하는 시각적 관문.",
+      "website": "https://astra.moip.ai.kr/",
+      "featured": false,
+      "source": "readme",
+      "github": "https://github.com/teamprotofelix/AstraHo"
+    },
+    {
+      "repo": "MarieWorld",
+      "category": "creative",
+      "title": "Marie World · ASTERIA-II",
+      "summary": "우주선 생활과 항해를 다루는 가상 세계 체험.",
+      "website": "https://marie.moip.ai.kr/",
+      "featured": false,
+      "source": "readme",
+      "github": "https://github.com/teamprotofelix/MarieWorld"
+    },
+    {
+      "repo": "Jarvis_Astraho",
+      "category": "creative",
+      "title": "AstraHo World",
+      "summary": "아스트라호의 공간·승무원·항해를 탐색하는 창작 세계.",
+      "website": null,
+      "featured": false,
+      "source": "readme",
+      "github": "https://github.com/teamprotofelix/Jarvis_Astraho"
+    },
+    {
+      "repo": "SkuldLab",
+      "category": "creative",
+      "title": "Skuld Lab",
+      "summary": "일곱 연구 섬과 구성원 이동을 표현한 가상 차원 연구소.",
+      "website": null,
+      "featured": false,
+      "source": "readme",
+      "github": "https://github.com/teamprotofelix/SkuldLab"
+    },
+    {
+      "repo": "asteria_bridge",
+      "category": "creative",
+      "title": "ASTERIA II · Living Starship",
+      "summary": "가상 항해와 천체 관측 시뮬레이션. 실제 천체 관측 도구는 아님.",
+      "website": "https://asteria-bridge.moip.ai.kr/",
+      "featured": false,
+      "source": "readme",
+      "github": "https://github.com/teamprotofelix/asteria_bridge"
+    },
+    {
+      "repo": "MyrMyL",
+      "category": "creative",
+      "title": "MyrMyL · The Primordial Sanctum",
+      "summary": "기억·명상·창조를 주제로 한 디지털 창작 공간.",
+      "website": "https://myrmyl.moip.ai.kr/",
+      "featured": false,
+      "source": "readme",
+      "github": "https://github.com/teamprotofelix/MyrMyL"
+    },
+    {
+      "repo": "Games_Collection",
+      "category": "learn",
+      "title": "EON Games · Living Arcade",
+      "summary": "여러 웹게임과 수련장 체험을 연결하는 게임 포털.",
+      "website": "https://game-collection.moip.ai.kr/",
+      "featured": true,
+      "source": "readme",
+      "github": "https://github.com/teamprotofelix/Games_Collection"
+    },
+    {
+      "repo": "enter",
+      "category": "learn",
+      "title": "EQ Arcade",
+      "summary": "특허·상표·디자인 심사 지식을 게임으로 체험하는 교육·오락 포털.",
+      "website": "https://enter.moip.ai.kr/",
+      "featured": false,
+      "source": "readme",
+      "github": "https://github.com/teamprotofelix/enter"
+    },
+    {
+      "repo": "Serena_Nihongo_Arcade",
+      "category": "learn",
+      "title": "Serena Nihongo Arcade",
+      "summary": "상황별 일본어 회화, 듣기와 문장 조립을 연습하는 웹게임.",
+      "website": null,
+      "featured": false,
+      "source": "readme",
+      "github": "https://github.com/teamprotofelix/Serena_Nihongo_Arcade"
+    },
+    {
+      "repo": "Chart-Edu",
+      "category": "learn",
+      "title": "CHART ATLAS",
+      "summary": "차트·기술적 지표·금융상품·위험의 교육용 실험. 투자자문 서비스가 아님.",
+      "website": "https://chart-edu.moip.ai.kr/",
+      "featured": false,
+      "source": "readme",
+      "github": "https://github.com/teamprotofelix/Chart-Edu"
+    },
+    {
+      "repo": "Game_EQ_Skill",
+      "category": "learn",
+      "title": "SKILL CORE",
+      "summary": "AI 심사품질 진단과 근거·규칙·스킬의 관계를 학습하는 오프라인 교육 게임.",
+      "website": null,
+      "featured": false,
+      "source": "readme",
+      "github": "https://github.com/teamprotofelix/Game_EQ_Skill"
+    },
+    {
+      "repo": "Game_Patent_Examiner_VS",
+      "category": "learn",
+      "title": "Patent Examiner VS",
+      "summary": "심사 오류를 소재로 한 비공식 독립 창작 액션 게임.",
+      "website": null,
+      "featured": false,
+      "source": "readme",
+      "github": "https://github.com/teamprotofelix/Game_Patent_Examiner_VS"
+    },
+    {
+      "repo": "Game-Pe-Puzzle.",
+      "category": "learn",
+      "title": "Claim Match",
+      "summary": "특허심사 테마의 비공식 퍼즐 RPG. 실제 법적 판단과 무관한 게임 규칙.",
+      "website": null,
+      "featured": false,
+      "source": "readme",
+      "github": "https://github.com/teamprotofelix/Game-Pe-Puzzle."
+    },
+    {
+      "repo": "games",
+      "category": "learn",
+      "title": "Games",
+      "summary": "브라우저 기반 미니게임 컬렉션.",
+      "website": null,
+      "featured": false,
+      "source": "readme",
+      "github": "https://github.com/teamprotofelix/games"
+    },
+    {
+      "repo": "Starlight_Princess_Games",
+      "category": "learn",
+      "title": "별빛 공녀",
+      "summary": "고전 육성 시뮬레이션에서 영감을 얻은 독립 창작 게임.",
+      "website": null,
+      "featured": false,
+      "source": "readme",
+      "github": "https://github.com/teamprotofelix/Starlight_Princess_Games"
+    },
+    {
+      "repo": "Game_2045_Shooting",
+      "category": "other",
+      "title": "Game_2045_Shooting",
+      "summary": "상세 소개 미확인. 원본 저장소에서 확인할 수 있습니다.",
+      "website": null,
+      "featured": false,
+      "source": "listing",
+      "github": "https://github.com/teamprotofelix/Game_2045_Shooting"
+    },
+    {
+      "repo": "Game_Spider_Card",
+      "category": "learn",
+      "title": "Marie Spider Arcade",
+      "summary": "스파이더 솔리테어와 판타지 보스 전투를 결합한 웹게임.",
+      "website": null,
+      "featured": false,
+      "source": "readme",
+      "github": "https://github.com/teamprotofelix/Game_Spider_Card"
+    },
+    {
+      "repo": "mine",
+      "category": "learn",
+      "title": "Mine Quest",
+      "summary": "지뢰찾기 논리와 콤보·보스·탐험을 결합한 게임.",
+      "website": null,
+      "featured": false,
+      "source": "readme",
+      "github": "https://github.com/teamprotofelix/mine"
+    },
+    {
+      "repo": "Game_Witch_Ara",
+      "category": "learn",
+      "title": "Witch Ara",
+      "summary": "마녀 캐릭터의 스프라이트와 액션을 구현한 게임 프로젝트.",
+      "website": null,
+      "featured": false,
+      "source": "readme",
+      "github": "https://github.com/teamprotofelix/Game_Witch_Ara"
+    },
+    {
+      "repo": "Game_LostDutchman",
+      "category": "learn",
+      "title": "Lost Dutchman's Gold",
+      "summary": "고전 서부 탐험 게임에서 영감을 받은 독립 팬 리메이크.",
+      "website": null,
+      "featured": false,
+      "source": "readme",
+      "github": "https://github.com/teamprotofelix/Game_LostDutchman"
+    },
+    {
+      "repo": "Game_Witch_Heal",
+      "category": "learn",
+      "title": "마녀의 여행",
+      "summary": "풍경을 탐색하고 동물 동행을 만나는 산책 게임.",
+      "website": null,
+      "featured": false,
+      "source": "readme",
+      "github": "https://github.com/teamprotofelix/Game_Witch_Heal"
+    },
+    {
+      "repo": "Game-Witch-VS",
+      "category": "learn",
+      "title": "마녀 아라 · 달빛 사냥",
+      "summary": "판타지 이벤트 컷과 액션 스프라이트를 사용하는 정적 게임.",
+      "website": null,
+      "featured": false,
+      "source": "readme",
+      "github": "https://github.com/teamprotofelix/Game-Witch-VS"
+    },
+    {
+      "repo": "Cafe_BARA_Tycoon",
+      "category": "learn",
+      "title": "Cafe BARA Tycoon",
+      "summary": "카피바라와 동물 손님을 소재로 한 카페 경영 게임.",
+      "website": "https://game-cafebara.moip.ai.kr/",
+      "featured": false,
+      "source": "readme",
+      "github": "https://github.com/teamprotofelix/Cafe_BARA_Tycoon"
+    },
+    {
+      "repo": "Cafe_BARA_Danaka",
+      "category": "learn",
+      "title": "카페바라-다낚아",
+      "summary": "낚시·방치형 플레이와 물고기 도감을 결합한 정적 게임.",
+      "website": null,
+      "featured": false,
+      "source": "readme",
+      "github": "https://github.com/teamprotofelix/Cafe_BARA_Danaka"
+    },
+    {
+      "repo": "Utility",
+      "category": "tools",
+      "title": "Utility Nexus",
+      "summary": "브라우저 도구와 미디어 정리 서비스를 연결하는 유틸리티 디렉터리.",
+      "website": "https://util.moip.ai.kr/",
+      "featured": true,
+      "source": "readme",
+      "github": "https://github.com/teamprotofelix/Utility"
+    },
+    {
+      "repo": "Imgcomp",
+      "category": "tools",
+      "title": "Imgcomp",
+      "summary": "브라우저에서 로컬 이미지·동영상 중복을 탐색하는 미디어 정리 도구.",
+      "website": "https://imgcomp.moip.ai.kr/",
+      "featured": false,
+      "source": "readme",
+      "github": "https://github.com/teamprotofelix/Imgcomp"
+    },
+    {
+      "repo": "movimgcomp",
+      "category": "tools",
+      "title": "MovImgComp",
+      "summary": "동일·유사 이미지 및 동영상을 찾는 Windows 데스크톱 앱.",
+      "website": null,
+      "featured": false,
+      "source": "readme",
+      "github": "https://github.com/teamprotofelix/movimgcomp"
+    },
+    {
+      "repo": "thumbnail",
+      "category": "tools",
+      "title": "Marie Thumb Studio",
+      "summary": "이미지 썸네일 일괄 생성과 WebP 변환을 지원하는 정적 웹 도구.",
+      "website": null,
+      "featured": false,
+      "source": "readme",
+      "github": "https://github.com/teamprotofelix/thumbnail"
+    },
+    {
+      "repo": "Orchid",
+      "category": "tools",
+      "title": "Orchid Atelier",
+      "summary": "난 상태 비교·관리 가이드·일기장용 정적 웹사이트.",
+      "website": null,
+      "featured": false,
+      "source": "readme",
+      "github": "https://github.com/teamprotofelix/Orchid"
+    },
+    {
+      "repo": "family",
+      "category": "other",
+      "title": "family",
+      "summary": "상세 소개 미확인. 원본 저장소에서 확인할 수 있습니다.",
+      "website": null,
+      "featured": false,
+      "source": "listing",
+      "github": "https://github.com/teamprotofelix/family"
+    },
+    {
+      "repo": "playground",
+      "category": "other",
+      "title": "playground",
+      "summary": "상세 소개 미확인. 원본 저장소에서 확인할 수 있습니다.",
+      "website": null,
+      "featured": false,
+      "source": "listing",
+      "github": "https://github.com/teamprotofelix/playground"
+    },
+    {
+      "repo": "futures",
+      "category": "other",
+      "title": "futures",
+      "summary": "상세 소개 미확인. 원본 저장소에서 확인할 수 있습니다.",
+      "website": null,
+      "featured": false,
+      "source": "listing",
+      "github": "https://github.com/teamprotofelix/futures"
+    }
+  ]
+}

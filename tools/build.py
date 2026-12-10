@@ -1,0 +1,75 @@
+"""Build the public HQ website from a reviewed, offline catalog. Python 3.10+ only."""
+from pathlib import Path
+from html import escape
+from urllib.parse import urlsplit
+import csv, json, shutil, re, io
+ROOT=Path(__file__).resolve().parents[1]; SITE=ROOT/'site'; DIST=ROOT/'dist'; OWNER='teamprotofelix'; BASE='https://github.com/teamprotofelix/teamprotofelix.github.io/blob/main/'
+def e(x):return escape(str(x),quote=True)
+def load():
+    d=json.loads((ROOT/'data/catalog.json').read_text(encoding='utf-8')); cats=d['categories']; ps=d['projects']
+    assert re.fullmatch(r'\d+\.\d+\.\d+',d['version']) and re.fullmatch(r'\d{4}-\d{2}-\d{2}',d['snapshot'])
+    assert d['version']==(ROOT/'VERSION').read_text().strip(), 'Version mismatch'
+    ids={c['id'] for c in cats}; assert len(ids)==len(cats) and ids
+    for c in cats:
+        assert re.fullmatch(r'[a-z]+',c['id']) and all(c[k].strip() for k in ['title','en','description'])
+        assert (SITE/'assets'/f"{c['id']}.webp").is_file()
+    seen=set()
+    for p in ps:
+        n=p['repo']; assert re.fullmatch(r'[A-Za-z0-9_.-]+',n) and n not in ('.','..') and n.casefold() not in seen;seen.add(n.casefold())
+        assert p['category'] in ids and p['title'].strip() and p['summary'].strip() and type(p['featured']) is bool
+        assert p['github']==f'https://github.com/{OWNER}/{n}'
+        assert p['source'] in {'readme','readme+cname','listing','new'}
+        if p['source']=='listing':assert not p['website'] and not p['featured'] and p['category']=='other'
+        if p['website']:
+            u=urlsplit(p['website']);assert u.scheme=='https' and u.hostname and not u.username and not u.password and not u.fragment
+        assert isinstance(p['website'],(str,type(None)))
+    return d
+
+def link(p):
+    w=f'<a href="{e(p["website"])}" target="_blank" rel="noopener noreferrer">웹사이트 ↗</a>' if p['website'] else ''
+    return f'<div class="links">{w}<a href="{e(p["github"])}" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>'
+
+def resources():
+    return [ ('01 / VISION','비전과 운영 원칙','독립 프로젝트, 근거 기반 연구와 책임 있는 공개의 원칙.','docs/VISION.md'),('02 / ARCHITECTURE','프로젝트 구조','HQ, MOIP Gateway, EQAI Ecosystem의 역할과 경계.','docs/ARCHITECTURE.md'),('03 / OPERATIONS','운영·배포 매뉴얼','GitHub Pages, Actions, 브랜치 보호, 도메인 전환.','docs/OPERATIONS.md'),('04 / ROADMAP','발전 로드맵','지식 축적, 분류 관리, 프로젝트의 성장 계획.','docs/ROADMAP.md'),('05 / DATA','공개 프로젝트 카탈로그','편집 가능한 JSON 및 문서형 카탈로그.','resources/PROJECTS.md'),('06 / DOWNLOAD','CSV 다운로드','공개 저장소의 이름, 분류, 소개, 확인된 링크.','catalog.csv') ]
+
+def render(d):
+    cats=d['categories'];ps=d['projects']; by={x['id']:x for x in cats}
+    counts={c['id']:sum(p['category']==c['id'] for p in ps) for c in cats}
+    domains=''.join(f'<a class="domain-card" href="#catalog" data-domain="{e(c["id"])}"><img loading="lazy" src="assets/{e(c["id"])}.webp" alt="" width="1600" height="900"><div class="domain-content"><div class="domain-line"><strong>{e(c["title"])}</strong><span class="count">{counts[c["id"]]:02}</span></div><small>{e(c["en"])}</small><p>{e(c["description"])}</p></div></a>' for c in cats)
+    featured=''.join(f'<article class="feature"><div class="feature-art"><img src="assets/{e(p["category"])}.webp" alt="" width="1600" height="900" loading="lazy"><span>{e(by[p["category"]]["en"])}</span></div><div class="feature-body"><h3>{e(p["title"])}</h3><p>{e(p["summary"])}</p>{link(p)}</div></article>' for p in ps if p['featured'])
+    directory=''.join(f'<article class="project" data-category="{e(p["category"])}"><span class="tag">{e(by[p["category"]]["title"])}</span><h3>{e(p["title"])}</h3><div class="repo">{e(p["repo"])}</div><p>{e(p["summary"])}</p>{link(p)}</article>' for p in ps)
+    filters='<button type="button" data-filter="all" aria-pressed="true">전체 '+str(len(ps))+'</button>'+''.join(f'<button type="button" data-filter="{e(c["id"])}" aria-pressed="false">{e(c["title"])} {counts[c["id"]]}</button>' for c in cats)
+    res=''.join(f'<a class="resource" href="{e(BASE+path if path.endswith(".md") else path)}"'+(' target="_blank" rel="noopener noreferrer"' if path.endswith('.md') else ' download')+f'><small>{e(k)}</small><h3>{e(title)}</h3><p>{e(desc)}</p><span>자료 열기 ↗</span></a>' for k,title,desc,path in resources())
+    replacements={'COUNT':len(ps),'DOMAINS':len(cats),'LINKS':sum(bool(p['website']) and p['source']!='new' for p in ps),'VERSION':d['version'],'SNAPSHOT':d['snapshot'],'DOMAIN_CARDS':domains,'FEATURED':featured,'FILTERS':filters,'DIRECTORY':directory,'RESOURCES':res}
+    html=(SITE/'index.template.html').read_text(encoding='utf-8')
+    for k,v in replacements.items():html=html.replace('@@'+k+'@@',str(v))
+    assert not re.search(r'@@[A-Z_]+@@',html)
+    return html
+
+def markdown(d):
+    lines=['# 공개 프로젝트 카탈로그','',f'공개 저장소 스냅샷: **{d["snapshot"]}** · 총 **{len(d["projects"])}개**.','', '분류와 요약은 HQ의 편집 관점입니다. 원본 README 및 CNAME은 각 저장소에서 확인할 수 있습니다. `listing`은 상세 소개 미확인, `new`는 이번 HQ 신규 기획입니다. 링크는 실시간 운영 상태가 아닙니다.','']
+    for c in d['categories']:
+        lines += [f'## {c["title"]} · {c["en"]}','','| 저장소 | 소개 | 웹사이트 | 근거 |','| --- | --- | --- | --- |']
+        for p in d['projects']:
+            if p['category']!=c['id']:continue
+            website=f'[웹사이트]({p["website"]})' if p['website'] else '—'
+            lines.append(f'| [{p["repo"]}]({p["github"]}) | {p["summary"].replace("|","/")} | {website} | {p["source"]} |')
+        lines.append('')
+    return '\n'.join(lines)+'\n'
+def build():
+    d=load(); html=render(d); md=markdown(d)
+    assert (ROOT/'resources/PROJECTS.md').read_text(encoding='utf-8').replace('\r\n','\n')==md,'Run python tools/build.py --update-catalog and commit resources/PROJECTS.md'
+    for _,_,_,p in resources():
+        if p.endswith('.md'):assert (ROOT/p).is_file(),p
+    if DIST.exists():shutil.rmtree(DIST)
+    DIST.mkdir();shutil.copytree(SITE/'assets',DIST/'assets')
+    (DIST/'index.html').write_text(html,encoding='utf-8');shutil.copyfile(SITE/'404.html',DIST/'404.html')
+    (DIST/'.nojekyll').touch();(DIST/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: https://teamprotofelix.github.io/sitemap.xml\n');(DIST/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://teamprotofelix.github.io/</loc></url></urlset>')
+    shutil.copyfile(ROOT/'data/catalog.json',DIST/'catalog.json')
+    with (DIST/'catalog.csv').open('w',encoding='utf-8-sig',newline='') as f:
+        fields=['repo','category','title','summary','website','github','source'];w=csv.DictWriter(f,fieldnames=fields,extrasaction='ignore');w.writeheader();w.writerows(d['projects'])
+    print(f'Build OK: {len(d["projects"])} repositories; {sum(p["featured"] for p in d["projects"])} featured; {len(list(DIST.rglob("*.webp")))} WebP assets')
+if __name__=='__main__':
+    import sys
+    if '--update-catalog' in sys.argv:(ROOT/'resources/PROJECTS.md').write_text(markdown(load()),encoding='utf-8')
+    build()

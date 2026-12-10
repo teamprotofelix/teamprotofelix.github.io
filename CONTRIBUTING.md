@@ -1,0 +1,3 @@
+# Contributing
+
+Use a branch and a pull request for changes after the initial upload. Keep the scope focused and document the motivation, affected sources, and validation results. Do not add private project metadata, credentials, personal information, or unpublished examination materials. If adding a public repository, confirm visibility and the primary source, use its exact GitHub name, and leave unknown website URLs null. Update `data/catalog.json`, run `python tools/build.py --update-catalog`, and commit `resources/PROJECTS.md` along with the catalog. Run the documented tests. Describe what was not tested. Maintain project-specific licenses and do not claim official affiliation or service availability without evidence.
