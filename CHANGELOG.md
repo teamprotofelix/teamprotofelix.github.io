@@ -1,5 +1,13 @@
 # Changelog
 
+## v0.7.0 · Evolution Observatory (PR candidate) · 2026-12-11
+
+- Add three reviewed documentary research paths with six phases and explicit proposed/documented/limitation states.
+- Add a public historical change and gap log, three-language UI, search, status filtering and offline JSON export.
+- Preserve catalog, questions, evidence and graph identities; only update catalog release version.
+- Add validation and regression tests; explicitly check frontier.js and evolution.js syntax in CI.
+- No measured results, external runtime data, automatic publication or production deployment claimed.
+
 ## v0.6.0 · Global Frontier (PR candidate) · 2026-12-11
 
 - Generate Korean, English and Japanese static pages with native-language selection, remembered preference, localized metadata and shared anchors.

@@ -3,7 +3,7 @@ from pathlib import Path
 from html import escape
 from urllib.parse import urlsplit
 import csv, json, shutil, re, io, hashlib
-import research, knowledge, constellation, check_public, frontier
+import research, knowledge, constellation, check_public, frontier, observatory
 ROOT=Path(__file__).resolve().parents[1]; SITE=ROOT/'site'; DIST=ROOT/'dist'; OWNER='teamprotofelix'; BASE='https://github.com/teamprotofelix/teamprotofelix.github.io/blob/main/'
 def e(x):return escape(str(x),quote=True)
 def load():
@@ -26,6 +26,7 @@ def load():
         assert isinstance(p['website'],(str,type(None)))
     rd,rq=research.load(d); _,ev=knowledge.load(d,rd,rq)
     constellation.validate(d,rd,rq,ev)
+    observatory.load(d,rq,ev)
     check_public.validate(json.loads((ROOT/'data/link_snapshot.json').read_text(encoding='utf-8')),d)
     return d
 
@@ -96,10 +97,13 @@ def build():
     if DIST.exists():shutil.rmtree(DIST)
     DIST.mkdir();shutil.copytree(SITE/'assets',DIST/'assets')
     translations=frontier.load()
-    rd,_=research.load(d)
+    rd,rq=research.load(d)
+    _,ev=knowledge.load(d,rd,rq)
+    evolution=observatory.load(d,rq,ev)
+    shutil.copyfile(ROOT/'data/evolution.json',DIST/'assets/evolution.json')
     search=frontier.search_indexes(d,rd,knowledge.read('resources.json'),knowledge.read('evidence.json'),translations)
     for lang,path in frontier.LANGS.items():
-        (DIST/path).write_text(frontier.render(html,lang,translations,search),encoding='utf-8')
+        (DIST/path).write_text(observatory.render_page(frontier.render(html,lang,translations,search),lang,evolution,ev),encoding='utf-8')
     shutil.copyfile(SITE/'404.html',DIST/'404.html')
     (DIST/'.nojekyll').touch();(DIST/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: https://teamprotofelix.github.io/sitemap.xml\n');(DIST/'sitemap.xml').write_text(frontier.sitemap(),encoding='utf-8')
     for name in ('catalog.json','domains.json','questions.json','resources.json','evidence.json'): shutil.copyfile(ROOT/'data'/name,DIST/name)

@@ -1,0 +1,254 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-11",
+  "tracks": [
+    {
+      "id": "symbolic-trace",
+      "project": "Logos_Symbolic_AI",
+      "question": "inspectable-intelligence",
+      "evidence": "ev-logos",
+      "recorded_at": "2026-12-11",
+      "title": {
+        "ko": "검토 가능한 기호 지능",
+        "en": "Inspectable symbolic intelligence",
+        "ja": "検証可能な記号知能"
+      },
+      "visibility": "public",
+      "review_status": "approved",
+      "stages": [
+        {
+          "phase": "question",
+          "status": "proposed",
+          "text": {
+            "ko": "규칙 기반 응답에서 결론까지의 경로를 사람이 검토할 수 있을까?",
+            "en": "Can people inspect the rule-based path to a conclusion?",
+            "ja": "規則ベースの応答から結論までの経路を人が検証できるか。"
+          }
+        },
+        {
+          "phase": "hypothesis",
+          "status": "proposed",
+          "text": {
+            "ko": "규칙 ID와 입력·중간 판단을 함께 보존하면 오류 위치를 찾기 쉬워질 수 있다.",
+            "en": "Preserving rule IDs, inputs and intermediate decisions may make errors easier to locate.",
+            "ja": "規則ID、入力、中間判断を保存すれば、誤りの箇所を特定しやすくなる可能性がある。"
+          }
+        },
+        {
+          "phase": "experiment",
+          "status": "proposed",
+          "text": {
+            "ko": "고정 버전에서 정상·부정·복합문을 포함한 합성 입력과 기대 경로를 사전 등록하고 실제 출력과 비교하는 실험을 제안한다.",
+            "en": "Propose preregistering synthetic normal, negative and compound inputs with expected traces, then comparing outputs at a pinned version.",
+            "ja": "固定版で通常文・否定文・複文の合成入力と期待経路を事前登録し、実際の出力と比較する実験を提案する。"
+          }
+        },
+        {
+          "phase": "evidence",
+          "status": "documented",
+          "text": {
+            "ko": "기존 고정 README 기록은 브라우저 기반 기호주의 AI와 PR을 통한 지식·알고리즘 갱신 설계를 설명한다. 이는 앞선 제안 실험의 결과가 아니다.",
+            "en": "The pinned README record describes browser-based symbolic AI and PR-based knowledge and algorithm updates. It is not a result of the proposed experiment.",
+            "ja": "既存の固定README記録はブラウザー型記号AIとPRによる知識・アルゴリズム更新設計を説明する。提案実験の結果ではない。"
+          }
+        },
+        {
+          "phase": "reflection",
+          "status": "limitation",
+          "text": {
+            "ko": "문서만으로 추론 정확도, 범용지능 또는 AI 의식을 입증할 수 없다. 오류율과 경로 검토 결과는 미등록 상태다.",
+            "en": "Documentation alone does not establish reasoning accuracy, general intelligence or AI consciousness. Error rates and trace-review results are not registered.",
+            "ja": "文書のみでは推論精度、汎用知能、AIの意識は立証できない。誤り率と経路検証結果は未登録である。"
+          }
+        },
+        {
+          "phase": "evolution",
+          "status": "proposed",
+          "text": {
+            "ko": "실험 입력·기대 결과·실행 커밋·불일치 사례를 공개 검토한 뒤 새 근거 기록을 제안한다.",
+            "en": "Review inputs, expected outputs, execution commit and mismatches before proposing a new evidence record.",
+            "ja": "実験入力、期待結果、実行コミット、不一致事例を公開検討してから新たな根拠記録を提案する。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "spacetime-model",
+      "project": "AI_Spacetime_Lab",
+      "question": "causal-universe",
+      "evidence": "ev-spacetime",
+      "recorded_at": "2026-12-11",
+      "title": {
+        "ko": "시공간 모델과 인과성",
+        "en": "Spacetime models and causality",
+        "ja": "時空モデルと因果性"
+      },
+      "visibility": "public",
+      "review_status": "approved",
+      "stages": [
+        {
+          "phase": "question",
+          "status": "proposed",
+          "text": {
+            "ko": "단순 계산 모델의 시공간 유사 거동을 어떤 기준으로 구분할 수 있을까?",
+            "en": "What criteria distinguish spacetime-like behavior in simple computational models?",
+            "ja": "単純な計算モデルの時空に似た挙動をどの基準で区別できるか。"
+          }
+        },
+        {
+          "phase": "hypothesis",
+          "status": "proposed",
+          "text": {
+            "ko": "명시한 모델 조건에서만 반복되는 구조가 있다면 대조 조건과 비교할 수 있다.",
+            "en": "If structures recur only under stated model conditions, they can be compared with controls.",
+            "ja": "明示したモデル条件でのみ構造が再現するなら、対照条件と比較できる。"
+          }
+        },
+        {
+          "phase": "experiment",
+          "status": "proposed",
+          "text": {
+            "ko": "초기값·난수 시드·파라미터·대조 모델·판정 지표를 고정한 계산 실험과 민감도 분석을 제안한다.",
+            "en": "Propose computational experiments and sensitivity analysis with fixed initial conditions, seeds, parameters, controls and metrics.",
+            "ja": "初期値、乱数シード、パラメータ、対照モデル、評価指標を固定した計算実験と感度分析を提案する。"
+          }
+        },
+        {
+          "phase": "evidence",
+          "status": "documented",
+          "text": {
+            "ko": "고정 README 기록은 상대론·우주론·인과성과 GENESIS-C의 탐구 방향을 소개한다. 정량 결과가 등록된 것은 아니다.",
+            "en": "The pinned README describes relativity, cosmology, causality and the GENESIS-C research direction. No quantitative outcome is registered here.",
+            "ja": "固定README記録は相対論、宇宙論、因果性、GENESIS-Cの研究方向を紹介する。定量結果は登録されていない。"
+          }
+        },
+        {
+          "phase": "reflection",
+          "status": "limitation",
+          "text": {
+            "ko": "모델에서의 유사 거동은 실제 물리 법칙의 발견과 다르다. 수렴성·대조 실험·외부 검증이 필요하다.",
+            "en": "Analogous model behavior is not a discovery of physical law. Convergence, controls and external verification are needed.",
+            "ja": "モデルの類似挙動は現実の物理法則の発見とは異なる。収束性、対照実験、外部検証が必要である。"
+          }
+        },
+        {
+          "phase": "evolution",
+          "status": "proposed",
+          "text": {
+            "ko": "재현 가능한 실행 자료와 실패 조건을 모아 검토한 뒤 다음 가설을 수정한다.",
+            "en": "Collect reproducible run artifacts and failure conditions, review them and revise the next hypothesis.",
+            "ja": "再現可能な実行資料と失敗条件を集めて検討し、次の仮説を修正する。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "federated-continuity",
+      "project": "EQAI_Ecosystem",
+      "question": "continuity",
+      "evidence": "ev-ecosystem",
+      "recorded_at": "2026-12-11",
+      "title": {
+        "ko": "연합형 연구 생태계",
+        "en": "Federated research ecosystem",
+        "ja": "連合型研究エコシステム"
+      },
+      "visibility": "public",
+      "review_status": "approved",
+      "stages": [
+        {
+          "phase": "question",
+          "status": "proposed",
+          "text": {
+            "ko": "독립 서비스의 연구 맥락과 근거를 공통 메타데이터로 연결할 수 있을까?",
+            "en": "Can common metadata connect research context and evidence across independent services?",
+            "ja": "独立サービスの研究文脈と根拠を共通メタデータで接続できるか。"
+          }
+        },
+        {
+          "phase": "hypothesis",
+          "status": "proposed",
+          "text": {
+            "ko": "공통 ID·출처·역할을 명시하면 연결의 의미와 책임 범위를 추적하기 쉬워질 수 있다.",
+            "en": "Explicit shared IDs, provenance and roles may make relationships and responsibilities easier to trace.",
+            "ja": "共通ID、出典、役割を明示すれば、関係と責任範囲を追跡しやすくなる可能性がある。"
+          }
+        },
+        {
+          "phase": "experiment",
+          "status": "proposed",
+          "text": {
+            "ko": "합성 서비스 목록으로 누락 ID·중복·잘못된 관계·단절된 링크를 넣고 검증 결과를 기록하는 실험을 제안한다.",
+            "en": "Propose testing a synthetic service catalog with missing IDs, duplicates, invalid relations and broken links, recording validation outcomes.",
+            "ja": "合成サービス一覧に欠落ID、重複、不正関係、切断リンクを含め、検証結果を記録する実験を提案する。"
+          }
+        },
+        {
+          "phase": "evidence",
+          "status": "documented",
+          "text": {
+            "ko": "고정 README 기록은 독립 서비스·지식·연구·인간 감독을 연결하는 문서 및 메타데이터 설계도를 설명한다.",
+            "en": "The pinned README describes a documentary and metadata blueprint connecting independent services, knowledge, research and human oversight.",
+            "ja": "固定README記録は独立サービス、知識、研究、人の監督を接続する文書・メタデータ設計図を説明する。"
+          }
+        },
+        {
+          "phase": "reflection",
+          "status": "limitation",
+          "text": {
+            "ko": "문서상 연합 구조는 실제 시스템 통합, 공식 권한 또는 가용성 측정 결과가 아니다.",
+            "en": "A documented federated design is not proof of deployed integration, official authority or measured availability.",
+            "ja": "文書上の連合設計は実システム統合、公式権限、可用性測定の証拠ではない。"
+          }
+        },
+        {
+          "phase": "evolution",
+          "status": "proposed",
+          "text": {
+            "ko": "검증 가능한 스키마와 실패 사례를 축적하고 사람이 승인한 변경 이력으로 연결한다.",
+            "en": "Accumulate verifiable schemas and failure cases, linking them to human-approved change history.",
+            "ja": "検証可能なスキーマと失敗事例を蓄積し、人が承認した変更履歴に接続する。"
+          }
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "frontier-history",
+      "status": "documented",
+      "title": {
+        "ko": "v0.6.0 다국어 연구 본부",
+        "en": "v0.6.0 multilingual HQ",
+        "ja": "v0.6.0 多言語研究本部"
+      },
+      "text": {
+        "ko": "변경 기록에는 한국어·영어·일본어 정적 페이지, 다국어 검색과 오프라인 캐시 확장이 명시되어 있다. 운영 브라우저의 현재 상태는 별도 확인 대상이다.",
+        "en": "The changelog records three static language pages, multilingual search and expanded offline caching. Current production browser behavior needs separate verification.",
+        "ja": "変更履歴には3言語の静的ページ、多言語検索、オフラインキャッシュ拡張が記録されている。現在の本番ブラウザー動作は別途確認が必要である。"
+      },
+      "source_path": "CHANGELOG.md",
+      "recorded_at": "2026-12-11",
+      "visibility": "public",
+      "review_status": "approved"
+    },
+    {
+      "id": "frontier-syntax-gap",
+      "status": "limitation",
+      "title": {
+        "ko": "명시적 문법 검사 누락",
+        "en": "Explicit syntax-check gap",
+        "ja": "明示的な構文検査の欠落"
+      },
+      "text": {
+        "ko": "v0.6.0 main의 CI에는 frontier.js의 개별 node --check 명령이 없다. 기존 Node 테스트와 구분되는 검토 범위의 누락이며 실패한 CI 또는 운영 장애라는 뜻은 아니다. v0.7.0에서 명시적 검사를 추가한다.",
+        "en": "The v0.6.0 main workflow omits a standalone node --check for frontier.js. This is a review-coverage gap, not a failed CI run or production outage. v0.7.0 adds the explicit check.",
+        "ja": "v0.6.0 mainのCIにはfrontier.jsの個別node --checkがない。検査範囲の欠落であり、CI失敗や本番障害を意味しない。v0.7.0で明示的な検査を追加する。"
+      },
+      "source_path": ".github/workflows/pages.yml",
+      "recorded_at": "2026-12-11",
+      "visibility": "public",
+      "review_status": "approved"
+    }
+  ]
+}

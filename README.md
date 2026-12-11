@@ -5,7 +5,11 @@
 <p align="center"><a href="https://teamprotofelix.github.io/">Visit HQ</a> · <a href="resources/PROJECTS.md">Project Directory</a> · <a href="resources/KNOWLEDGE_INDEX.md">Evidence Registry</a> · <a href="docs/VISION.md">Vision & Principles</a> · <a href="docs/CHARTER.md">Charter</a> · <a href="docs/RESEARCH_METHOD.md">Inquiry Loop</a> · <a href="docs/OPERATIONS.md">Operations</a></p>
 <p align="center"><img src="site/assets/hero.webp" width="800" alt="Original abstract constellation artwork"></p>
 
-[![Pages](https://github.com/teamprotofelix/teamprotofelix.github.io/actions/workflows/pages.yml/badge.svg)](https://github.com/teamprotofelix/teamprotofelix.github.io/actions/workflows/pages.yml) ![Version](https://img.shields.io/badge/version-0.6.0-blue)
+[![Pages](https://github.com/teamprotofelix/teamprotofelix.github.io/actions/workflows/pages.yml/badge.svg)](https://github.com/teamprotofelix/teamprotofelix.github.io/actions/workflows/pages.yml) ![Version](https://img.shields.io/badge/version-0.7.0-blue)
+
+## Evolution Observatory / 연구 진화 관측소
+
+v0.7.0은 질문 → 가설 → 실험 제안 → 문서 근거 → 성찰 → 진화의 연구 기록을 한·영·일로 공개합니다. 기존 기록과 ID를 유지하며 확인되지 않은 측정 결과는 등록하지 않습니다. [연구 기록 정책](docs/EVOLUTION_OBSERVATORY.md).
 
 ## Global Frontier / 다국어 홈페이지
 
