@@ -1,5 +1,5 @@
 {
-  "version": "0.2.0",
+  "version": "0.3.0",
   "snapshot": "2026-12-10",
   "categories": [
     {
@@ -54,7 +54,21 @@
       "website": "https://teamprotofelix.github.io/",
       "featured": false,
       "source": "new",
-      "github": "https://github.com/teamprotofelix/teamprotofelix.github.io"
+      "github": "https://github.com/teamprotofelix/teamprotofelix.github.io",
+      "domains": [
+        "intelligence",
+        "engineering"
+      ],
+      "methods": [
+        "workflow",
+        "engineering"
+      ],
+      "stage": "PROTOTYPE",
+      "evidence_refs": [],
+      "source_refs": [
+        "https://github.com/teamprotofelix/teamprotofelix.github.io"
+      ],
+      "reviewed_at": "2026-12-11"
     },
     {
       "repo": "MOIP_Gateway",
@@ -64,7 +78,22 @@
       "website": "https://moip.ai.kr/",
       "featured": true,
       "source": "readme",
-      "github": "https://github.com/teamprotofelix/MOIP_Gateway"
+      "github": "https://github.com/teamprotofelix/MOIP_Gateway",
+      "domains": [
+        "ip-law",
+        "governance",
+        "engineering"
+      ],
+      "methods": [
+        "workflow",
+        "engineering"
+      ],
+      "stage": "PROTOTYPE",
+      "evidence_refs": [],
+      "source_refs": [
+        "https://github.com/teamprotofelix/MOIP_Gateway"
+      ],
+      "reviewed_at": "2026-12-11"
     },
     {
       "repo": "EQAI_Ecosystem",
@@ -74,7 +103,22 @@
       "website": "https://ecosystem.moip.ai.kr/",
       "featured": true,
       "source": "readme+cname",
-      "github": "https://github.com/teamprotofelix/EQAI_Ecosystem"
+      "github": "https://github.com/teamprotofelix/EQAI_Ecosystem",
+      "domains": [
+        "ip-law",
+        "governance",
+        "intelligence"
+      ],
+      "methods": [
+        "workflow",
+        "analysis"
+      ],
+      "stage": "CONCEPT",
+      "evidence_refs": [],
+      "source_refs": [
+        "https://github.com/teamprotofelix/EQAI_Ecosystem"
+      ],
+      "reviewed_at": "2026-12-11"
     },
     {
       "repo": "eqai",
@@ -84,7 +128,22 @@
       "website": "https://eqai.moip.ai.kr/",
       "featured": true,
       "source": "readme",
-      "github": "https://github.com/teamprotofelix/eqai"
+      "github": "https://github.com/teamprotofelix/eqai",
+      "domains": [
+        "ip-law",
+        "intelligence",
+        "governance"
+      ],
+      "methods": [
+        "reasoning",
+        "workflow"
+      ],
+      "stage": "PROTOTYPE",
+      "evidence_refs": [],
+      "source_refs": [
+        "https://github.com/teamprotofelix/eqai"
+      ],
+      "reviewed_at": "2026-12-11"
     },
     {
       "repo": "peqrule",
@@ -94,7 +153,22 @@
       "website": "https://peqrule.moip.ai.kr/",
       "featured": true,
       "source": "readme",
-      "github": "https://github.com/teamprotofelix/peqrule"
+      "github": "https://github.com/teamprotofelix/peqrule",
+      "domains": [
+        "ip-law",
+        "intelligence",
+        "governance"
+      ],
+      "methods": [
+        "reasoning",
+        "workflow"
+      ],
+      "stage": "PROTOTYPE",
+      "evidence_refs": [],
+      "source_refs": [
+        "https://github.com/teamprotofelix/peqrule"
+      ],
+      "reviewed_at": "2026-12-11"
     },
     {
       "repo": "caipex",
@@ -104,7 +178,20 @@
       "website": "https://caipex.site/",
       "featured": true,
       "source": "readme",
-      "github": "https://github.com/teamprotofelix/caipex"
+      "github": "https://github.com/teamprotofelix/caipex",
+      "domains": [
+        "ip-law",
+        "intelligence"
+      ],
+      "methods": [
+        "analysis"
+      ],
+      "stage": "CONCEPT",
+      "evidence_refs": [],
+      "source_refs": [
+        "https://github.com/teamprotofelix/caipex"
+      ],
+      "reviewed_at": "2026-12-11"
     },
     {
       "repo": "AI_Invention_Office",
@@ -114,7 +201,22 @@
       "website": "https://invention.moip.ai.kr/",
       "featured": true,
       "source": "readme",
-      "github": "https://github.com/teamprotofelix/AI_Invention_Office"
+      "github": "https://github.com/teamprotofelix/AI_Invention_Office",
+      "domains": [
+        "ip-law",
+        "governance",
+        "intelligence"
+      ],
+      "methods": [
+        "workflow",
+        "analysis"
+      ],
+      "stage": "PROTOTYPE",
+      "evidence_refs": [],
+      "source_refs": [
+        "https://github.com/teamprotofelix/AI_Invention_Office"
+      ],
+      "reviewed_at": "2026-12-11"
     },
     {
       "repo": "research",
@@ -124,7 +226,21 @@
       "website": "https://research.caipex.site/",
       "featured": false,
       "source": "readme",
-      "github": "https://github.com/teamprotofelix/research"
+      "github": "https://github.com/teamprotofelix/research",
+      "domains": [
+        "ip-law",
+        "intelligence"
+      ],
+      "methods": [
+        "simulation",
+        "analysis"
+      ],
+      "stage": "PROTOTYPE",
+      "evidence_refs": [],
+      "source_refs": [
+        "https://github.com/teamprotofelix/research"
+      ],
+      "reviewed_at": "2026-12-11"
     },
     {
       "repo": "markush",
@@ -134,7 +250,21 @@
       "website": "https://markush.caipex.site/",
       "featured": false,
       "source": "readme",
-      "github": "https://github.com/teamprotofelix/markush"
+      "github": "https://github.com/teamprotofelix/markush",
+      "domains": [
+        "ip-law",
+        "intelligence"
+      ],
+      "methods": [
+        "reasoning",
+        "simulation"
+      ],
+      "stage": "PROTOTYPE",
+      "evidence_refs": [],
+      "source_refs": [
+        "https://github.com/teamprotofelix/markush"
+      ],
+      "reviewed_at": "2026-12-11"
     },
     {
       "repo": "moipharmony",
@@ -144,7 +274,21 @@
       "website": "https://moipharmony.caipex.site/",
       "featured": false,
       "source": "readme",
-      "github": "https://github.com/teamprotofelix/moipharmony"
+      "github": "https://github.com/teamprotofelix/moipharmony",
+      "domains": [
+        "governance",
+        "ip-law"
+      ],
+      "methods": [
+        "workflow",
+        "simulation"
+      ],
+      "stage": "PROTOTYPE",
+      "evidence_refs": [],
+      "source_refs": [
+        "https://github.com/teamprotofelix/moipharmony"
+      ],
+      "reviewed_at": "2026-12-11"
     },
     {
       "repo": "dummy",
@@ -154,7 +298,21 @@
       "website": null,
       "featured": false,
       "source": "readme",
-      "github": "https://github.com/teamprotofelix/dummy"
+      "github": "https://github.com/teamprotofelix/dummy",
+      "domains": [
+        "governance",
+        "engineering"
+      ],
+      "methods": [
+        "workflow",
+        "engineering"
+      ],
+      "stage": "PROTOTYPE",
+      "evidence_refs": [],
+      "source_refs": [
+        "https://github.com/teamprotofelix/dummy"
+      ],
+      "reviewed_at": "2026-12-11"
     },
     {
       "repo": "EQAI_PR",
@@ -164,7 +322,13 @@
       "website": null,
       "featured": false,
       "source": "listing",
-      "github": "https://github.com/teamprotofelix/EQAI_PR"
+      "github": "https://github.com/teamprotofelix/EQAI_PR",
+      "domains": [],
+      "methods": [],
+      "stage": "UNKNOWN",
+      "evidence_refs": [],
+      "source_refs": [],
+      "reviewed_at": null
     },
     {
       "repo": "protofelix",
@@ -174,7 +338,21 @@
       "website": "https://protofelix.moip.ai.kr/",
       "featured": true,
       "source": "readme",
-      "github": "https://github.com/teamprotofelix/protofelix"
+      "github": "https://github.com/teamprotofelix/protofelix",
+      "domains": [
+        "intelligence",
+        "meaning"
+      ],
+      "methods": [
+        "reasoning",
+        "analysis"
+      ],
+      "stage": "PROTOTYPE",
+      "evidence_refs": [],
+      "source_refs": [
+        "https://github.com/teamprotofelix/protofelix"
+      ],
+      "reviewed_at": "2026-12-11"
     },
     {
       "repo": "Logos_Symbolic_AI",
@@ -184,7 +362,21 @@
       "website": "https://logos.moip.ai.kr/",
       "featured": true,
       "source": "readme+cname",
-      "github": "https://github.com/teamprotofelix/Logos_Symbolic_AI"
+      "github": "https://github.com/teamprotofelix/Logos_Symbolic_AI",
+      "domains": [
+        "intelligence",
+        "meaning"
+      ],
+      "methods": [
+        "reasoning",
+        "engineering"
+      ],
+      "stage": "PROTOTYPE",
+      "evidence_refs": [],
+      "source_refs": [
+        "https://github.com/teamprotofelix/Logos_Symbolic_AI"
+      ],
+      "reviewed_at": "2026-12-11"
     },
     {
       "repo": "AI_Spacetime_Lab",
@@ -194,7 +386,22 @@
       "website": "https://spacetime.moip.ai.kr/",
       "featured": true,
       "source": "readme",
-      "github": "https://github.com/teamprotofelix/AI_Spacetime_Lab"
+      "github": "https://github.com/teamprotofelix/AI_Spacetime_Lab",
+      "domains": [
+        "physics",
+        "intelligence",
+        "learning"
+      ],
+      "methods": [
+        "simulation",
+        "interaction"
+      ],
+      "stage": "PROTOTYPE",
+      "evidence_refs": [],
+      "source_refs": [
+        "https://github.com/teamprotofelix/AI_Spacetime_Lab"
+      ],
+      "reviewed_at": "2026-12-11"
     },
     {
       "repo": "layer",
@@ -204,7 +411,22 @@
       "website": "https://layer.caipex.site/",
       "featured": false,
       "source": "readme",
-      "github": "https://github.com/teamprotofelix/layer"
+      "github": "https://github.com/teamprotofelix/layer",
+      "domains": [
+        "meaning",
+        "intelligence",
+        "worlds"
+      ],
+      "methods": [
+        "simulation",
+        "analysis"
+      ],
+      "stage": "PROTOTYPE",
+      "evidence_refs": [],
+      "source_refs": [
+        "https://github.com/teamprotofelix/layer"
+      ],
+      "reviewed_at": "2026-12-11"
     },
     {
       "repo": "DangDang_internet",
@@ -214,7 +436,21 @@
       "website": null,
       "featured": false,
       "source": "readme",
-      "github": "https://github.com/teamprotofelix/DangDang_internet"
+      "github": "https://github.com/teamprotofelix/DangDang_internet",
+      "domains": [
+        "intelligence",
+        "engineering"
+      ],
+      "methods": [
+        "engineering",
+        "interaction"
+      ],
+      "stage": "PROTOTYPE",
+      "evidence_refs": [],
+      "source_refs": [
+        "https://github.com/teamprotofelix/DangDang_internet"
+      ],
+      "reviewed_at": "2026-12-11"
     },
     {
       "repo": "Creative_LAB",
@@ -224,7 +460,22 @@
       "website": "https://creative-lab.moip.ai.kr/",
       "featured": true,
       "source": "readme",
-      "github": "https://github.com/teamprotofelix/Creative_LAB"
+      "github": "https://github.com/teamprotofelix/Creative_LAB",
+      "domains": [
+        "aesthetics",
+        "meaning",
+        "worlds"
+      ],
+      "methods": [
+        "creative",
+        "interaction"
+      ],
+      "stage": "PROTOTYPE",
+      "evidence_refs": [],
+      "source_refs": [
+        "https://github.com/teamprotofelix/Creative_LAB"
+      ],
+      "reviewed_at": "2026-12-11"
     },
     {
       "repo": "AstraHo",
@@ -234,7 +485,21 @@
       "website": "https://astra.moip.ai.kr/",
       "featured": false,
       "source": "readme",
-      "github": "https://github.com/teamprotofelix/AstraHo"
+      "github": "https://github.com/teamprotofelix/AstraHo",
+      "domains": [
+        "worlds",
+        "aesthetics"
+      ],
+      "methods": [
+        "creative",
+        "simulation"
+      ],
+      "stage": "NARRATIVE",
+      "evidence_refs": [],
+      "source_refs": [
+        "https://github.com/teamprotofelix/AstraHo"
+      ],
+      "reviewed_at": "2026-12-11"
     },
     {
       "repo": "MarieWorld",
@@ -244,7 +509,21 @@
       "website": "https://marie.moip.ai.kr/",
       "featured": false,
       "source": "readme",
-      "github": "https://github.com/teamprotofelix/MarieWorld"
+      "github": "https://github.com/teamprotofelix/MarieWorld",
+      "domains": [
+        "worlds",
+        "aesthetics"
+      ],
+      "methods": [
+        "creative",
+        "simulation"
+      ],
+      "stage": "NARRATIVE",
+      "evidence_refs": [],
+      "source_refs": [
+        "https://github.com/teamprotofelix/MarieWorld"
+      ],
+      "reviewed_at": "2026-12-11"
     },
     {
       "repo": "Jarvis_Astraho",
@@ -254,7 +533,21 @@
       "website": null,
       "featured": false,
       "source": "readme",
-      "github": "https://github.com/teamprotofelix/Jarvis_Astraho"
+      "github": "https://github.com/teamprotofelix/Jarvis_Astraho",
+      "domains": [
+        "worlds",
+        "aesthetics"
+      ],
+      "methods": [
+        "creative",
+        "simulation"
+      ],
+      "stage": "NARRATIVE",
+      "evidence_refs": [],
+      "source_refs": [
+        "https://github.com/teamprotofelix/Jarvis_Astraho"
+      ],
+      "reviewed_at": "2026-12-11"
     },
     {
       "repo": "SkuldLab",
@@ -264,7 +557,21 @@
       "website": null,
       "featured": false,
       "source": "readme",
-      "github": "https://github.com/teamprotofelix/SkuldLab"
+      "github": "https://github.com/teamprotofelix/SkuldLab",
+      "domains": [
+        "worlds",
+        "aesthetics"
+      ],
+      "methods": [
+        "creative",
+        "simulation"
+      ],
+      "stage": "NARRATIVE",
+      "evidence_refs": [],
+      "source_refs": [
+        "https://github.com/teamprotofelix/SkuldLab"
+      ],
+      "reviewed_at": "2026-12-11"
     },
     {
       "repo": "asteria_bridge",
@@ -274,7 +581,22 @@
       "website": "https://asteria-bridge.moip.ai.kr/",
       "featured": false,
       "source": "readme",
-      "github": "https://github.com/teamprotofelix/asteria_bridge"
+      "github": "https://github.com/teamprotofelix/asteria_bridge",
+      "domains": [
+        "worlds",
+        "physics",
+        "aesthetics"
+      ],
+      "methods": [
+        "simulation",
+        "creative"
+      ],
+      "stage": "NARRATIVE",
+      "evidence_refs": [],
+      "source_refs": [
+        "https://github.com/teamprotofelix/asteria_bridge"
+      ],
+      "reviewed_at": "2026-12-11"
     },
     {
       "repo": "MyrMyL",
@@ -284,7 +606,22 @@
       "website": "https://myrmyl.moip.ai.kr/",
       "featured": false,
       "source": "readme",
-      "github": "https://github.com/teamprotofelix/MyrMyL"
+      "github": "https://github.com/teamprotofelix/MyrMyL",
+      "domains": [
+        "worlds",
+        "aesthetics",
+        "meaning"
+      ],
+      "methods": [
+        "creative",
+        "interaction"
+      ],
+      "stage": "NARRATIVE",
+      "evidence_refs": [],
+      "source_refs": [
+        "https://github.com/teamprotofelix/MyrMyL"
+      ],
+      "reviewed_at": "2026-12-11"
     },
     {
       "repo": "Games_Collection",
@@ -294,7 +631,21 @@
       "website": "https://game-collection.moip.ai.kr/",
       "featured": true,
       "source": "readme",
-      "github": "https://github.com/teamprotofelix/Games_Collection"
+      "github": "https://github.com/teamprotofelix/Games_Collection",
+      "domains": [
+        "learning",
+        "aesthetics"
+      ],
+      "methods": [
+        "creative",
+        "interaction"
+      ],
+      "stage": "PROTOTYPE",
+      "evidence_refs": [],
+      "source_refs": [
+        "https://github.com/teamprotofelix/Games_Collection"
+      ],
+      "reviewed_at": "2026-12-11"
     },
     {
       "repo": "enter",
@@ -304,7 +655,21 @@
       "website": "https://enter.moip.ai.kr/",
       "featured": false,
       "source": "readme",
-      "github": "https://github.com/teamprotofelix/enter"
+      "github": "https://github.com/teamprotofelix/enter",
+      "domains": [
+        "learning",
+        "ip-law"
+      ],
+      "methods": [
+        "interaction",
+        "creative"
+      ],
+      "stage": "PROTOTYPE",
+      "evidence_refs": [],
+      "source_refs": [
+        "https://github.com/teamprotofelix/enter"
+      ],
+      "reviewed_at": "2026-12-11"
     },
     {
       "repo": "Serena_Nihongo_Arcade",
@@ -314,7 +679,19 @@
       "website": null,
       "featured": false,
       "source": "readme",
-      "github": "https://github.com/teamprotofelix/Serena_Nihongo_Arcade"
+      "github": "https://github.com/teamprotofelix/Serena_Nihongo_Arcade",
+      "domains": [
+        "learning"
+      ],
+      "methods": [
+        "interaction"
+      ],
+      "stage": "PROTOTYPE",
+      "evidence_refs": [],
+      "source_refs": [
+        "https://github.com/teamprotofelix/Serena_Nihongo_Arcade"
+      ],
+      "reviewed_at": "2026-12-11"
     },
     {
       "repo": "Chart-Edu",
@@ -324,7 +701,21 @@
       "website": "https://chart-edu.moip.ai.kr/",
       "featured": false,
       "source": "readme",
-      "github": "https://github.com/teamprotofelix/Chart-Edu"
+      "github": "https://github.com/teamprotofelix/Chart-Edu",
+      "domains": [
+        "finance",
+        "learning"
+      ],
+      "methods": [
+        "simulation",
+        "interaction"
+      ],
+      "stage": "PROTOTYPE",
+      "evidence_refs": [],
+      "source_refs": [
+        "https://github.com/teamprotofelix/Chart-Edu"
+      ],
+      "reviewed_at": "2026-12-11"
     },
     {
       "repo": "Game_EQ_Skill",
@@ -334,7 +725,21 @@
       "website": null,
       "featured": false,
       "source": "readme",
-      "github": "https://github.com/teamprotofelix/Game_EQ_Skill"
+      "github": "https://github.com/teamprotofelix/Game_EQ_Skill",
+      "domains": [
+        "learning",
+        "ip-law"
+      ],
+      "methods": [
+        "interaction",
+        "creative"
+      ],
+      "stage": "PROTOTYPE",
+      "evidence_refs": [],
+      "source_refs": [
+        "https://github.com/teamprotofelix/Game_EQ_Skill"
+      ],
+      "reviewed_at": "2026-12-11"
     },
     {
       "repo": "Game_Patent_Examiner_VS",
@@ -344,7 +749,21 @@
       "website": null,
       "featured": false,
       "source": "readme",
-      "github": "https://github.com/teamprotofelix/Game_Patent_Examiner_VS"
+      "github": "https://github.com/teamprotofelix/Game_Patent_Examiner_VS",
+      "domains": [
+        "learning",
+        "ip-law"
+      ],
+      "methods": [
+        "interaction",
+        "creative"
+      ],
+      "stage": "PROTOTYPE",
+      "evidence_refs": [],
+      "source_refs": [
+        "https://github.com/teamprotofelix/Game_Patent_Examiner_VS"
+      ],
+      "reviewed_at": "2026-12-11"
     },
     {
       "repo": "Game-Pe-Puzzle.",
@@ -354,7 +773,21 @@
       "website": null,
       "featured": false,
       "source": "readme",
-      "github": "https://github.com/teamprotofelix/Game-Pe-Puzzle."
+      "github": "https://github.com/teamprotofelix/Game-Pe-Puzzle.",
+      "domains": [
+        "learning",
+        "ip-law"
+      ],
+      "methods": [
+        "interaction",
+        "creative"
+      ],
+      "stage": "PROTOTYPE",
+      "evidence_refs": [],
+      "source_refs": [
+        "https://github.com/teamprotofelix/Game-Pe-Puzzle."
+      ],
+      "reviewed_at": "2026-12-11"
     },
     {
       "repo": "games",
@@ -364,7 +797,21 @@
       "website": null,
       "featured": false,
       "source": "readme",
-      "github": "https://github.com/teamprotofelix/games"
+      "github": "https://github.com/teamprotofelix/games",
+      "domains": [
+        "learning",
+        "aesthetics"
+      ],
+      "methods": [
+        "creative",
+        "interaction"
+      ],
+      "stage": "PROTOTYPE",
+      "evidence_refs": [],
+      "source_refs": [
+        "https://github.com/teamprotofelix/games"
+      ],
+      "reviewed_at": "2026-12-11"
     },
     {
       "repo": "Starlight_Princess_Games",
@@ -374,7 +821,21 @@
       "website": null,
       "featured": false,
       "source": "readme",
-      "github": "https://github.com/teamprotofelix/Starlight_Princess_Games"
+      "github": "https://github.com/teamprotofelix/Starlight_Princess_Games",
+      "domains": [
+        "learning",
+        "aesthetics"
+      ],
+      "methods": [
+        "creative",
+        "interaction"
+      ],
+      "stage": "PROTOTYPE",
+      "evidence_refs": [],
+      "source_refs": [
+        "https://github.com/teamprotofelix/Starlight_Princess_Games"
+      ],
+      "reviewed_at": "2026-12-11"
     },
     {
       "repo": "Game_2045_Shooting",
@@ -384,7 +845,13 @@
       "website": null,
       "featured": false,
       "source": "listing",
-      "github": "https://github.com/teamprotofelix/Game_2045_Shooting"
+      "github": "https://github.com/teamprotofelix/Game_2045_Shooting",
+      "domains": [],
+      "methods": [],
+      "stage": "UNKNOWN",
+      "evidence_refs": [],
+      "source_refs": [],
+      "reviewed_at": null
     },
     {
       "repo": "Game_Spider_Card",
@@ -394,7 +861,21 @@
       "website": null,
       "featured": false,
       "source": "readme",
-      "github": "https://github.com/teamprotofelix/Game_Spider_Card"
+      "github": "https://github.com/teamprotofelix/Game_Spider_Card",
+      "domains": [
+        "learning",
+        "aesthetics"
+      ],
+      "methods": [
+        "creative",
+        "interaction"
+      ],
+      "stage": "PROTOTYPE",
+      "evidence_refs": [],
+      "source_refs": [
+        "https://github.com/teamprotofelix/Game_Spider_Card"
+      ],
+      "reviewed_at": "2026-12-11"
     },
     {
       "repo": "mine",
@@ -404,7 +885,21 @@
       "website": null,
       "featured": false,
       "source": "readme",
-      "github": "https://github.com/teamprotofelix/mine"
+      "github": "https://github.com/teamprotofelix/mine",
+      "domains": [
+        "learning",
+        "aesthetics"
+      ],
+      "methods": [
+        "creative",
+        "interaction"
+      ],
+      "stage": "PROTOTYPE",
+      "evidence_refs": [],
+      "source_refs": [
+        "https://github.com/teamprotofelix/mine"
+      ],
+      "reviewed_at": "2026-12-11"
     },
     {
       "repo": "Game_Witch_Ara",
@@ -414,7 +909,21 @@
       "website": null,
       "featured": false,
       "source": "readme",
-      "github": "https://github.com/teamprotofelix/Game_Witch_Ara"
+      "github": "https://github.com/teamprotofelix/Game_Witch_Ara",
+      "domains": [
+        "learning",
+        "aesthetics"
+      ],
+      "methods": [
+        "creative",
+        "interaction"
+      ],
+      "stage": "PROTOTYPE",
+      "evidence_refs": [],
+      "source_refs": [
+        "https://github.com/teamprotofelix/Game_Witch_Ara"
+      ],
+      "reviewed_at": "2026-12-11"
     },
     {
       "repo": "Game_LostDutchman",
@@ -424,7 +933,21 @@
       "website": null,
       "featured": false,
       "source": "readme",
-      "github": "https://github.com/teamprotofelix/Game_LostDutchman"
+      "github": "https://github.com/teamprotofelix/Game_LostDutchman",
+      "domains": [
+        "learning",
+        "aesthetics"
+      ],
+      "methods": [
+        "creative",
+        "interaction"
+      ],
+      "stage": "PROTOTYPE",
+      "evidence_refs": [],
+      "source_refs": [
+        "https://github.com/teamprotofelix/Game_LostDutchman"
+      ],
+      "reviewed_at": "2026-12-11"
     },
     {
       "repo": "Game_Witch_Heal",
@@ -434,7 +957,21 @@
       "website": null,
       "featured": false,
       "source": "readme",
-      "github": "https://github.com/teamprotofelix/Game_Witch_Heal"
+      "github": "https://github.com/teamprotofelix/Game_Witch_Heal",
+      "domains": [
+        "learning",
+        "aesthetics"
+      ],
+      "methods": [
+        "creative",
+        "interaction"
+      ],
+      "stage": "PROTOTYPE",
+      "evidence_refs": [],
+      "source_refs": [
+        "https://github.com/teamprotofelix/Game_Witch_Heal"
+      ],
+      "reviewed_at": "2026-12-11"
     },
     {
       "repo": "Game-Witch-VS",
@@ -444,7 +981,21 @@
       "website": null,
       "featured": false,
       "source": "readme",
-      "github": "https://github.com/teamprotofelix/Game-Witch-VS"
+      "github": "https://github.com/teamprotofelix/Game-Witch-VS",
+      "domains": [
+        "learning",
+        "aesthetics"
+      ],
+      "methods": [
+        "creative",
+        "interaction"
+      ],
+      "stage": "PROTOTYPE",
+      "evidence_refs": [],
+      "source_refs": [
+        "https://github.com/teamprotofelix/Game-Witch-VS"
+      ],
+      "reviewed_at": "2026-12-11"
     },
     {
       "repo": "Cafe_BARA_Tycoon",
@@ -454,7 +1005,22 @@
       "website": "https://game-cafebara.moip.ai.kr/",
       "featured": false,
       "source": "readme",
-      "github": "https://github.com/teamprotofelix/Cafe_BARA_Tycoon"
+      "github": "https://github.com/teamprotofelix/Cafe_BARA_Tycoon",
+      "domains": [
+        "learning",
+        "finance",
+        "aesthetics"
+      ],
+      "methods": [
+        "simulation",
+        "creative"
+      ],
+      "stage": "PROTOTYPE",
+      "evidence_refs": [],
+      "source_refs": [
+        "https://github.com/teamprotofelix/Cafe_BARA_Tycoon"
+      ],
+      "reviewed_at": "2026-12-11"
     },
     {
       "repo": "Cafe_BARA_Danaka",
@@ -464,7 +1030,21 @@
       "website": null,
       "featured": false,
       "source": "readme",
-      "github": "https://github.com/teamprotofelix/Cafe_BARA_Danaka"
+      "github": "https://github.com/teamprotofelix/Cafe_BARA_Danaka",
+      "domains": [
+        "learning",
+        "aesthetics"
+      ],
+      "methods": [
+        "creative",
+        "interaction"
+      ],
+      "stage": "PROTOTYPE",
+      "evidence_refs": [],
+      "source_refs": [
+        "https://github.com/teamprotofelix/Cafe_BARA_Danaka"
+      ],
+      "reviewed_at": "2026-12-11"
     },
     {
       "repo": "Utility",
@@ -474,7 +1054,19 @@
       "website": "https://util.moip.ai.kr/",
       "featured": true,
       "source": "readme",
-      "github": "https://github.com/teamprotofelix/Utility"
+      "github": "https://github.com/teamprotofelix/Utility",
+      "domains": [
+        "engineering"
+      ],
+      "methods": [
+        "engineering"
+      ],
+      "stage": "PROTOTYPE",
+      "evidence_refs": [],
+      "source_refs": [
+        "https://github.com/teamprotofelix/Utility"
+      ],
+      "reviewed_at": "2026-12-11"
     },
     {
       "repo": "Imgcomp",
@@ -484,7 +1076,19 @@
       "website": "https://imgcomp.moip.ai.kr/",
       "featured": false,
       "source": "readme",
-      "github": "https://github.com/teamprotofelix/Imgcomp"
+      "github": "https://github.com/teamprotofelix/Imgcomp",
+      "domains": [
+        "engineering"
+      ],
+      "methods": [
+        "engineering"
+      ],
+      "stage": "PROTOTYPE",
+      "evidence_refs": [],
+      "source_refs": [
+        "https://github.com/teamprotofelix/Imgcomp"
+      ],
+      "reviewed_at": "2026-12-11"
     },
     {
       "repo": "movimgcomp",
@@ -494,7 +1098,19 @@
       "website": null,
       "featured": false,
       "source": "readme",
-      "github": "https://github.com/teamprotofelix/movimgcomp"
+      "github": "https://github.com/teamprotofelix/movimgcomp",
+      "domains": [
+        "engineering"
+      ],
+      "methods": [
+        "engineering"
+      ],
+      "stage": "PROTOTYPE",
+      "evidence_refs": [],
+      "source_refs": [
+        "https://github.com/teamprotofelix/movimgcomp"
+      ],
+      "reviewed_at": "2026-12-11"
     },
     {
       "repo": "thumbnail",
@@ -504,7 +1120,20 @@
       "website": null,
       "featured": false,
       "source": "readme",
-      "github": "https://github.com/teamprotofelix/thumbnail"
+      "github": "https://github.com/teamprotofelix/thumbnail",
+      "domains": [
+        "engineering",
+        "aesthetics"
+      ],
+      "methods": [
+        "engineering"
+      ],
+      "stage": "PROTOTYPE",
+      "evidence_refs": [],
+      "source_refs": [
+        "https://github.com/teamprotofelix/thumbnail"
+      ],
+      "reviewed_at": "2026-12-11"
     },
     {
       "repo": "Orchid",
@@ -514,7 +1143,19 @@
       "website": null,
       "featured": false,
       "source": "readme",
-      "github": "https://github.com/teamprotofelix/Orchid"
+      "github": "https://github.com/teamprotofelix/Orchid",
+      "domains": [
+        "engineering"
+      ],
+      "methods": [
+        "engineering"
+      ],
+      "stage": "PROTOTYPE",
+      "evidence_refs": [],
+      "source_refs": [
+        "https://github.com/teamprotofelix/Orchid"
+      ],
+      "reviewed_at": "2026-12-11"
     },
     {
       "repo": "family",
@@ -524,7 +1165,13 @@
       "website": null,
       "featured": false,
       "source": "listing",
-      "github": "https://github.com/teamprotofelix/family"
+      "github": "https://github.com/teamprotofelix/family",
+      "domains": [],
+      "methods": [],
+      "stage": "UNKNOWN",
+      "evidence_refs": [],
+      "source_refs": [],
+      "reviewed_at": null
     },
     {
       "repo": "playground",
@@ -534,7 +1181,13 @@
       "website": null,
       "featured": false,
       "source": "listing",
-      "github": "https://github.com/teamprotofelix/playground"
+      "github": "https://github.com/teamprotofelix/playground",
+      "domains": [],
+      "methods": [],
+      "stage": "UNKNOWN",
+      "evidence_refs": [],
+      "source_refs": [],
+      "reviewed_at": null
     },
     {
       "repo": "futures",
@@ -544,7 +1197,14 @@
       "website": null,
       "featured": false,
       "source": "listing",
-      "github": "https://github.com/teamprotofelix/futures"
+      "github": "https://github.com/teamprotofelix/futures",
+      "domains": [],
+      "methods": [],
+      "stage": "UNKNOWN",
+      "evidence_refs": [],
+      "source_refs": [],
+      "reviewed_at": null
     }
-  ]
+  ],
+  "research_reviewed_at": "2026-12-11"
 }

@@ -31,3 +31,7 @@ CI는 카탈로그 무결성, HTML 생성, 파일 참조, CSV·JSON 일치 및 J
 이전 배포로 되돌리려면 마지막 정상 HQ 커밋의 변경을 revert하는 PR을 사용한다. 구 MOIP 홈페이지로 무작정 되돌리거나 Custom domain을 옮기지 않는다. MOIP Gateway는 별도 프로젝트로 유지한다.
 
 공식 문서: [Pages publishing source](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site), [custom workflow](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages).
+
+## v0.3.0 연구 자료 및 앱
+
+`data/domains.json`과 `data/questions.json` 수정 후 `python tools/build.py --update-catalog`를 실행해 두 Markdown 인덱스를 갱신한다. `node --check site/assets/pwa.js` 및 `node --check dist/sw.js`를 실행한다. PWA의 설치, 오프라인 및 업데이트는 [PWA 운영 정책](PWA.md)을 참고한다. 배포 후 HTTPS와 앱 설치 및 캐시 범위를 실제 기기에서 확인한다.

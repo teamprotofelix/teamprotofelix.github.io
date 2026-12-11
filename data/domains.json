@@ -1,0 +1,122 @@
+{
+  "domains": [
+    {
+      "id": "ip-law",
+      "title": "특허·지식재산·법학",
+      "en": "IP & Law",
+      "description": "근거 중심 판단과 발명 기여의 기록",
+      "symbol": "§",
+      "sort_order": 1
+    },
+    {
+      "id": "governance",
+      "title": "공공행정·거버넌스",
+      "en": "Public Administration",
+      "description": "공공 업무 연속성, 전문 판단과 책임",
+      "symbol": "◎",
+      "sort_order": 2
+    },
+    {
+      "id": "physics",
+      "title": "현대물리학·수학",
+      "en": "Physics & Mathematics",
+      "description": "시공간, 인과성, 수학적 모델",
+      "symbol": "⟐",
+      "sort_order": 3
+    },
+    {
+      "id": "intelligence",
+      "title": "AI·인지과학",
+      "en": "AI & Cognition",
+      "description": "기억, 규칙, 추론과 협업",
+      "symbol": "✧",
+      "sort_order": 4
+    },
+    {
+      "id": "meaning",
+      "title": "심리학·기호학·철학",
+      "en": "Psychology, Semiotics & Philosophy",
+      "description": "기호, 의미, 지각과 성찰",
+      "symbol": "◇",
+      "sort_order": 5
+    },
+    {
+      "id": "aesthetics",
+      "title": "디자인·미학·예술",
+      "en": "Design & Aesthetics",
+      "description": "상호작용과 미적 경험",
+      "symbol": "✳",
+      "sort_order": 6
+    },
+    {
+      "id": "worlds",
+      "title": "가상 세계·세계관",
+      "en": "Worldbuilding",
+      "description": "공간, 서사, 가상 행위자",
+      "symbol": "◉",
+      "sort_order": 7
+    },
+    {
+      "id": "finance",
+      "title": "금융·경제",
+      "en": "Finance & Economics",
+      "description": "위험, 불확실성과 의사결정",
+      "symbol": "∿",
+      "sort_order": 8
+    },
+    {
+      "id": "learning",
+      "title": "게임·교육",
+      "en": "Games & Education",
+      "description": "상호작용, 피드백과 학습",
+      "symbol": "⊞",
+      "sort_order": 9
+    },
+    {
+      "id": "engineering",
+      "title": "실용공학·일상",
+      "en": "Applied Engineering",
+      "description": "코드로 해결하는 실용적 문제",
+      "symbol": "⌘",
+      "sort_order": 10
+    }
+  ],
+  "methods": [
+    {
+      "id": "reasoning",
+      "title": "규칙·추론"
+    },
+    {
+      "id": "workflow",
+      "title": "업무 모델링"
+    },
+    {
+      "id": "simulation",
+      "title": "시뮬레이션"
+    },
+    {
+      "id": "creative",
+      "title": "창의적 코딩"
+    },
+    {
+      "id": "interaction",
+      "title": "인터랙션·학습"
+    },
+    {
+      "id": "engineering",
+      "title": "도구 개발"
+    },
+    {
+      "id": "analysis",
+      "title": "자료·개념 분석"
+    }
+  ],
+  "stages": [
+    "VISION",
+    "CONCEPT",
+    "PROTOTYPE",
+    "MEASURED",
+    "NARRATIVE",
+    "UNKNOWN"
+  ]
+}

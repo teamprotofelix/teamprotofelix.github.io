@@ -32,18 +32,20 @@ class TestBuild(unittest.TestCase):
   with (build.DIST/'catalog.csv').open(encoding='utf-8-sig',newline='') as f:rows=list(csv.DictReader(f))
   self.assertEqual(len(rows),len(self.d['projects']));self.assertEqual([x['repo'] for x in rows],[x['repo'] for x in self.d['projects']])
   for row,p in zip(rows,self.d['projects']):
-   for k in row:self.assertEqual(row[k],p[k] or '')
+   for k in row:
+    if isinstance(p[k],list):self.assertEqual(json.loads(row[k]),p[k])
+    else:self.assertEqual(row[k],p[k] or '')
  def test_markdown_matches(self):self.assertEqual((ROOT/'resources/PROJECTS.md').read_text(),build.markdown(self.d))
  def test_art(self):
   for p in (build.DIST/'assets').glob('*.webp'):
    b=p.read_bytes();self.assertEqual(b[:4],b'RIFF');self.assertEqual(b[8:12],b'WEBP');self.assertLess(len(b),300000)
   self.assertEqual(len(list((build.DIST/'assets').glob('*.webp'))),len(self.d['categories'])+1)
  def test_output_isolated(self):
-  self.assertEqual({p.name for p in build.DIST.iterdir()},{'index.html','404.html','assets','.nojekyll','robots.txt','sitemap.xml','catalog.json','catalog.csv'})
+  self.assertEqual({p.name for p in build.DIST.iterdir()},{'index.html','404.html','assets','.nojekyll','robots.txt','sitemap.xml','catalog.json','catalog.csv','domains.json','questions.json','manifest.webmanifest','sw.js'})
  def test_no_template_tokens(self):self.assertIsNone(re.search(r'@@[A-Z_]+@@',self.html))
  def test_no_private_or_remote_script(self):self.assertNotIn('https://', (ROOT/'site/assets/app.js').read_text());self.assertNotIn('<script src="https:',self.html)
  def test_mission_order(self):
-  order=['top','mission','method','domains','featured','catalog','knowledge']
+  order=['top','mission','method','atlas','questions','domains','featured','catalog','knowledge','pwa']
   self.assertEqual([x for x in self.p.ids if x in order],order)
   self.assertIn('Beyond Human Boundaries',self.html)
   self.assertIn('범학문적',self.html)

@@ -1,0 +1,32 @@
+{
+  "id": "./",
+  "name": "TeamProtoFelix HQ",
+  "short_name": "TeamProtoFelix",
+  "description": "Beyond Human Boundaries — 범학문적 인간–AI 공동 연구·창작 본부",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#081320",
+  "theme_color": "#0b1424",
+  "icons": [
+    {
+      "src": "assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
