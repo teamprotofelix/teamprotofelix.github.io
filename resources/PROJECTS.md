@@ -8,7 +8,7 @@
 
 | 저장소 | 소개 | 웹사이트 | 근거 |
 | --- | --- | --- | --- |
-| [teamprotofelix.github.io](https://github.com/teamprotofelix/teamprotofelix.github.io) | 전체 공개 프로젝트를 탐색하고 공통 문서와 자료를 연결하는 대표 홈페이지. | [웹사이트](https://teamprotofelix.github.io/) | new |
+| [teamprotofelix.github.io](https://github.com/teamprotofelix/teamprotofelix.github.io) | AI와 코딩으로 분야를 초월해 인간 지성의 경계를 탐구하는 연구·창작 본부. 전체 공개 프로젝트와 공통 지식을 연결합니다. | [웹사이트](https://teamprotofelix.github.io/) | new |
 | [MOIP_Gateway](https://github.com/teamprotofelix/MOIP_Gateway) | 심사품질 AI 서비스와 연구 프로젝트의 통합 진입 관문. | [웹사이트](https://moip.ai.kr/) | readme |
 
 ## 지식재산·심사품질 · IP & Examination

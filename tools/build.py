@@ -30,7 +30,17 @@ def link(p):
     return f'<div class="links">{w}<a href="{e(p["github"])}" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>'
 
 def resources():
-    return [ ('01 / VISION','비전과 운영 원칙','독립 프로젝트, 근거 기반 연구와 책임 있는 공개의 원칙.','docs/VISION.md'),('02 / ARCHITECTURE','프로젝트 구조','HQ, MOIP Gateway, EQAI Ecosystem의 역할과 경계.','docs/ARCHITECTURE.md'),('03 / OPERATIONS','운영·배포 매뉴얼','GitHub Pages, Actions, 브랜치 보호, 도메인 전환.','docs/OPERATIONS.md'),('04 / ROADMAP','발전 로드맵','지식 축적, 분류 관리, 프로젝트의 성장 계획.','docs/ROADMAP.md'),('05 / DATA','공개 프로젝트 카탈로그','편집 가능한 JSON 및 문서형 카탈로그.','resources/PROJECTS.md'),('06 / DOWNLOAD','CSV 다운로드','공개 저장소의 이름, 분류, 소개, 확인된 링크.','catalog.csv') ]
+    return [
+        ('01 / VISION','비전과 운영 원칙','범학문적 연구·창작팀의 정체성과 책임 있는 탐구.','docs/VISION.md'),
+        ('02 / CHARTER','팀 헌장 초안','탐구의 목적, 인간의 책임, 독립성과 공개 원칙.','docs/CHARTER.md'),
+        ('03 / METHOD','TPF Inquiry Loop','질문에서 검증과 성찰, 공유로 이어지는 방법론.','docs/RESEARCH_METHOD.md'),
+        ('04 / PLAN','전체 구현 계획','Research Atlas, Question Lab 및 후속 단계의 설계.','docs/IMPLEMENTATION_PLAN.md'),
+        ('05 / ARCHITECTURE','프로젝트 구조','HQ, MOIP Gateway, EQAI Ecosystem의 역할과 경계.','docs/ARCHITECTURE.md'),
+        ('06 / OPERATIONS','운영·배포 매뉴얼','GitHub Pages, Actions, 브랜치 보호, 도메인 전환.','docs/OPERATIONS.md'),
+        ('07 / ROADMAP','발전 로드맵','버전별 목표, 지식 축적과 연구 탐색 계획.','docs/ROADMAP.md'),
+        ('08 / DATA','공개 프로젝트 카탈로그','편집 가능한 JSON 및 문서형 카탈로그.','resources/PROJECTS.md'),
+        ('09 / DOWNLOAD','CSV 다운로드','공개 저장소의 이름, 분류, 소개, 확인된 링크.','catalog.csv'),
+    ]
 
 def render(d):
     cats=d['categories'];ps=d['projects']; by={x['id']:x for x in cats}
