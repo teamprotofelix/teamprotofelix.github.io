@@ -1,5 +1,16 @@
 # Changelog
 
+## v0.2.0 · Identity & Manifesto (PR candidate) · 2026-12-11
+
+- Adopt Beyond Human Boundaries as the primary positioning; retain the constellation artwork.
+- Introduce the transdisciplinary mission, open research horizons and TPF Inquiry Loop on the homepage.
+- Add charter draft, research method and implementation plan; update README, vision, architecture and roadmap.
+- Synchronize release version and HQ description in the catalog; retain all 50 repository IDs, URLs, seven navigation categories and 12 featured cards from the existing snapshot.
+- Preserve offline build, search, theme, CSV/JSON, existing WebP assets and main-only deployment.
+- Restore the initial .gitignore missing from the current main.
+- Research Atlas, Question Lab and expanded data model remain planned for v0.3.0+.
+- Manual PR upload candidate; production deployment not performed.
+
 ## v0.1.0 · 2026-12-10
 
 - New account-level HQ portal and knowledge repository structure.

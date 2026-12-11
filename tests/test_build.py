@@ -42,4 +42,28 @@ class TestBuild(unittest.TestCase):
   self.assertEqual({p.name for p in build.DIST.iterdir()},{'index.html','404.html','assets','.nojekyll','robots.txt','sitemap.xml','catalog.json','catalog.csv'})
  def test_no_template_tokens(self):self.assertIsNone(re.search(r'@@[A-Z_]+@@',self.html))
  def test_no_private_or_remote_script(self):self.assertNotIn('https://', (ROOT/'site/assets/app.js').read_text());self.assertNotIn('<script src="https:',self.html)
+ def test_mission_order(self):
+  order=['top','mission','method','domains','featured','catalog','knowledge']
+  self.assertEqual([x for x in self.p.ids if x in order],order)
+  self.assertIn('Beyond Human Boundaries',self.html)
+  self.assertIn('범학문적',self.html)
+  for field in ['특허','공공행정','현대물리학','금융','게임','세계관','디자인','미학','기호학','심리학']:
+   self.assertIn(field,self.html)
+ def test_inquiry_sequence(self):
+  block=self.html.split('<ol class="inquiry-grid">',1)[1].split('</ol>',1)[0]
+  self.assertEqual(re.findall(r'<h3>([A-Z]+) <small>',block),['ASK','MODEL','BUILD','TEST','REFLECT','SHARE'])
+  self.assertIn('SHARE → ASK',self.html)
+ def test_public_document_links(self):
+  for name in ['VISION','CHARTER','RESEARCH_METHOD','IMPLEMENTATION_PLAN','ARCHITECTURE','ROADMAP']:
+   path=f'docs/{name}.md'
+   self.assertTrue((ROOT/path).is_file(),path)
+   self.assertIn(build.BASE+path,self.p.refs)
+   self.assertIn(f']({path})',(ROOT/'README.md').read_text())
+  for path in self.p.refs:
+   if path.startswith(build.BASE):self.assertTrue((ROOT/path.removeprefix(build.BASE)).is_file(),path)
+ def test_release_version(self):
+  v=self.d['version'];self.assertEqual((ROOT/'VERSION').read_text().strip(),v)
+  self.assertIn(f'version-{v}-blue',(ROOT/'README.md').read_text())
+  self.assertIn(f'## v{v} ·',(ROOT/'CHANGELOG.md').read_text())
+  self.assertIn(f'<strong>v{v}</strong>',self.html)
 if __name__=='__main__':unittest.main()

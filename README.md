@@ -1,17 +1,32 @@
 <p align="center"><img src="site/assets/mark.svg" width="90" alt="TeamProtoFelix HQ concept emblem"></p>
-<h1 align="center">TeamProtoFelix — Project Headquarters</h1>
-<p align="center"><strong>Beyond the Edge of Possibility</strong></p>
-<p align="center">Research · Engineering · Imagination · Human–AI Collaboration</p>
-<p align="center"><a href="https://teamprotofelix.github.io/">Visit HQ</a> · <a href="resources/PROJECTS.md">Project Directory</a> · <a href="docs/VISION.md">Vision & Principles</a> · <a href="docs/OPERATIONS.md">Operations</a></p>
+<h1 align="center">TeamProtoFelix — Research & Creation Headquarters</h1>
+<p align="center"><strong>Beyond Human Boundaries</strong></p>
+<p align="center">Explore Everything. Question Everything. Create Beyond.</p>
+<p align="center"><a href="https://teamprotofelix.github.io/">Visit HQ</a> · <a href="resources/PROJECTS.md">Project Directory</a> · <a href="docs/VISION.md">Vision & Principles</a> · <a href="docs/CHARTER.md">Charter</a> · <a href="docs/RESEARCH_METHOD.md">Inquiry Loop</a> · <a href="docs/OPERATIONS.md">Operations</a></p>
 <p align="center"><img src="site/assets/hero.webp" width="800" alt="Original abstract constellation artwork"></p>
 
-[![Pages](https://github.com/teamprotofelix/teamprotofelix.github.io/actions/workflows/pages.yml/badge.svg)](https://github.com/teamprotofelix/teamprotofelix.github.io/actions/workflows/pages.yml) ![Version](https://img.shields.io/badge/version-0.1.0-blue)
+[![Pages](https://github.com/teamprotofelix/teamprotofelix.github.io/actions/workflows/pages.yml/badge.svg)](https://github.com/teamprotofelix/teamprotofelix.github.io/actions/workflows/pages.yml) ![Version](https://img.shields.io/badge/version-0.2.0-blue)
 
-## About / 소개
+## Who we are / 우리는 누구인가
 
-TeamProtoFelix HQ is a proposed account-level public portfolio and shared knowledge hub. It connects independent projects across IP examination, artificial intelligence, science, creative worlds, education, games and practical tools. It does not replace the individual repositories, services, or their own research and licensing boundaries.
+**TeamProtoFelix는 AI와 코딩을 탐구의 도구로 활용하여 인간의 지적 한계를 확장하고 새로운 가능성을 개척하는 범학문적 연구·창작팀입니다.** 특정 학문이나 산업 분야에 스스로를 제한하지 않습니다. 특허·지식재산, 정부기관 및 공공행정, 현대물리학·수학, AI·인지과학, 게임·교육, 세계관 탐색, 디자인·미학·예술, 기호학·심리학·철학, 금융·경제, 실용공학 등 인간이 이해하고 상상할 수 있는 모든 영역을 탐구합니다.
 
-**TeamProtoFelix HQ는 계정 전체의 공개 프로젝트를 탐색하고 공통 지식과 운영 자료를 축적하는 대표 홈페이지 및 저장소입니다.** MOIP Gateway가 AI 서비스 진입 관문이라면, 이곳은 개발 주체와 전체 프로젝트의 관계 및 공개 자료를 소개하는 상위 포트폴리오입니다. 이 사이트는 정부기관의 공식 홈페이지가 아닙니다.
+TeamProtoFelix is a transdisciplinary human–AI research and creation team exploring the frontiers of human knowledge through AI and code. Across intellectual property, public administration, modern physics, mathematics, intelligence, games, worldbuilding, design, aesthetics, semiotics, psychology, philosophy, finance and other domains, we turn questions into experiments and ideas into experiences. Expanding human intellectual boundaries is our aspiration, not a claim of proven achievement.
+
+> AI is our partner. Code is our language. Curiosity is our compass.
+
+## Manifesto / 탐구 선언
+
+- **No boundaries between disciplines** — 분야가 아니라 질문에서 시작합니다.
+- **AI × Code** — AI와 함께 개념을 탐색하고, 코드로 가설과 창작을 구현합니다.
+- **Evidence & Reflection** — 영역에 맞는 검증으로 결과를 점검하며, 실패와 한계도 지식으로 남깁니다.
+- **Knowledge Commons** — 공개 가능한 성과와 방법을 기록하고 다른 분야의 탐구로 연결합니다.
+
+**TPF Inquiry Loop:** ASK → MODEL → BUILD → TEST → REFLECT → SHARE → ASK. 자세한 실천 방법과 영역별 검증 기준은 [연구 방법론](docs/RESEARCH_METHOD.md), 책임과 공개의 원칙은 [헌장 초안](docs/CHARTER.md)을 참고하세요.
+
+## HQ의 역할 / The role of HQ
+
+HQ는 전체 연구·창작 방향, 공개 프로젝트와 공통 지식을 연결하는 대표 홈페이지이자 장기 지식 저장소입니다. MOIP Gateway는 서비스 진입 관문, EQAI Ecosystem은 심사품질 생태계 설계도, Protofelix는 AI 공동 창조 연구 프로젝트로서 각각 독립적으로 발전합니다. HQ는 개별 프로젝트의 소스·운영 권한·라이선스를 흡수하지 않으며 정부기관의 공식 홈페이지가 아닙니다.
 
 ## Explore the network / 주요 관문
 
@@ -34,7 +49,10 @@ TeamProtoFelix HQ is a proposed account-level public portfolio and shared knowle
 
 | 문서 | 내용 |
 |---|---|
-| [VISION](docs/VISION.md) | 비전 및 공통 운영 원칙 초안 |
+| [VISION](docs/VISION.md) | 범학문적 비전과 공통 운영 원칙 |
+| [CHARTER](docs/CHARTER.md) | 팀 헌장 초안 및 책임의 경계 |
+| [RESEARCH_METHOD](docs/RESEARCH_METHOD.md) | TPF Inquiry Loop 및 영역별 검증 기준 |
+| [IMPLEMENTATION_PLAN](docs/IMPLEMENTATION_PLAN.md) | 후속 버전 개발 계획 및 완료 기준 |
 | [ARCHITECTURE](docs/ARCHITECTURE.md) | 전체 연결 구조와 책임 경계 |
 | [OPERATIONS](docs/OPERATIONS.md) | 빌드·배포·보호·이전·롤백 가이드 |
 | [ROADMAP](docs/ROADMAP.md) | 발전 계획 및 완료 기준 |
@@ -61,9 +79,9 @@ Edit `data/catalog.json`, then run `python tools/build.py --update-catalog` to r
 
 ## Deployment / 배포
 
-Upload all extracted files to the `main` root, including `.github/workflows/pages.yml` (create manually if the browser omits dotfiles). In **Settings → Pages → Source**, select **GitHub Actions**. Keep the user-site custom domain empty if using `teamprotofelix.github.io`; `moip.ai.kr` belongs to `MOIP_Gateway`. Run the workflow on main. See [operations](docs/OPERATIONS.md).
+For v0.2.0 and later changes, create a branch from current `main`, overlay only the changed/new files, and open a pull request. Keep the existing `.github/workflows/pages.yml`. Merge only after review and successful build checks. In **Settings → Pages → Source**, select **GitHub Actions**. Keep the user-site custom domain empty if using `teamprotofelix.github.io`; `moip.ai.kr` belongs to `MOIP_Gateway`. Run the workflow on main. See [operations](docs/OPERATIONS.md).
 
-The workflow validates pull requests and deploys only main. It detects SHA-1/SHA-256 and checks the checked-out commit against the triggering commit, following the MOIP Gateway deployment fix. No GitHub changes are made by this distribution.
+The workflow validates pull requests and deploys only main. It detects SHA-1/SHA-256 and checks the checked-out commit against the triggering commit, following the MOIP Gateway deployment fix. This release package does not directly change GitHub settings or deploy to production.
 
 ## Responsible publication / 공개 원칙
 

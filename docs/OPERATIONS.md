@@ -1,6 +1,6 @@
 # Operations · 배포 및 운영 가이드
 
-## 1. 초기 업로드
+## 1. 초기 업로드 (v0.1.0 이력)
 
 - 기존 `legacy-moip` 브랜치와 원래의 커밋 기록을 보존한다. `main`이 비어 있는지 다시 확인한다. 업로드 ZIP은 기존 파일을 삭제하지 않는다.
 - ZIP을 풀고 내용 전체를 `teamprotofelix/teamprotofelix.github.io` 저장소 `main` 루트에 업로드한다. 특히 `.github/workflows/pages.yml`은 반드시 포함한다. 웹 업로드에서 숨김 폴더가 누락되면 GitHub의 Add file → Create new file에서 파일 경로를 직접 생성한다. `.gitignore`도 확인한다.
@@ -14,6 +14,9 @@
 4. build 및 deploy 성공 여부, `github-pages` 환경, 운영 URL을 확인한다. 기본 도메인의 HTTPS 접속 및 다른 프로젝트 도메인도 확인한다. Custom domain의 상속을 변경했다면 별도 커스텀 도메인이 없는 프로젝트 URL이 달라질 수 있다.
 
 ## 3. 일상 개발
+
+v0.2.0 이후에는 최신 `main`에서 PR 브랜치를 만들고 변경·추가 파일만 상대경로에 맞춰 덮어쓴다. `dist/`는 커밋하지 않는다. PR의 build가 통과한 뒤 검토·병합하고 운영 배포를 확인한다. `legacy-moip`와 기존 도메인 및 워크플로를 유지한다.
+
 
 `data/catalog.json` 수정 → `python tools/build.py --update-catalog` → `python -m unittest discover -s tests -v` → PR → 검토 → main 병합. 기존 문서 내용에 없는 사이트 주소나 성과는 추정하여 등록하지 않는다. 새 프로젝트의 공개 여부를 먼저 검토한다.
 

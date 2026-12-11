@@ -1,5 +1,5 @@
 {
-  "version": "0.1.0",
+  "version": "0.2.0",
   "snapshot": "2026-12-10",
   "categories": [
     {
@@ -50,7 +50,7 @@
       "repo": "teamprotofelix.github.io",
       "category": "hub",
       "title": "TeamProtoFelix HQ",
-      "summary": "전체 공개 프로젝트를 탐색하고 공통 문서와 자료를 연결하는 대표 홈페이지.",
+      "summary": "AI와 코딩으로 분야를 초월해 인간 지성의 경계를 탐구하는 연구·창작 본부. 전체 공개 프로젝트와 공통 지식을 연결합니다.",
       "website": "https://teamprotofelix.github.io/",
       "featured": false,
       "source": "new",
