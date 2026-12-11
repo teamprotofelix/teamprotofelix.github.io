@@ -1,5 +1,13 @@
 # Changelog
 
+## v0.6.0 · Global Frontier (PR candidate) · 2026-12-11
+
+- Generate Korean, English and Japanese static pages with native-language selection, remembered preference, localized metadata and shared anchors.
+- Translate core interface, project descriptions, questions, documentary evidence and graph labels; keep original documents and data unchanged except release number.
+- Add multilingual search indexes, responsive navigation, keyboard controls and reduced-motion support.
+- Cache all three pages in the existing HQ-only PWA snapshot; no external runtime translation or CDN.
+- Validate missing translations, shared IDs, metadata, graph parity and cache scope.
+
 ## v0.5.0 · Connected Intelligence (PR candidate) · 2026-12-11
 
 - Add Living Knowledge Constellation: deterministic public graph, neighbor exploration and relation-type filtering.

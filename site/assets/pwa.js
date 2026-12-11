@@ -5,7 +5,7 @@
   if(!install||!update||!state)return;
   let promptEvent=null, reg=null, checking=false, reloadOnChange=false;
   const standalone=()=>matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
-  const setState=text=>{state.textContent=text;};
+  const setState=text=>{state.textContent=window.tpfT?.(text)??text;};
   const refresh=()=>{
     install.hidden=standalone()||!promptEvent;
     if(!navigator.onLine)setState('오프라인 · 저장된 HQ 자료만 이용할 수 있습니다.');

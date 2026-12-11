@@ -38,3 +38,7 @@ CI는 카탈로그·근거 무결성, HTML 생성, 파일 참조, CSV·JSON·Mar
 ## v0.5.0 지식망 및 공개 점검
 
 데이터 변경 후 `python tools/build.py --update-catalog`로 관계와 네 인덱스를 갱신한다. `python tools/check_public.py`는 별도 온라인 점검이며 검토용 보고서만 만든다. 실패해도 기존 배포 데이터는 유지한다. 승인된 점검 기록의 반영은 별도 PR로 진행한다. [세부 절차](CONNECTED_INTELLIGENCE.md).
+
+## v0.6.0 다국어 화면
+
+원본 한국어 데이터를 수정하면 `data/translations.json`의 영문·일문 번역도 함께 검토하고 `python tools/build.py --update-catalog`를 실행한다. 신규 번역 누락은 빌드가 실패한다. 정적 산출물 `index.html`, `index.en.html`, `index.ja.html`과 기존 PWA를 같은 버전으로 배포한다. `tests/browser_frontier.py`에서 세 언어의 검색·화면·키보드 탐색을 점검한다.

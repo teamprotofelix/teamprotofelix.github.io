@@ -1,0 +1,1505 @@
+{
+  "messages": {
+    "* 대표 홈페이지의 신규 예정 주소는 별도이며, 나머지 주소는 원본 문서에 기재된 주소입니다. 링크의 현재 응답이나 서비스 이용 권한을 보장하지 않습니다. 상세 소개가 확인되지 않은 저장소는 미분류로 표시합니다.": {
+      "en": "* The planned HQ address is separate; other addresses come from source documents. Current responses or access rights are not guaranteed. Repositories without a verified description remain unclassified.",
+      "ja": "※ HQの予定アドレスを除き、原文書に記載されたURLです。現在の応答や利用権限は保証しません。詳細未確認のリポジトリは未分類です。"
+    },
+    "AI 기반 지식재산 심사품질 연구 및 학술 교류를 위한 포럼.": {
+      "en": "Forum for AI-based IP examination quality research and academic exchange.",
+      "ja": "AIを用いた知的財産審査品質の研究と学術交流のためのフォーラム。"
+    },
+    "AI 기억·추론·성찰·협업과 인간–AI 공동 창조를 탐구하는 독립 연구 프로젝트.": {
+      "en": "Independent research on AI memory, reasoning, reflection, collaboration and human–AI co-creation.",
+      "ja": "AIの記憶・推論・省察・協働と人間・AIの共創を探る独立研究プロジェクト。"
+    },
+    "AI 심사품질 진단과 근거·규칙·스킬의 관계를 학습하는 오프라인 교육 게임.": {
+      "en": "Offline educational game exploring AI examination quality assessment and the relationships between evidence, rules and skills.",
+      "ja": "AI審査品質診断と根拠・ルール・スキルの関係を学ぶオフライン教育ゲーム。"
+    },
+    "AI·과학 연구": {
+      "en": "AI & Science",
+      "ja": "AI・科学研究"
+    },
+    "AI·인지과학": {
+      "en": "AI & Cognition",
+      "ja": "AI・認知科学"
+    },
+    "AI는 심사 판단의 근거와 일관성을 어떻게 개선하도록 설계할 수 있을까?": {
+      "en": "How might AI be designed to improve the evidence and consistency of examination decisions?",
+      "ja": "審査判断の根拠と一貫性を向上させるため、AIをどのように設計できるか？"
+    },
+    "AI를 공동 탐구의 파트너로 활용하여 관점, 가설, 분석과 창작의 가능성을 넓힙니다.": {
+      "en": "We use AI as a partner in inquiry to expand perspectives, hypotheses, analysis and creative possibilities.",
+      "ja": "AIを共同探究のパートナーとして活用し、視点・仮説・分析・創作の可能性を広げます。"
+    },
+    "AI와 코드로 모델, 실험, 창작 경험을 구현합니다.": {
+      "en": "Build models, experiments and creative experiences with AI and code.",
+      "ja": "AIとコードでモデル、実験、創作体験を実装します。"
+    },
+    "AI와 코딩으로 분야를 초월해 인간 지성의 경계를 탐구하는 연구·창작 본부. 전체 공개 프로젝트와 공통 지식을 연결합니다.": {
+      "en": "A transdisciplinary research and creation headquarters exploring human intellectual frontiers with AI and code. Connects public projects and shared knowledge.",
+      "ja": "AIとコードで分野を超え、人間の知性の境界を探る研究・創作本部。公開プロジェクトと共通知識を結びます。"
+    },
+    "AI와 코딩으로 인간 지성의 경계를 넘어.": {
+      "en": "Beyond human intellectual boundaries with AI and code.",
+      "ja": "AIとコードで人間の知性の境界を越えて。"
+    },
+    "AI의 발명 기여 기록·검증·인정에 관한 독립 연구 플랫폼. 정부 특허청이 아님.": {
+      "en": "Independent research platform for recording, verifying and recognizing AI contributions to inventions. Not a government patent office.",
+      "ja": "AIの発明への貢献の記録・検証・認定に関する独立研究基盤。政府の特許庁ではありません。"
+    },
+    "CONCEPT · 질문 초안. 연결된 문서 근거는 연구 설계의 출처이며 실측 결과가 아닙니다.": {
+      "en": "CONCEPT · Draft question. Linked documentary evidence describes research design, not measured results.",
+      "ja": "CONCEPT · 研究課題案。関連文書は研究設計の出典であり、測定結果ではありません。"
+    },
+    "CSV 다운로드": {
+      "en": "CSV download",
+      "ja": "CSVダウンロード"
+    },
+    "Chrome Manifest V3 기반 반려 AI와 로컬 대화 이력·코딩 지원 실험.": {
+      "en": "Chrome Manifest V3 companion AI experiment with local conversation history and coding assistance.",
+      "ja": "Chrome Manifest V3による伴侶AI、ローカル会話履歴、コーディング支援の実験。"
+    },
+    "Chrome·Edge: 주소창의 설치 아이콘 또는 브라우저 메뉴의 앱 설치. iPhone·iPad Safari: 공유 → 홈 화면에 추가. 지원 및 메뉴 이름은 브라우저에 따라 다릅니다. 외부 사이트·GitHub 문서는 인터넷이 필요합니다.": {
+      "en": "Chrome/Edge: use the address-bar install icon or the browser's install menu. iPhone/iPad Safari: Share → Add to Home Screen. Support and menu names vary by browser. External sites and GitHub documents require internet access.",
+      "ja": "Chrome・Edge：アドレスバーのインストールアイコンまたはブラウザメニュー。iPhone・iPadのSafari：共有 → ホーム画面に追加。対応状況やメニュー名はブラウザによって異なります。外部サイトとGitHub文書にはネット接続が必要です。"
+    },
+    "Dark": {
+      "en": "Dark",
+      "ja": "ダーク"
+    },
+    "GitHub Pages, Actions, 브랜치 보호, 도메인 전환.": {
+      "en": "GitHub Pages, Actions, branch protection and domain migration.",
+      "ja": "GitHub Pages、Actions、ブランチ保護、ドメイン移行。"
+    },
+    "GitHub 전체 저장소 ↗": {
+      "en": "All GitHub repositories ↗",
+      "ja": "GitHubの全リポジトリ ↗"
+    },
+    "HQ 릴리스": {
+      "en": "HQ release",
+      "ja": "HQリリース"
+    },
+    "HQ 오프라인 준비 완료 · 외부 서비스 제외": {
+      "en": "HQ offline ready · External services excluded",
+      "ja": "HQオフライン準備完了・外部サービスを除く"
+    },
+    "HQ, MOIP Gateway, EQAI Ecosystem의 역할과 경계.": {
+      "en": "Roles and boundaries of HQ, MOIP Gateway and EQAI Ecosystem.",
+      "ja": "HQ、MOIP Gateway、EQAI Ecosystemの役割と境界。"
+    },
+    "JavaScript 없이도 전체 프로젝트와 링크를 볼 수 있습니다. 검색·필터만 비활성화됩니다.": {
+      "en": "All projects and links remain available without JavaScript. Search and filters are disabled.",
+      "ja": "JavaScriptなしでも全プロジェクトとリンクを閲覧できます。検索・絞り込みのみ無効になります。"
+    },
+    "LLM 보조 규칙 기반 심사품질 진단의 구조와 가상 사례를 탐색하는 실험 사이트.": {
+      "en": "Experimental site exploring LLM-assisted rule-based examination quality assessment and fictional cases.",
+      "ja": "LLM補助のルールベース審査品質診断の構造と仮想事例を探る実験サイト。"
+    },
+    "LLM 없이 브라우저에서 작동하는 공개 코드 기반 기호주의 AI 실험.": {
+      "en": "Open-code symbolic AI experiment that runs in the browser without an LLM.",
+      "ja": "LLMなしでブラウザ上で動作する公開コードによる記号主義AI実験。"
+    },
+    "Light": {
+      "en": "Light",
+      "ja": "ライト"
+    },
+    "README 조회": {
+      "en": "README lookup",
+      "ja": "README取得"
+    },
+    "README는 AI 스킬·판본·규칙·피드백의 관계를 학습하는 오프라인 HTML5 게임과 가상 시나리오를 설명한다.": {
+      "en": "The README describes an offline HTML5 game and fictional scenarios for learning the relationships between AI skills, versions, rules and feedback.",
+      "ja": "READMEはAIスキル・版・ルール・フィードバックの関係を学ぶオフラインHTML5ゲームと仮想シナリオを説明しています。"
+    },
+    "README는 LLM 보조 규칙 기반 진단과 Evidence Trace Lab을 소개하며 사례·데이터를 가상 DEMO로 한정한다.": {
+      "en": "The README introduces LLM-assisted rule-based assessment and the Evidence Trace Lab; cases and data are limited to fictional demos.",
+      "ja": "READMEはLLM補助のルールベース診断とEvidence Trace Labを紹介し、事例・データを仮想DEMOに限定しています。"
+    },
+    "README는 NOEMA의 브라우저 기반 창작 세계에서 지각·기억·시간·상상력을 질문하며 관람자의 행동을 경험 일부로 삼는다고 설명한다.": {
+      "en": "The README describes NOEMA as a browser-based creative world exploring perception, memory, time and imagination, with visitor actions forming part of the experience.",
+      "ja": "READMEはNOEMAのブラウザ上の創作世界で知覚・記憶・時間・想像力を問い、鑑賞者の行動を体験の一部とすると説明しています。"
+    },
+    "README는 금융 교육용 수치 실험과 시각적 설명으로 추세·지표·위험을 탐구하며 가격 예측을 약속하지 않는다고 설명한다.": {
+      "en": "The README describes numerical experiments and visual explanations for exploring trends, indicators and risk in financial education, without promising price predictions.",
+      "ja": "READMEは金融教育向け数値実験と視覚的説明でトレンド・指標・リスクを探り、価格予測を約束しないと説明しています。"
+    },
+    "README는 독립 서비스, 지식, 연구와 인간 감독을 연결하는 문서·메타데이터 기반 설계도라고 정의한다.": {
+      "en": "The README defines a document- and metadata-based blueprint linking independent services, knowledge, research and human oversight.",
+      "ja": "READMEは独立サービス、知識、研究、人間の監督を結ぶ文書・メタデータベースの設計図と定義しています。"
+    },
+    "README는 로컬 폴더의 동일·유사 미디어를 브라우저에서 탐색하는 설계와 직접 삭제의 영구성을 명시한다.": {
+      "en": "The README describes browser-based discovery of identical or similar media in local folders and notes that direct deletion is permanent.",
+      "ja": "READMEはローカルフォルダの同一・類似メディアをブラウザで探索する設計と、直接削除の永続性を明記しています。"
+    },
+    "README는 브라우저 기반 기호주의 AI 후보 버전이며 실행 시 LLM·모델 가중치·백엔드를 사용하지 않고 PR로 지식과 알고리즘을 갱신한다고 설명한다.": {
+      "en": "The README describes a browser-based symbolic AI candidate that uses no runtime LLM, model weights or backend and updates knowledge and algorithms through PRs.",
+      "ja": "READMEはブラウザベースの記号主義AI候補版で、実行時にLLM・モデル重み・バックエンドを使わず、PRで知識とアルゴリズムを更新すると説明しています。"
+    },
+    "README는 상대론·우주론·인과성을 계산 실험으로 탐구하며 GENESIS-C가 단순 모델의 시공간 유사 거동 가능성을 연구한다고 소개한다.": {
+      "en": "The README introduces computational experiments in relativity, cosmology and causality, and GENESIS-C's investigation of possible spacetime-like behavior in simple models.",
+      "ja": "READMEは相対論・宇宙論・因果性を計算実験で探り、GENESIS-Cが単純モデルの時空に似た挙動の可能性を研究すると紹介しています。"
+    },
+    "README는 여섯 목적지의 세계수 및 갤러리 카드 연결을 설명하고 JS 없이도 링크가 작동하도록 설계했다고 소개한다.": {
+      "en": "The README describes a world tree and gallery cards linking six destinations, designed to retain links without JavaScript.",
+      "ja": "READMEは六つの目的地をつなぐ世界樹とギャラリーカードを説明し、JavaScriptなしでもリンクが機能する設計を紹介しています。"
+    },
+    "README는 합성 데이터와 결정적 규칙으로 체험을 구현하며 VM 여행 시각화는 실제 마이그레이션 측정이 아니라고 명시한다.": {
+      "en": "The README states that the experience uses synthetic data and deterministic rules, and that the VM travel visualization is not a measurement of actual migration.",
+      "ja": "READMEは合成データと決定的ルールで体験を実装し、VM移動の可視化は実際のマイグレーション測定ではないと明記しています。"
+    },
+    "Research Atlas, Question Lab 및 후속 단계의 설계.": {
+      "en": "Design of Research Atlas, Question Lab and later phases.",
+      "ja": "Research Atlas、Question Lab、後続段階の設計。"
+    },
+    "System": {
+      "en": "System",
+      "ja": "システム"
+    },
+    "TeamProtoFelix — AI와 코딩으로 분야를 초월해 인간 지성의 경계를 탐구하는 범학문적 연구·창작팀.": {
+      "en": "TeamProtoFelix — Transdisciplinary research and creation beyond intellectual boundaries through AI and code.",
+      "ja": "TeamProtoFelix — AIとコードで知性の境界を探る学際的研究・創作チーム。"
+    },
+    "TeamProtoFelix 공식 로고": {
+      "en": "Official TeamProtoFelix logo",
+      "ja": "TeamProtoFelix公式ロゴ"
+    },
+    "TeamProtoFelix 홈": {
+      "en": "TeamProtoFelix home",
+      "ja": "TeamProtoFelixホーム"
+    },
+    "TeamProtoFelix는 인공지능과 코딩을 탐구의 도구로 활용하는 범학문적 인간–AI 공동 연구·창작팀입니다. 특정 학문이나 산업에 스스로를 제한하지 않고, 질문을 실험으로, 생각을 코드로, 상상력을 경험으로 바꿉니다.": {
+      "en": "TeamProtoFelix is a transdisciplinary human–AI research and creation team using AI and code as tools of inquiry. We do not restrict ourselves to one discipline or industry: we turn questions into experiments, ideas into code and imagination into experiences.",
+      "ja": "TeamProtoFelixはAIとコードを探究の道具とする学際的な人間・AI共同研究・創作チームです。特定の学問や産業に限定せず、問いを実験へ、考えをコードへ、想像力を体験へと変えます。"
+    },
+    "TeamProtoFelix를 앱으로.": {
+      "en": "Install TeamProtoFelix as an app.",
+      "ja": "TeamProtoFelixをアプリに。"
+    },
+    "{date} 기준 공개 목록. 운영 상태의 실시간 검증 결과가 아닙니다.": {
+      "en": "Public catalog as of {date}. Not a live service status check.",
+      "ja": "{date}時点の公開一覧。稼働状態のリアルタイム検証ではありません。"
+    },
+    "{n}개 열린 탐구 분야 · 하나의 프로젝트는 여러 분야에 속할 수 있습니다. 아래 연결은 HQ의 편집 관점이며 중복 집계됩니다.": {
+      "en": "{n} open research fields. Projects can belong to multiple fields. These are HQ editorial associations and may overlap.",
+      "ja": "{n}の開かれた研究分野。プロジェクトは複数分野に属する場合があります。HQによる編集上の関連付けであり、重複集計されます。"
+    },
+    "{n}개 초기 탐구 질문. 방법과 관련 프로젝트는 편집 제안이며 측정된 결과가 아닙니다.": {
+      "en": "{n} initial research questions. Methods and related projects are editorial proposals, not measured results.",
+      "ja": "{n}の初期研究課題。方法と関連プロジェクトは編集上の提案であり、測定結果ではありません。"
+    },
+    "· 실패와 발견을 다음 질문의 출발점으로.": {
+      "en": "· Turn failures and discoveries into the next question.",
+      "ja": "・失敗と発見を次の問いの出発点に。"
+    },
+    "가상 세계 규칙과 상호작용을 모델링하고 일관성을 검토한다.": {
+      "en": "Model fictional world rules and interactions, then review consistency.",
+      "ja": "仮想世界のルールと相互作用をモデル化し、一貫性を検討します。"
+    },
+    "가상 세계·세계관": {
+      "en": "Virtual Worlds & Worldbuilding",
+      "ja": "仮想世界・世界観"
+    },
+    "가상 세계·세계관 탐색": {
+      "en": "Virtual worlds & worldbuilding exploration",
+      "ja": "仮想世界・世界観の探究"
+    },
+    "가상 세계에서 공간, 규칙, 서사와 행위자를 어떻게 설계할까?": {
+      "en": "How can we design space, rules, narrative and agents in fictional worlds?",
+      "ja": "仮想世界の空間・ルール・物語・行為者をどう設計するか？"
+    },
+    "가상 항해와 천체 관측 시뮬레이션. 실제 천체 관측 도구는 아님.": {
+      "en": "Fictional navigation and astronomical observation simulation; not an actual observation tool.",
+      "ja": "仮想航行と天体観測のシミュレーション。実際の天体観測ツールではありません。"
+    },
+    "가설, 비교 기준, 반증 조건 또는 창작 규칙을 구성합니다.": {
+      "en": "Construct hypotheses, comparison criteria, falsification conditions or creative rules.",
+      "ja": "仮説、比較基準、反証条件、または創作ルールを構成します。"
+    },
+    "가정, 수식, 수치 오차 및 반증 가능한 비교 기준을 기록한다.": {
+      "en": "Record assumptions, equations, numerical errors and falsifiable comparison criteria.",
+      "ja": "仮定、数式、数値誤差、反証可能な比較基準を記録します。"
+    },
+    "개 문서 근거": {
+      "en": " documentary records",
+      "ja": "件の文書根拠"
+    },
+    "개 저장소": {
+      "en": " repositories",
+      "ja": "件のリポジトリ"
+    },
+    "개 질문": {
+      "en": " questions",
+      "ja": "件の問い"
+    },
+    "개 프로젝트": {
+      "en": " projects",
+      "ja": "件のプロジェクト"
+    },
+    "개념 정의와 상호작용 설계를 기록하고 해석의 차이를 검토한다.": {
+      "en": "Record definitions and interaction designs, and examine differences in interpretation.",
+      "ja": "概念の定義と相互作用の設計を記録し、解釈の違いを検討します。"
+    },
+    "개인정보 보호·보안의 독립 감사나 유사 파일의 교환 가능성 증거가 아니다.": {
+      "en": "Not an independent privacy/security audit or evidence that similar files are interchangeable.",
+      "ja": "個人情報保護・セキュリティの独立監査や類似ファイルの互換性の証拠ではありません。"
+    },
+    "검색 결과가 없습니다. 다른 키워드 또는 분야를 선택하세요.": {
+      "en": "No results. Choose another keyword or field.",
+      "ja": "検索結果がありません。別のキーワードまたは分野を選択してください。"
+    },
+    "검증": {
+      "en": "Test",
+      "ja": "検証"
+    },
+    "검토 가능한 지능": {
+      "en": "Inspectable Intelligence",
+      "ja": "検証可能な知能"
+    },
+    "게이트웨이": {
+      "en": "Gateways",
+      "ja": "ゲートウェイ"
+    },
+    "게임·교육": {
+      "en": "Games & Education",
+      "ja": "ゲーム・教育"
+    },
+    "게임의 상호작용과 피드백은 어떻게 학습 기회를 만들까?": {
+      "en": "How might game interaction and feedback create learning opportunities?",
+      "ja": "ゲームの相互作用とフィードバックはどう学習の機会を生み出せるか？"
+    },
+    "경계를 연결하는 연구 지도.": {
+      "en": "A research atlas connecting boundaries.",
+      "ja": "境界をつなぐ研究地図。"
+    },
+    "계층형 심리·다중 페르소나·네트워크 여행을 주제로 한 연구 체험.": {
+      "en": "Research experience exploring layered psychology, multiple personas and network travel.",
+      "ja": "階層型心理・複数ペルソナ・ネットワーク移動を題材とした研究体験。"
+    },
+    "계층형 심리와 다중 페르소나의 연구 설계": {
+      "en": "Research design for layered psychology and multiple personas",
+      "ja": "階層型心理と複数ペルソナの研究設計"
+    },
+    "고전 서부 탐험 게임에서 영감을 받은 독립 팬 리메이크.": {
+      "en": "Independent fan remake inspired by a classic Western exploration game.",
+      "ja": "西部探検のクラシックゲームに着想を得た独立ファンリメイク。"
+    },
+    "고전 육성 시뮬레이션에서 영감을 얻은 독립 창작 게임.": {
+      "en": "Independent creative game inspired by classic character-raising simulations.",
+      "ja": "クラシックな育成シミュレーションに着想を得た独立創作ゲーム。"
+    },
+    "고정 원본 읽기 ↗": {
+      "en": "Read pinned original ↗",
+      "ja": "固定コミットの原文を読む ↗"
+    },
+    "고정 커밋 README에 등록된 문서 근거; 실측 아님": {
+      "en": "Documentary evidence registered at a pinned README commit; not measured",
+      "ja": "固定コミットREADMEに登録された文書根拠。実測ではない"
+    },
+    "고정 커밋의 공개 README 도입부를 읽고 문서에 명시된 설명 및 범위를 요약": {
+      "en": "Read the introduction of the public README at a pinned commit and summarized its stated description and scope.",
+      "ja": "固定コミットの公開READMEの導入部を読み、文書に明記された説明と範囲を要約。"
+    },
+    "공간, 서사, 가상 행위자": {
+      "en": "Space, narrative and fictional agents",
+      "ja": "空間、物語、仮想の行為者"
+    },
+    "공개 가능한 지식과 방법을 나누고 다음 질문으로 연결합니다.": {
+      "en": "Share publishable knowledge and methods and connect them to the next question.",
+      "ja": "公開可能な知識と方法を共有し、次の問いにつなぎます。"
+    },
+    "공개 문서 근거": {
+      "en": "Public documentary evidence",
+      "ja": "公開文書の根拠"
+    },
+    "공개 및 검토 정책 ↗": {
+      "en": "Publication and review policy ↗",
+      "ja": "公開・レビュー方針 ↗"
+    },
+    "공개 승인·근거 수준·연구 기록 기준.": {
+      "en": "Publication approval, evidence levels and research record criteria.",
+      "ja": "公開承認、根拠の水準、研究記録基準。"
+    },
+    "공개 원본을 고정 커밋으로 연결하고 문서에서 확인한 내용과 한계를 구분합니다.": {
+      "en": "Connect to public originals at pinned commits and distinguish documented findings from limitations.",
+      "ja": "公開原文を固定コミットで結び、文書から確認した内容と限界を区別します。"
+    },
+    "공개 원본의 언어는 저장소마다 다릅니다. HQ 번역은 편집 요약의 번역이며 원문·JSON·CSV·Markdown은 원래 언어를 유지합니다.": {
+      "en": "Original source languages vary by repository. HQ translations render editorial summaries; source documents, JSON, CSV and Markdown retain their original languages.",
+      "ja": "公開原文の言語はリポジトリごとに異なります。HQ翻訳は編集要約の翻訳であり、原文・JSON・CSV・Markdownは元の言語を維持します。"
+    },
+    "공개 저장소 · 스냅샷": {
+      "en": "Public repositories · snapshot",
+      "ja": "公開リポジトリ・スナップショット"
+    },
+    "공개 저장소의 이름, 분류, 소개, 확인된 링크.": {
+      "en": "Names, categories, descriptions and documented links of public repositories.",
+      "ja": "公開リポジトリの名称、分類、紹介、確認されたリンク。"
+    },
+    "공개 카탈로그의 편집 연구 분야 태그": {
+      "en": "Editorial research field tag in the public catalog",
+      "ja": "公開カタログの編集上の研究分野タグ"
+    },
+    "공개 코드로 표현하는 기호 지능": {
+      "en": "Symbolic intelligence expressed in open code",
+      "ja": "公開コードで表現する記号知能"
+    },
+    "공개 프로젝트 카탈로그": {
+      "en": "Public project catalog",
+      "ja": "公開プロジェクトカタログ"
+    },
+    "공개 프로젝트 탐색 지도.": {
+      "en": "Explore public projects.",
+      "ja": "公開プロジェクトの探索地図。"
+    },
+    "공공 업무 연속성, 전문 판단과 책임": {
+      "en": "Public-sector continuity, expert judgment and responsibility",
+      "ja": "公共業務の継続性、専門判断、責任"
+    },
+    "공공 업무의 지식과 절차를 어떻게 연결해 업무 연속성을 지원할 수 있을까?": {
+      "en": "How can public-sector knowledge and procedures be connected to support operational continuity?",
+      "ja": "公共業務の知識と手順をどのように結び、業務継続を支援できるか？"
+    },
+    "공공행정·거버넌스": {
+      "en": "Public Administration & Governance",
+      "ja": "公共行政・ガバナンス"
+    },
+    "공식 기관 시스템이나 실제 공동 운영을 의미하지 않는다.": {
+      "en": "Does not imply an official institutional system or actual joint operation.",
+      "ja": "公式機関のシステムや実際の共同運用を意味しません。"
+    },
+    "공유": {
+      "en": "Share",
+      "ja": "共有"
+    },
+    "과거 관찰값이며 서비스 기능·가용성 보장 아님.": {
+      "en": "Historical observations, not a guarantee of functionality or availability.",
+      "ja": "過去の観察値であり、機能・可用性の保証ではありません。"
+    },
+    "과제 설계와 피드백, 사용성 및 학습 평가 조건을 비교한다.": {
+      "en": "Compare task design, feedback, usability and learning evaluation conditions.",
+      "ja": "課題設計、フィードバック、使いやすさ、学習評価条件を比較します。"
+    },
+    "관계": {
+      "en": "Relations",
+      "ja": "関係"
+    },
+    "관계 유형": {
+      "en": "Relation type",
+      "ja": "関係の種類"
+    },
+    "교육·게임": {
+      "en": "Education & Games",
+      "ja": "教育・ゲーム"
+    },
+    "교육용 시나리오와 가상 경제 모형의 가정을 구분한다.": {
+      "en": "Distinguish the assumptions of educational scenarios and fictional economic models.",
+      "ja": "教育用シナリオと仮想経済モデルの仮定を区別します。"
+    },
+    "구현": {
+      "en": "Build",
+      "ja": "実装"
+    },
+    "규칙 기반 예제와 오류 사례를 비교하고 추론 경로를 살핀다.": {
+      "en": "Compare rule-based examples and errors, and inspect reasoning paths.",
+      "ja": "ルールベースの例と誤りを比較し、推論経路を検討します。"
+    },
+    "규칙 진단과 가상 사례": {
+      "en": "Rule-based assessment and fictional cases",
+      "ja": "ルール診断と仮想事例"
+    },
+    "규칙·사례·근거 연결의 재현성과 전문가 검토를 비교한다.": {
+      "en": "Compare reproducibility of rule, case and evidence connections with expert review.",
+      "ja": "ルール・事例・根拠の関連付けの再現性と専門家レビューを比較します。"
+    },
+    "규칙·추론": {
+      "en": "Rules & reasoning",
+      "ja": "ルール・推論"
+    },
+    "그래프 JSON ↓": {
+      "en": "Graph JSON ↓",
+      "ja": "グラフJSON ↓"
+    },
+    "근거 JSON ↓": {
+      "en": "Evidence JSON ↓",
+      "ja": "根拠JSON ↓"
+    },
+    "근거 중심 심사품질 AI, 업무 지원, 연구·교육을 연결하는 서비스 허브.": {
+      "en": "Service hub connecting evidence-based examination quality AI, work support, research and education.",
+      "ja": "根拠重視の審査品質AI、業務支援、研究・教育を結ぶサービスハブ。"
+    },
+    "근거 중심 판단과 발명 기여의 기록": {
+      "en": "Evidence-based judgment and records of inventive contributions",
+      "ja": "根拠重視の判断と発明への貢献記録"
+    },
+    "근거, 규칙, 전문 판단과 학술 연구": {
+      "en": "Evidence, rules, expert judgment and academic research",
+      "ja": "根拠、ルール、専門判断、学術研究"
+    },
+    "근거와 인간의 최종 판단을 존중하며, 연구 가설·측정 결과·가상 세계를 구분합니다. 공식 행정 시스템, 검증된 과학적 성과 또는 투자자문을 표방하지 않습니다.": {
+      "en": "We respect evidence and final human judgment, distinguishing hypotheses, measured results and fictional worlds. We do not claim to be an official administrative system, verified scientific achievement or investment advice.",
+      "ja": "根拠と人間の最終判断を尊重し、研究仮説・測定結果・仮想世界を区別します。公式行政システム、検証済み科学成果、投資助言を標榜しません。"
+    },
+    "근거와 판단": {
+      "en": "Evidence and Judgment",
+      "ja": "根拠と判断"
+    },
+    "근거의 한계": {
+      "en": "Limitations of the evidence",
+      "ja": "根拠の限界"
+    },
+    "금융 및 경제 의사결정의 불확실성을 어떻게 학습하고 모델링할까?": {
+      "en": "How can we learn about and model uncertainty in financial and economic decisions?",
+      "ja": "金融・経済の意思決定における不確実性をどう学び、モデル化できるか？"
+    },
+    "금융·경제": {
+      "en": "Finance & Economics",
+      "ja": "金融・経済"
+    },
+    "기록 상태": {
+      "en": "Record stage",
+      "ja": "記録の段階"
+    },
+    "기억, 규칙, 추론과 협업": {
+      "en": "Memory, rules, reasoning and collaboration",
+      "ja": "記憶、ルール、推論、協働"
+    },
+    "기억, 추론, 기호 지능, 계산 실험": {
+      "en": "Memory, reasoning, symbolic intelligence and computational experiments",
+      "ja": "記憶、推論、記号知能、計算実験"
+    },
+    "기억·명상·창조를 주제로 한 디지털 창작 공간.": {
+      "en": "Digital creative space exploring memory, meditation and creation.",
+      "ja": "記憶・瞑想・創造をテーマとしたデジタル創作空間。"
+    },
+    "기억과 규칙, 추론을 어떻게 검토 가능한 코드로 표현할 수 있을까?": {
+      "en": "How can memory, rules and reasoning be expressed as inspectable code?",
+      "ja": "記憶・ルール・推論をどう検証可能なコードで表現できるか？"
+    },
+    "기존 7개 카테고리로 탐색하거나 Research Atlas의 복수 학문 태그로 프로젝트를 찾아보세요.": {
+      "en": "Explore seven existing categories or use the Research Atlas's multiple disciplinary tags.",
+      "ja": "既存の7カテゴリー、またはResearch Atlasの複数学問タグでプロジェクトを探せます。"
+    },
+    "기타·미분류": {
+      "en": "Other & Unclassified",
+      "ja": "その他・未分類"
+    },
+    "기호, 의미, 지각과 성찰": {
+      "en": "Signs, meaning, perception and reflection",
+      "ja": "記号、意味、知覚、省察"
+    },
+    "기호·기억·지각을 디지털 경험에서 어떻게 표현할 수 있을까?": {
+      "en": "How can signs, memory and perception be expressed in digital experiences?",
+      "ja": "記号・記憶・知覚をデジタル体験でどう表現できるか？"
+    },
+    "낚시·방치형 플레이와 물고기 도감을 결합한 정적 게임.": {
+      "en": "Static game combining fishing, idle play and a fish encyclopedia.",
+      "ja": "釣り・放置型プレイ・魚図鑑を組み合わせた静的ゲーム。"
+    },
+    "난 상태 비교·관리 가이드·일기장용 정적 웹사이트.": {
+      "en": "Static website for comparing orchid conditions, care guidance and journaling.",
+      "ja": "ランの状態比較、管理ガイド、日記のための静的ウェブサイト。"
+    },
+    "노드": {
+      "en": "Nodes",
+      "ja": "ノード"
+    },
+    "놀이와 학습": {
+      "en": "Play and Learning",
+      "ja": "遊びと学習"
+    },
+    "다중 분야 분류, 질문과 관련 프로젝트.": {
+      "en": "Multi-domain classification, questions and related projects.",
+      "ja": "複数分野分類、問い、関連プロジェクト。"
+    },
+    "도구 개발": {
+      "en": "Tool development",
+      "ja": "ツール開発"
+    },
+    "도구·생활": {
+      "en": "Tools & Everyday Life",
+      "ja": "ツール・生活"
+    },
+    "독립 서비스의 연합형 설계": {
+      "en": "Federated design of independent services",
+      "ja": "独立サービスの連合型設計"
+    },
+    "동일·유사 이미지 및 동영상을 찾는 Windows 데스크톱 앱.": {
+      "en": "Windows desktop app for finding identical or similar images and videos.",
+      "ja": "同一・類似の画像と動画を探すWindowsデスクトップアプリ。"
+    },
+    "등록 문서 근거": {
+      "en": "Registered documentary evidence",
+      "ja": "登録済み文書根拠"
+    },
+    "디자인·미학·예술": {
+      "en": "Design, Aesthetics & Art",
+      "ja": "デザイン・美学・芸術"
+    },
+    "로컬 미디어 정리와 데이터 보호": {
+      "en": "Local media organization and data protection",
+      "ja": "ローカルメディア整理とデータ保護"
+    },
+    "로컬 처리, 기능 시험, 오류 복구 및 사용 편의성을 검토한다.": {
+      "en": "Review local processing, functional tests, error recovery and usability.",
+      "ja": "ローカル処理、機能試験、エラー回復、使いやすさを検討します。"
+    },
+    "링크·README 점검: 아직 승인된 점검 기록이 없습니다. 현재 운영 상태를 확인한 것이 아닙니다.": {
+      "en": "Link/README audit: no approved audit record yet. Current service status has not been verified.",
+      "ja": "リンク・README点検：承認済みの点検記録はまだありません。現在の稼働状態を確認したものではありません。"
+    },
+    "마녀 아라 · 달빛 사냥": {
+      "en": "Witch Ara · Moonlight Hunt",
+      "ja": "魔女アラ・月光の狩り"
+    },
+    "마녀 캐릭터의 스프라이트와 액션을 구현한 게임 프로젝트.": {
+      "en": "Game project featuring witch character sprites and action.",
+      "ja": "魔女キャラクターのスプライトとアクションを実装したゲーム。"
+    },
+    "마녀의 여행": {
+      "en": "Witch's Journey",
+      "ja": "魔女の旅"
+    },
+    "마쿠쉬 화학 청구항 구조와 AI 증거 초안 탐색 연구.": {
+      "en": "Research into Markush chemical claim structures and AI-assisted evidence drafts.",
+      "ja": "マーカッシュ化学クレーム構造とAIによる根拠案の探究研究。"
+    },
+    "메뉴": {
+      "en": "Menu",
+      "ja": "メニュー"
+    },
+    "모델": {
+      "en": "Model",
+      "ja": "モデル"
+    },
+    "모의 업무 흐름과 권한 경계를 모델링한다.": {
+      "en": "Model simulated work flows and authority boundaries.",
+      "ja": "模擬業務フローと権限の境界をモデル化します。"
+    },
+    "문서 근거": {
+      "en": "Documentary evidence",
+      "ja": "文書根拠"
+    },
+    "문서 근거 · 실측 아님": {
+      "en": "Documentary evidence · Not measured results",
+      "ja": "文書根拠・実測ではない"
+    },
+    "문서 근거는 프로젝트가 설명하는 연구 설계·기능의 기록입니다. 실측 결과, 독립 성능 검증, 공식 권한 또는 서비스 가용성을 뜻하지 않습니다.": {
+      "en": "Documentary evidence records the research design and features described by projects. It does not establish measured results, independent performance validation, official authority or service availability.",
+      "ja": "文書根拠はプロジェクトが説明する研究設計・機能の記録です。実測結果、独立した性能検証、公式権限、サービスの稼働状況を示すものではありません。"
+    },
+    "문서에 확인된 사이트 주소*": {
+      "en": "Documented site addresses*",
+      "ja": "文書で確認したサイトURL※"
+    },
+    "문제와 가치, 범위와 성공 조건을 정의합니다.": {
+      "en": "Define the problem, values, scope and success criteria.",
+      "ja": "問題、価値、範囲、成功条件を定義します。"
+    },
+    "물리 모델을 시각 예술로 표현하는 탐구 가능성. 공동 구현이나 실측 근거 없음.": {
+      "en": "Possibility of expressing physical models as visual art. No joint implementation or measured evidence.",
+      "ja": "物理モデルを視覚芸術で表現する探究の可能性。共同実装や実測根拠はありません。"
+    },
+    "미디어 정리와 생활 도구": {
+      "en": "Media organization and everyday tools",
+      "ja": "メディア整理と生活ツール"
+    },
+    "미적 경험의 보편적 우월성을 단정하지 않는다.": {
+      "en": "Does not assert universal superiority of an aesthetic experience.",
+      "ja": "美的体験の普遍的な優越性を断定しません。"
+    },
+    "미적 경험의 보편적 우월성이나 AI의 주관적 경험을 입증하지 않는다.": {
+      "en": "Does not establish aesthetic superiority or AI subjective experience.",
+      "ja": "美的優越性やAIの主観的体験を証明しません。"
+    },
+    "반복적 문제를 코드로 해결할 때 사용성과 데이터 보호를 어떻게 함께 고려할까?": {
+      "en": "How can we address usability and data protection when solving recurring problems with code?",
+      "ja": "繰り返される問題をコードで解決する際、使いやすさとデータ保護をどう両立できるか？"
+    },
+    "발전 로드맵": {
+      "en": "Development roadmap",
+      "ja": "開発ロードマップ"
+    },
+    "방법론": {
+      "en": "Method",
+      "ja": "方法論"
+    },
+    "버전별 목표, 지식 축적과 연구 탐색 계획.": {
+      "en": "Version goals, knowledge accumulation and research exploration plan.",
+      "ja": "バージョン別目標、知識蓄積、研究探索計画。"
+    },
+    "번역 및 국제 접근성": {
+      "en": "Translation & international access",
+      "ja": "翻訳と国際アクセス"
+    },
+    "범용지능이나 AI 의식의 입증은 아니다.": {
+      "en": "Not evidence of general intelligence or AI consciousness.",
+      "ja": "汎用知能やAIの意識の証明ではありません。"
+    },
+    "범학문적 연구·창작팀의 정체성과 책임 있는 탐구.": {
+      "en": "Identity of a transdisciplinary research and creation team and responsible inquiry.",
+      "ja": "学際的研究・創作チームのアイデンティティと責任ある探究。"
+    },
+    "법률 판단의 정확도나 실제 업무 성과는 여기서 입증하지 않는다.": {
+      "en": "This does not establish the accuracy of legal judgments or actual work outcomes.",
+      "ja": "法的判断の正確性や実際の業務成果をここで立証するものではありません。"
+    },
+    "변경 제안": {
+      "en": "Proposed change",
+      "ja": "変更提案"
+    },
+    "별빛 공녀": {
+      "en": "Starlight Princess",
+      "ja": "星明かりの公女"
+    },
+    "보안·개인정보 보호의 독립 감사 결과는 아니다.": {
+      "en": "Not an independent security or privacy audit.",
+      "ja": "セキュリティ・個人情報保護の独立監査結果ではありません。"
+    },
+    "본문 바로가기": {
+      "en": "Skip to main content",
+      "ja": "本文へ移動"
+    },
+    "분야": {
+      "en": "Categories",
+      "ja": "カテゴリー"
+    },
+    "분야 선택": {
+      "en": "Choose category",
+      "ja": "カテゴリーを選択"
+    },
+    "분야는 달라도, 호기심에는 경계가 없습니다.": {
+      "en": "Different disciplines. Boundless curiosity.",
+      "ja": "分野は違っても、好奇心に境界はありません。"
+    },
+    "분야를 넘어 이어지는 질문과 지식. 한 노드를 선택하면 직접 연결된 이웃과 근거를 탐색합니다.": {
+      "en": "Questions and knowledge across disciplines. Select a node to explore its immediate neighbors and evidence.",
+      "ja": "分野を超えてつながる問いと知識。ノードを選択して直接つながる項目と根拠を探ります。"
+    },
+    "분야에 적합한 시험과 검토로 결과를 확인합니다.": {
+      "en": "Check results with tests and review appropriate to each discipline.",
+      "ja": "分野に適した試験とレビューで結果を確認します。"
+    },
+    "불확실성에 대한 인지와 금융 의사결정의 관계를 탐구할 수 있다는 제안. 검증되지 않음.": {
+      "en": "Proposal to explore the relation between perception of uncertainty and financial decisions. Unverified.",
+      "ja": "不確実性の認知と金融意思決定の関係を探る提案。未検証です。"
+    },
+    "브라우저 기반 미니게임 컬렉션.": {
+      "en": "Browser-based mini-game collection.",
+      "ja": "ブラウザベースのミニゲーム集。"
+    },
+    "브라우저 도구와 미디어 정리 서비스를 연결하는 유틸리티 디렉터리.": {
+      "en": "Utility directory linking browser tools and media organization services.",
+      "ja": "ブラウザツールとメディア整理サービスを結ぶユーティリティ一覧。"
+    },
+    "브라우저에서 로컬 이미지·동영상 중복을 탐색하는 미디어 정리 도구.": {
+      "en": "Browser tool for finding duplicate local images and videos.",
+      "ja": "ローカル画像・動画の重複を探すブラウザ用メディア整理ツール。"
+    },
+    "브라우저의 앱 설치 또는 홈 화면 추가 메뉴를 사용하세요.": {
+      "en": "Use the browser's app install or Add to Home Screen menu.",
+      "ja": "ブラウザのアプリインストールまたはホーム画面に追加メニューを利用してください。"
+    },
+    "비전, 헌장, 연구 방법론, 발전 계획과 기존 운영 자료를 공개 지식으로 연결합니다.": {
+      "en": "Connect the vision, charter, research method, development plan and operational guides as shared knowledge.",
+      "ja": "ビジョン、憲章、研究方法、開発計画、運用資料を公開知識として結びます。"
+    },
+    "비전과 운영 원칙": {
+      "en": "Vision and operating principles",
+      "ja": "ビジョンと運用原則"
+    },
+    "사이트 HEAD 응답": {
+      "en": "Site HEAD responses",
+      "ja": "サイトHEAD応答"
+    },
+    "상세 미확인 프로젝트: 관계를 부여하지 않았습니다.": {
+      "en": "Project details unverified: no relations assigned.",
+      "ja": "詳細未確認のプロジェクト：関係は付与していません。"
+    },
+    "상세 소개 미확인. 원본 저장소에서 확인할 수 있습니다.": {
+      "en": "Detailed description unverified. See the original repository.",
+      "ja": "詳細紹介は未確認です。元のリポジトリで確認できます。"
+    },
+    "상호작용, 피드백과 학습": {
+      "en": "Interaction, feedback and learning",
+      "ja": "相互作用、フィードバック、学習"
+    },
+    "상호작용과 디지털 미학": {
+      "en": "Interaction and digital aesthetics",
+      "ja": "相互作用とデジタル美学"
+    },
+    "상호작용과 미적 경험": {
+      "en": "Interaction and aesthetic experience",
+      "ja": "相互作用と美的体験"
+    },
+    "상황별 일본어 회화, 듣기와 문장 조립을 연습하는 웹게임.": {
+      "en": "Web game for practicing Japanese conversation, listening and sentence construction in context.",
+      "ja": "場面別の日本語会話、聞き取り、文の組み立てを練習するウェブゲーム。"
+    },
+    "새 물리 법칙의 발견 또는 실험적 검증을 주장하지 않는다.": {
+      "en": "Does not claim discovery of new physical laws or experimental verification.",
+      "ja": "新たな物理法則の発見や実験的検証を主張しません。"
+    },
+    "새 물리 법칙의 발견이나 수치 모델의 실제 타당성을 입증하지 않는다.": {
+      "en": "Does not establish discovery of new physical laws or real-world validity of numerical models.",
+      "ja": "新しい物理法則の発見や数値モデルの実際の妥当性を立証しません。"
+    },
+    "새 버전 적용": {
+      "en": "Apply new version",
+      "ja": "新バージョンを適用"
+    },
+    "새 버전 준비 완료 · 적용하기 ↗": {
+      "en": "New version ready · Apply ↗",
+      "ja": "新バージョン準備完了・適用 ↗"
+    },
+    "새 버전 준비 중 · 완료 후 적용 버튼이 나타납니다.": {
+      "en": "Preparing new version · Apply button appears when ready.",
+      "ja": "新バージョンを準備中・完了後に適用ボタンが表示されます。"
+    },
+    "새 버전 확인 중…": {
+      "en": "Checking for a new version…",
+      "ja": "新バージョンを確認中…"
+    },
+    "새 버전이 준비되었습니다. 새 버전 적용 버튼을 눌러 주세요.": {
+      "en": "A new version is ready. Select Apply new version.",
+      "ja": "新バージョンの準備ができました。「新バージョンを適用」を選択してください。"
+    },
+    "생성형 AI 기반 심사품질 진단 연구의 모의 데이터 기반 전시.": {
+      "en": "Exhibition of generative-AI examination quality assessment research using simulated data.",
+      "ja": "生成AIによる審査品質診断研究の模擬データに基づく展示。"
+    },
+    "생활 속 공학": {
+      "en": "Everyday Engineering",
+      "ja": "日常の工学"
+    },
+    "서비스 관문, 심사품질 생태계, AI 연구와 창작을 대표하는 선택형 소개.": {
+      "en": "Selected introductions representing service gateways, examination quality ecosystems, AI research and creation.",
+      "ja": "サービスの入口、審査品質エコシステム、AI研究・創作を代表する選択型の紹介。"
+    },
+    "선택한 연구 노드와 인접 관계의 시각화": {
+      "en": "Visualization of the selected research node and adjacent relations",
+      "ja": "選択された研究ノードと隣接関係の可視化"
+    },
+    "선택한 유형의 관계가 없습니다.": {
+      "en": "No relations of the selected type.",
+      "ja": "選択した種類の関係はありません。"
+    },
+    "설치 방법 및 오프라인 범위": {
+      "en": "Installation and offline scope",
+      "ja": "インストール方法とオフライン範囲"
+    },
+    "설치 방법, 캐시 범위 및 업데이트 정책.": {
+      "en": "Installation, cache scope and update policy.",
+      "ja": "インストール方法、キャッシュ範囲、更新方針。"
+    },
+    "성찰": {
+      "en": "Reflect",
+      "ja": "省察"
+    },
+    "세계수와 여섯 창작 세계": {
+      "en": "World tree and six creative worlds",
+      "ja": "世界樹と六つの創作世界"
+    },
+    "세계의 규칙": {
+      "en": "Rules of Worlds",
+      "ja": "世界のルール"
+    },
+    "스킬과 근거를 배우는 교육 게임": {
+      "en": "Educational game for learning skills and evidence",
+      "ja": "スキルと根拠を学ぶ教育ゲーム"
+    },
+    "스파이더 솔리테어와 판타지 보스 전투를 결합한 웹게임.": {
+      "en": "Web game combining Spider Solitaire and fantasy boss battles.",
+      "ja": "スパイダーソリティアとファンタジーのボス戦を組み合わせたウェブゲーム。"
+    },
+    "승인된 점검 기록": {
+      "en": "Approved audit record",
+      "ja": "承認済み点検記録"
+    },
+    "시공간, 인과성, 수학적 모델": {
+      "en": "Spacetime, causality and mathematical models",
+      "ja": "時空、因果性、数学的モデル"
+    },
+    "시공간·상대론·인과 구조를 계산 실험과 AI 지원 탐구로 살펴보는 연구·교육 플랫폼.": {
+      "en": "Research and education platform exploring spacetime, relativity and causal structures through computational experiments and AI-assisted inquiry.",
+      "ja": "時空・相対論・因果構造を計算実験とAI支援探究で調べる研究・教育基盤。"
+    },
+    "시공간·인과성·정보 전달을 계산 모델로 어떻게 탐색할 수 있을까?": {
+      "en": "How can spacetime, causality and information transfer be explored through computational models?",
+      "ja": "時空・因果性・情報伝達を計算モデルでどう探究できるか？"
+    },
+    "시공간과 인과": {
+      "en": "Spacetime and Causality",
+      "ja": "時空と因果"
+    },
+    "시공간과 인과 구조의 계산 탐구": {
+      "en": "Computational inquiry into spacetime and causal structures",
+      "ja": "時空と因果構造の計算探究"
+    },
+    "시뮬레이션": {
+      "en": "Simulation",
+      "ja": "シミュレーション"
+    },
+    "실선: 주제 · 이중/굵은 선: 문서 · 점선: 제안. 배치는 시각적 편의이며 거리나 크기는 중요도를 뜻하지 않습니다.": {
+      "en": "Solid: thematic · Thick: documentary · Dotted: proposed. Layout is for visual convenience; distance and size do not indicate importance.",
+      "ja": "実線：主題・太線：文書・点線：提案。配置は視覚的な便宜のためであり、距離や大きさは重要度を表しません。"
+    },
+    "실용공학·일상": {
+      "en": "Applied Engineering & Everyday Life",
+      "ja": "実用工学・日常"
+    },
+    "실제 시스템 연동 또는 검증된 연구 성과가 아닙니다.": {
+      "en": "Not an actual system integration or verified research result.",
+      "ja": "実際のシステム連携や検証済み研究成果ではありません。"
+    },
+    "실제 우주 항해·천체 관측이나 운영 접속 시험 결과가 아니다.": {
+      "en": "Not actual space navigation, astronomical observation or operational access test results.",
+      "ja": "実際の宇宙航行・天体観測や稼働接続試験の結果ではありません。"
+    },
+    "실제 투자 수익·예측 정확도·투자 자문을 입증하지 않는다.": {
+      "en": "Does not establish actual investment returns, prediction accuracy or investment advice.",
+      "ja": "実際の投資収益・予測精度・投資助言を立証しません。"
+    },
+    "실제 특허 데이터·KIPRIS 호출이나 심사 정확도 검증을 입증하지 않는다.": {
+      "en": "Does not establish actual patent data or KIPRIS calls, or validation of examination accuracy.",
+      "ja": "実際の特許データ・KIPRIS呼び出しや審査精度の検証を立証しません。"
+    },
+    "실제 평가 엔진·공식 권한·배포된 시스템 통합 또는 가용성 측정의 증거가 아니다.": {
+      "en": "Not evidence of a working evaluation engine, official authority, deployed system integration or measured availability.",
+      "ja": "実際の評価エンジン・公式権限・配備済みシステム連携・可用性測定の証拠ではありません。"
+    },
+    "실제 학습 효과 또는 법적 판단의 정확도 측정이 아니다.": {
+      "en": "Not a measurement of actual learning effects or legal judgment accuracy.",
+      "ja": "実際の学習効果や法的判断の正確性の測定ではありません。"
+    },
+    "실제 학습 효과에 대한 측정 결과는 이 기록에 없다.": {
+      "en": "This record contains no measurements of actual learning outcomes.",
+      "ja": "この記録には実際の学習効果の測定結果はありません。"
+    },
+    "실측 연구 등록": {
+      "en": "Measured research records",
+      "ja": "実測研究の登録"
+    },
+    "실패, 불확실성, 한계와 예상 밖의 결과를 기록합니다.": {
+      "en": "Record failures, uncertainties, limitations and unexpected results.",
+      "ja": "失敗、不確実性、限界、予期しない結果を記録します。"
+    },
+    "실행 성능·범용지능·자율 자기수정·AI 의식의 증거가 아니다.": {
+      "en": "Not evidence of runtime performance, general intelligence, autonomous self-modification or AI consciousness.",
+      "ja": "実行性能・汎用知能・自律的自己修正・AI意識の証拠ではありません。"
+    },
+    "심리학·기호학·철학": {
+      "en": "Psychology, Semiotics & Philosophy",
+      "ja": "心理学・記号論・哲学"
+    },
+    "심리학적 인과관계 또는 치료 효과를 주장하지 않는다.": {
+      "en": "Does not claim psychological causation or therapeutic effects.",
+      "ja": "心理学的因果関係や治療効果を主張しません。"
+    },
+    "심사 오류를 소재로 한 비공식 독립 창작 액션 게임.": {
+      "en": "Unofficial independent action game themed around examination errors.",
+      "ja": "審査エラーを題材とした非公式の独立創作アクションゲーム。"
+    },
+    "심사품질 AI 서비스와 연구 프로젝트의 통합 진입 관문.": {
+      "en": "Unified gateway to examination quality AI services and research projects.",
+      "ja": "審査品質AIサービスと研究プロジェクトへの統合入口。"
+    },
+    "심사품질 생태계의 서비스 관계, 지식 구조, 원칙과 거버넌스를 연결하는 설계도.": {
+      "en": "Blueprint linking service relationships, knowledge structures, principles and governance in the examination quality ecosystem.",
+      "ja": "審査品質エコシステムのサービス関係、知識構造、原則、ガバナンスを結ぶ設計図。"
+    },
+    "아래 영역은 연구 관심사의 예시입니다. 기존 저장소의 분류나 입증된 연구 성과를 뜻하지 않습니다.": {
+      "en": "These fields illustrate research interests; they do not imply repository classifications or demonstrated research achievements.",
+      "ja": "以下は研究関心の例であり、既存リポジトリの分類や立証された研究成果を示すものではありません。"
+    },
+    "아스트라호 관련 여섯 창작 세계를 연결하는 시각적 관문.": {
+      "en": "Visual gateway connecting six creative worlds related to AstraHo.",
+      "ja": "アストラ号に関連する六つの創作世界を結ぶ視覚的な入口。"
+    },
+    "아스트라호의 공간·승무원·항해를 탐색하는 창작 세계.": {
+      "en": "Creative world exploring AstraHo's spaces, crew and voyages.",
+      "ja": "アストラ号の空間・乗組員・航海を探る創作世界。"
+    },
+    "앱 모드 · 외부 서비스는 인터넷 연결이 필요합니다.": {
+      "en": "App mode · External services require internet access.",
+      "ja": "アプリモード・外部サービスにはネット接続が必要です。"
+    },
+    "앱 복구": {
+      "en": "App recovery",
+      "ja": "アプリ復旧"
+    },
+    "앱 설치": {
+      "en": "Install app",
+      "ja": "アプリをインストール"
+    },
+    "앱 설치 및 오프라인": {
+      "en": "App installation and offline access",
+      "ja": "アプリのインストールとオフライン"
+    },
+    "언어 선택": {
+      "en": "Choose language",
+      "ja": "言語を選択"
+    },
+    "언어 전환, 검색, 원문 보존 및 접근성 정책.": {
+      "en": "Language switching, search, source preservation and accessibility policy.",
+      "ja": "言語切替、検索、原文保持、アクセシビリティ方針。"
+    },
+    "업데이트 확인": {
+      "en": "Check for updates",
+      "ja": "更新を確認"
+    },
+    "업데이트 확인 실패 · 연결 상태를 확인한 뒤 다시 시도하세요.": {
+      "en": "Update check failed · Check your connection and try again.",
+      "ja": "更新確認に失敗・接続状態を確認して再試行してください。"
+    },
+    "업데이트 확인 요청 완료 · 새 버전이 발견되면 안내합니다.": {
+      "en": "Update check requested · You will be notified if a new version is found.",
+      "ja": "更新確認を要求しました・新バージョンが見つかればお知らせします。"
+    },
+    "업무 모델링": {
+      "en": "Workflow modeling",
+      "ja": "業務モデリング"
+    },
+    "업무 연속성": {
+      "en": "Operational Continuity",
+      "ja": "業務継続"
+    },
+    "업무연속성 훈련 및 AI 연결용 그림자 포털. 공식 행정처분 시스템이 아님.": {
+      "en": "Shadow portal for operational continuity exercises and AI connections; not an official administrative decision system.",
+      "ja": "業務継続訓練とAI接続用のシャドーポータル。公式行政処分システムではありません。"
+    },
+    "여러 웹게임과 수련장 체험을 연결하는 게임 포털.": {
+      "en": "Game portal linking web games and training-ground experiences.",
+      "ja": "複数のウェブゲームと訓練場体験を結ぶゲームポータル。"
+    },
+    "연결된 근거 자료 없음.": {
+      "en": "No linked evidence records.",
+      "ja": "関連する根拠資料はありません。"
+    },
+    "연결된 탐구 질문": {
+      "en": "Linked research questions",
+      "ja": "関連研究課題"
+    },
+    "연구 기록 양식 ↗": {
+      "en": "Research record templates ↗",
+      "ja": "研究記録テンプレート ↗"
+    },
+    "연구 방법": {
+      "en": "Research method",
+      "ja": "研究方法"
+    },
+    "연구 방법론 읽기 ↗": {
+      "en": "Read the research method ↗",
+      "ja": "研究方法論を読む ↗"
+    },
+    "연구 분류 미확인": {
+      "en": "Research classification unverified",
+      "ja": "研究分類未確認"
+    },
+    "연구 분야": {
+      "en": "Research field",
+      "ja": "研究分野"
+    },
+    "연구 인덱스 ↗": {
+      "en": "Research index ↗",
+      "ja": "研究インデックス ↗"
+    },
+    "연구 지도": {
+      "en": "Research Atlas",
+      "ja": "研究地図"
+    },
+    "연구 지도 및 질문 인덱스": {
+      "en": "Research atlas and question index",
+      "ja": "研究地図と課題インデックス"
+    },
+    "오프라인 · 저장된 HQ 자료만 이용할 수 있습니다.": {
+      "en": "Offline · Only cached HQ materials are available.",
+      "ja": "オフライン・保存済みHQ資料のみ利用できます。"
+    },
+    "오프라인 준비 실패 · 일반 웹사이트로 이용할 수 있습니다.": {
+      "en": "Offline setup failed · You can still use the regular website.",
+      "ja": "オフライン準備に失敗・通常のウェブサイトとして利用できます。"
+    },
+    "온라인 · 오프라인 저장은 브라우저 지원 및 최초 준비 완료 후 가능합니다.": {
+      "en": "Online · Offline storage requires browser support and completion of initial caching.",
+      "ja": "オンライン・オフライン保存にはブラウザ対応と初回保存の完了が必要です。"
+    },
+    "요청하신 페이지가 없거나 이전되었습니다. 기존 MOIP 서비스는 독립 게이트웨이에서 확인할 수 있습니다.": {
+      "en": "The requested page is missing or has moved. Existing MOIP services are available through their independent gateway.",
+      "ja": "ページが存在しないか移動しました。既存MOIPサービスは独立ゲートウェイで確認できます。"
+    },
+    "우리는 무엇을 탐구하는가?": {
+      "en": "What are we exploring?",
+      "ja": "私たちは何を探究するのか？"
+    },
+    "우리의 탐구 철학": {
+      "en": "Our research philosophy",
+      "ja": "探究の哲学"
+    },
+    "우주선 생활과 항해를 다루는 가상 세계 체험.": {
+      "en": "Fictional world experience of spaceship life and voyages.",
+      "ja": "宇宙船での生活と航海を描く仮想世界体験。"
+    },
+    "운영·배포 매뉴얼": {
+      "en": "Operations & deployment guide",
+      "ja": "運用・配備ガイド"
+    },
+    "원래 항목 보기 ↗": {
+      "en": "View original item ↗",
+      "ja": "元の項目を見る ↗"
+    },
+    "원문 / 편집 요약 번역": {
+      "en": "Original / translated editorial summary",
+      "ja": "原文／編集要約の翻訳"
+    },
+    "원문 복구 안내 (한국어)": {
+      "en": "Recovery page (Korean original)",
+      "ja": "復旧ページ（韓国語原文）"
+    },
+    "원본": {
+      "en": "Original source",
+      "ja": "原文"
+    },
+    "원본 소개 자료 확인이 필요한 프로젝트": {
+      "en": "Projects requiring source-description review",
+      "ja": "原紹介資料の確認が必要なプロジェクト"
+    },
+    "웹사이트": {
+      "en": "Website",
+      "ja": "ウェブサイト"
+    },
+    "웹사이트 ↗": {
+      "en": "Website ↗",
+      "ja": "ウェブサイト ↗"
+    },
+    "위험, 불확실성과 의사결정": {
+      "en": "Risk, uncertainty and decision-making",
+      "ja": "リスク、不確実性、意思決定"
+    },
+    "위험의 이해": {
+      "en": "Understanding Risk",
+      "ja": "リスクの理解"
+    },
+    "의미와 기억": {
+      "en": "Meaning and Memory",
+      "ja": "意味と記憶"
+    },
+    "이 홈페이지의 소스 ↗": {
+      "en": "Source of this homepage ↗",
+      "ja": "このホームページのソース ↗"
+    },
+    "이름, 분야, 설명 검색…": {
+      "en": "Search names, fields, descriptions…",
+      "ja": "名称、分野、説明を検索…"
+    },
+    "이미지 썸네일 일괄 생성과 WebP 변환을 지원하는 정적 웹 도구.": {
+      "en": "Static web tool for batch image thumbnail generation and WebP conversion.",
+      "ja": "画像サムネイル一括生成とWebP変換に対応する静的ウェブツール。"
+    },
+    "인간의 지적 한계를 확장하는 것이 우리의 지향점입니다. 이미 그 한계를 넘어섰다는 성과 주장이 아닙니다.": {
+      "en": "Expanding human intellectual boundaries is our aspiration, not a claim that we have already surpassed them.",
+      "ja": "人間の知的限界を広げることが私たちの目標です。すでに限界を超えたという成果の主張ではありません。"
+    },
+    "인간의 호기심으로 질문을 선택하고 목적과 가치, 최종 판단의 책임을 지킵니다.": {
+      "en": "Human curiosity guides our questions; we retain responsibility for purpose, values and final judgment.",
+      "ja": "人間の好奇心で問いを選び、目的・価値・最終判断への責任を守ります。"
+    },
+    "인터넷 연결 후 업데이트를 확인하세요.": {
+      "en": "Connect to the internet to check for updates.",
+      "ja": "ネット接続後に更新を確認してください。"
+    },
+    "인터랙션·학습": {
+      "en": "Interaction & learning",
+      "ja": "インタラクション・学習"
+    },
+    "인터랙티브 예술과 가상 세계": {
+      "en": "Interactive art and fictional worlds",
+      "ja": "インタラクティブアートと仮想世界"
+    },
+    "인터랙티브 웹 아트와 창의적 코딩을 통한 디지털 표현 실험.": {
+      "en": "Experiments in digital expression through interactive web art and creative coding.",
+      "ja": "インタラクティブなウェブアートと創造的コーディングによるデジタル表現実験。"
+    },
+    "일곱 연구 섬과 구성원 이동을 표현한 가상 차원 연구소.": {
+      "en": "Fictional dimensional laboratory depicting seven research islands and member movement.",
+      "ja": "七つの研究島とメンバーの移動を描く仮想次元研究所。"
+    },
+    "자료 JSON ↓": {
+      "en": "Resources JSON ↓",
+      "ja": "資料JSON ↓"
+    },
+    "자료 열기 ↗": {
+      "en": "Open resource ↗",
+      "ja": "資料を開く ↗"
+    },
+    "자료·개념 분석": {
+      "en": "Material & concept analysis",
+      "ja": "資料・概念分析"
+    },
+    "자료·근거 검색": {
+      "en": "Search resources & evidence",
+      "ja": "資料・根拠を検索"
+    },
+    "자세한 안내 ↗": {
+      "en": "Detailed guide ↗",
+      "ja": "詳しい案内 ↗"
+    },
+    "저장소": {
+      "en": "Repository",
+      "ja": "リポジトリ"
+    },
+    "전체": {
+      "en": "All",
+      "ja": "すべて"
+    },
+    "전체 공개 저장소": {
+      "en": "All public repositories",
+      "ja": "全公開リポジトリ"
+    },
+    "전체 관계": {
+      "en": "All relations",
+      "ja": "全関係"
+    },
+    "전체 관계 인덱스 ↗": {
+      "en": "Full relation index ↗",
+      "ja": "全関係インデックス ↗"
+    },
+    "전체 구현 계획": {
+      "en": "Full implementation plan",
+      "ja": "全実装計画"
+    },
+    "전체 노드 목록 · JavaScript 없이 탐색": {
+      "en": "All nodes · Browse without JavaScript",
+      "ja": "全ノード一覧・JavaScriptなしで閲覧"
+    },
+    "전체 목록": {
+      "en": "Directory",
+      "ja": "全一覧"
+    },
+    "전체 분야": {
+      "en": "All fields",
+      "ja": "全分野"
+    },
+    "전체 지식 인덱스 ↗": {
+      "en": "Full knowledge index ↗",
+      "ja": "全知識インデックス ↗"
+    },
+    "전체 프로젝트와 서비스의 진입점": {
+      "en": "Entry point to projects and services",
+      "ja": "全プロジェクトとサービスへの入口"
+    },
+    "정부기관·공공행정": {
+      "en": "Government institutions & public administration",
+      "ja": "政府機関・公共行政"
+    },
+    "정적 공개 스냅샷 · 실시간 연동 아님": {
+      "en": "Static public snapshot · No live integration",
+      "ja": "静的公開スナップショット・リアルタイム連携ではない"
+    },
+    "정체성": {
+      "en": "Identity",
+      "ja": "アイデンティティ"
+    },
+    "제목, 프로젝트, 출처, 한계…": {
+      "en": "Title, project, source, limitations…",
+      "ja": "タイトル、プロジェクト、出典、限界…"
+    },
+    "주 메뉴": {
+      "en": "Main navigation",
+      "ja": "メインナビゲーション"
+    },
+    "주요 프로젝트": {
+      "en": "Featured projects",
+      "ja": "主要プロジェクト"
+    },
+    "주제·문서·제안 관계의 전체 기록.": {
+      "en": "Complete record of thematic, documented and proposed relations.",
+      "ja": "主題・文書・提案関係の全記録。"
+    },
+    "주제상 관련 프로젝트": {
+      "en": "Thematically related projects",
+      "ja": "主題上の関連プロジェクト"
+    },
+    "주제상 연결": {
+      "en": "Thematic relation",
+      "ja": "主題上の関係"
+    },
+    "주제상 연결은 편집 분류, 문서 연결은 등록된 README 근거, 제안은 아직 검증되지 않은 융합 아이디어입니다.": {
+      "en": "Thematic relations are editorial classifications, documentary relations cite registered README evidence, and proposals are unverified interdisciplinary ideas.",
+      "ja": "主題上の関係は編集分類、文書関係は登録済みREADME根拠、提案は未検証の学際的アイデアです。"
+    },
+    "지뢰찾기 논리와 콤보·보스·탐험을 결합한 게임.": {
+      "en": "Game combining Minesweeper logic with combos, bosses and exploration.",
+      "ja": "マインスイーパーの論理とコンボ・ボス・探索を組み合わせたゲーム。"
+    },
+    "지식 공개 및 검토": {
+      "en": "Knowledge publication and review",
+      "ja": "知識の公開とレビュー"
+    },
+    "지식 관계 인덱스": {
+      "en": "Knowledge relation index",
+      "ja": "知識関係インデックス"
+    },
+    "지식망": {
+      "en": "Knowledge Graph",
+      "ja": "知識ネットワーク"
+    },
+    "지식자료·근거": {
+      "en": "Knowledge & evidence",
+      "ja": "知識資料・根拠"
+    },
+    "지식재산·심사품질": {
+      "en": "IP & Examination Quality",
+      "ja": "知的財産・審査品質"
+    },
+    "직접 연결 {n}개": {
+      "en": "{n} direct relations",
+      "ja": "直接関係 {n}件"
+    },
+    "질문": {
+      "en": "Ask",
+      "ja": "問い"
+    },
+    "질문 보기 →": {
+      "en": "View questions →",
+      "ja": "問いを見る →"
+    },
+    "질문에 연결된 문서 근거; 가설 검증 아님": {
+      "en": "Documentary evidence linked to a question; not hypothesis validation",
+      "ja": "問いに関連付けた文書根拠。仮説検証ではない"
+    },
+    "질문에서 검증과 성찰, 공유로 이어지는 방법론.": {
+      "en": "Method connecting questions to verification, reflection and sharing.",
+      "ja": "問いから検証・省察・共有へとつなぐ方法論。"
+    },
+    "질문에서 근거로, 지식에서 다음 탐구로.": {
+      "en": "From questions to evidence, from knowledge to the next inquiry.",
+      "ja": "問いから根拠へ、知識から次の探究へ。"
+    },
+    "질문은 끝나지 않습니다.": {
+      "en": "Questions never end.",
+      "ja": "問いは終わりません。"
+    },
+    "질문의 연구 분야": {
+      "en": "Question research field",
+      "ja": "問いの研究分野"
+    },
+    "차트·기술적 지표·금융상품·위험의 교육용 실험. 투자자문 서비스가 아님.": {
+      "en": "Educational experiments with charts, technical indicators, financial instruments and risk; not an investment advisory service.",
+      "ja": "チャート・テクニカル指標・金融商品・リスクの教育用実験。投資助言サービスではありません。"
+    },
+    "차트와 금융 위험 학습": {
+      "en": "Charts and financial risk learning",
+      "ja": "チャートと金融リスクの学習"
+    },
+    "창의성·자기진화·심리학적 효과의 실측 증거가 아니다.": {
+      "en": "Not measured evidence of creativity, self-evolution or psychological effects.",
+      "ja": "創造性・自己進化・心理学的効果の実測証拠ではありません。"
+    },
+    "창의적 코딩": {
+      "en": "Creative coding",
+      "ja": "創造的コーディング"
+    },
+    "창의적 코딩은 어떤 새로운 미적 경험을 만들 수 있을까?": {
+      "en": "What new aesthetic experiences might creative coding enable?",
+      "ja": "創造的コーディングはどのような新しい美的体験を生み出せるか？"
+    },
+    "창작 설정이며 실제 우주 항해나 물리 관측이 아니다.": {
+      "en": "Fictional setting, not actual space travel or physical observation.",
+      "ja": "創作上の設定であり、実際の宇宙航行や物理観測ではありません。"
+    },
+    "창작·가상 세계": {
+      "en": "Creative & Virtual Worlds",
+      "ja": "創作・仮想世界"
+    },
+    "체험형 학습, 아케이드와 시뮬레이션": {
+      "en": "Experiential learning, arcade games and simulations",
+      "ja": "体験型学習、アーケード、シミュレーション"
+    },
+    "초기 중심": {
+      "en": "Reset center",
+      "ja": "中心を初期化"
+    },
+    "초기화": {
+      "en": "Reset",
+      "ja": "リセット"
+    },
+    "추상적인 생각을 실행 가능한 모델, 실험, 도구, 가상 세계로 구현합니다.": {
+      "en": "Turn abstract ideas into executable models, experiments, tools and fictional worlds.",
+      "ja": "抽象的な考えを実行可能なモデル、実験、ツール、仮想世界にします。"
+    },
+    "출처와 검토 기록": {
+      "en": "Source and review record",
+      "ja": "出典とレビュー記録"
+    },
+    "출처와 한계가 기록된 자료 인덱스.": {
+      "en": "Resource index recording sources and limitations.",
+      "ja": "出典と限界を記録した資料インデックス。"
+    },
+    "카탈로그 탐색 분류": {
+      "en": "Catalog categories",
+      "ja": "カタログ分類"
+    },
+    "카페바라-다낚아": {
+      "en": "Cafe BARA Danaka",
+      "ja": "カフェバラ・ダナカ"
+    },
+    "카피바라와 동물 손님을 소재로 한 카페 경영 게임.": {
+      "en": "Cafe management game featuring capybaras and animal guests.",
+      "ja": "カピバラと動物のお客さんを題材にしたカフェ経営ゲーム。"
+    },
+    "커밋": {
+      "en": "Commit",
+      "ja": "コミット"
+    },
+    "코드로 해결하는 실용적 문제": {
+      "en": "Practical problems solved through code",
+      "ja": "コードで解決する実用的問題"
+    },
+    "코드와 미학": {
+      "en": "Code and Aesthetics",
+      "ja": "コードと美学"
+    },
+    "탐구 방법 제안": {
+      "en": "Proposed research method",
+      "ja": "探究方法の提案"
+    },
+    "탐구 제안": {
+      "en": "Research proposal",
+      "ja": "探究提案"
+    },
+    "탐구 중심": {
+      "en": "Explore from",
+      "ja": "探究の中心"
+    },
+    "탐구 질문": {
+      "en": "Research questions",
+      "ja": "探究課題"
+    },
+    "탐구 질문에 등록된 주제상 관련 프로젝트": {
+      "en": "Thematically related project registered for the question",
+      "ja": "問いに登録された主題上の関連プロジェクト"
+    },
+    "탐구 질문의 편집 연구 분야": {
+      "en": "Editorial research field of the question",
+      "ja": "問いの編集上の研究分野"
+    },
+    "탐구의 목적, 인간의 책임, 독립성과 공개 원칙.": {
+      "en": "Purpose of inquiry, human responsibility, independence and publication principles.",
+      "ja": "探究の目的、人間の責任、独立性、公開原則。"
+    },
+    "탐구의 영역은 열려 있습니다.": {
+      "en": "The fields of inquiry are open.",
+      "ja": "探究の領域は開かれています。"
+    },
+    "테마": {
+      "en": "Theme",
+      "ja": "テーマ"
+    },
+    "투자 자문이나 예측 성능, 수익 보장을 제공하지 않는다.": {
+      "en": "Does not provide investment advice, prediction performance or guaranteed returns.",
+      "ja": "投資助言、予測性能、収益保証を提供するものではありません。"
+    },
+    "특허·상표·디자인 심사 지식을 게임으로 체험하는 교육·오락 포털.": {
+      "en": "Educational entertainment portal exploring patent, trademark and design examination through games.",
+      "ja": "特許・商標・意匠審査の知識をゲームで体験する教育・娯楽ポータル。"
+    },
+    "특허·지식재산·법학": {
+      "en": "Patents, IP & Law",
+      "ja": "特許・知的財産・法学"
+    },
+    "특허심사 테마의 비공식 퍼즐 RPG. 실제 법적 판단과 무관한 게임 규칙.": {
+      "en": "Unofficial patent examination-themed puzzle RPG; game rules are unrelated to actual legal judgments.",
+      "ja": "特許審査を題材とする非公式パズルRPG。実際の法的判断とは無関係のゲームルールです。"
+    },
+    "특허에서 우주까지, 금융에서 미학까지. 분야의 경계를 넘어 질문하고, 구현하고, 검증하며 새로운 지식과 창작의 가능성을 탐구하는 연구·창작팀입니다.": {
+      "en": "From patents to space, from finance to aesthetics. We are a research and creation team questioning, building and testing across disciplines to explore new possibilities for knowledge and creation.",
+      "ja": "特許から宇宙へ、金融から美学へ。分野の境界を越えて問い、実装し、検証し、新しい知識と創作の可能性を探る研究・創作チームです。"
+    },
+    "팀 헌장 초안": {
+      "en": "Draft team charter",
+      "ja": "チーム憲章案"
+    },
+    "팀 헌장 초안 읽기 ↗": {
+      "en": "Read draft charter ↗",
+      "ja": "チーム憲章案を読む ↗"
+    },
+    "판타지 이벤트 컷과 액션 스프라이트를 사용하는 정적 게임.": {
+      "en": "Static game using fantasy event scenes and action sprites.",
+      "ja": "ファンタジーイベントの場面とアクションスプライトを使う静的ゲーム。"
+    },
+    "편집 가능한 JSON 및 문서형 카탈로그.": {
+      "en": "Editable JSON and document-based catalog.",
+      "ja": "編集可能なJSONと文書形式のカタログ。"
+    },
+    "표현 의도, 사용성, 접근성 및 경험의 맥락을 비교한다.": {
+      "en": "Compare expressive intent, usability, accessibility and the context of experience.",
+      "ja": "表現意図、使いやすさ、アクセシビリティ、体験の文脈を比較します。"
+    },
+    "풍경을 탐색하고 동물 동행을 만나는 산책 게임.": {
+      "en": "Walking game exploring scenery and encountering animal companions.",
+      "ja": "風景を探索し動物の仲間に出会う散歩ゲーム。"
+    },
+    "프로젝트": {
+      "en": "Project",
+      "ja": "プロジェクト"
+    },
+    "프로젝트 검색": {
+      "en": "Search projects",
+      "ja": "プロジェクトを検索"
+    },
+    "프로젝트 구조": {
+      "en": "Project architecture",
+      "ja": "プロジェクト構造"
+    },
+    "프로젝트 탐색": {
+      "en": "Explore projects",
+      "ja": "プロジェクトを探す"
+    },
+    "프로젝트를 넘어, 지식의 축적.": {
+      "en": "Beyond projects, accumulating knowledge.",
+      "ja": "プロジェクトを越え、知識の蓄積へ。"
+    },
+    "필터는 모두 교집합으로 적용합니다. 상태는 HQ 편집 분류로서 서비스 가용성이나 과학적 검증과 다릅니다.": {
+      "en": "All filters are combined with AND. Stages are HQ editorial classifications, not service availability or scientific validation.",
+      "ja": "すべてのフィルターはANDで適用します。状態はHQの編集分類であり、サービスの可用性や科学的検証とは異なります。"
+    },
+    "하나의 공통 탐구 사이클, 서로 다른 검증 방법. 실험과 창작을 통해 새로운 질문으로 돌아옵니다.": {
+      "en": "One shared inquiry cycle, diverse validation methods. Experiments and creation lead us back to new questions.",
+      "ja": "一つの共通探究サイクル、多様な検証方法。実験と創作を通じて新たな問いに戻ります。"
+    },
+    "한계 · 검증 상태": {
+      "en": "Limitations · Validation status",
+      "ja": "限界・検証状態"
+    },
+    "한일 특허심사 품질관리 조율체계 연구 제안의 체험 사이트. 실제 공동 운영 시스템이 아님.": {
+      "en": "Experience site for a proposed Korean–Japanese patent examination quality coordination framework; not an actual joint operating system.",
+      "ja": "日韓特許審査品質管理の調整枠組みの研究提案を体験するサイト。実際の共同運用システムではありません。"
+    },
+    "해당 분야의 질문이 없습니다.": {
+      "en": "No questions in this field.",
+      "ja": "この分野の問いはありません。"
+    },
+    "해당 조건의 자료가 없습니다.": {
+      "en": "No resources match these conditions.",
+      "ja": "条件に合う資料はありません。"
+    },
+    "현대물리학·수학": {
+      "en": "Modern Physics & Mathematics",
+      "ja": "現代物理学・数学"
+    },
+    "홈 화면 또는 데스크톱에 추가하고, 최초 저장이 끝나면 HQ 프로젝트 목록, 연구 질문 및 문서 근거 요약을 오프라인에서도 탐색할 수 있습니다.": {
+      "en": "Add HQ to your home screen or desktop. After initial caching, you can explore project lists, research questions and documentary evidence summaries offline.",
+      "ja": "ホーム画面やデスクトップに追加し、初回保存が完了すれば、HQのプロジェクト一覧、研究課題、文書根拠の要約をオフラインでも閲覧できます。"
+    },
+    "화면 테마": {
+      "en": "Display theme",
+      "ja": "画面テーマ"
+    },
+    "확인일 · 방법": {
+      "en": "Review date · Method",
+      "ja": "確認日・方法"
+    }
+  },
+  "schema_version": 1
+}

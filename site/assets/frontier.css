@@ -1,0 +1,27 @@
+/* Global Frontier: local styles, no external font or image dependencies. */
+html{scroll-padding-top:var(--frontier-header,150px)}
+.nav{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px 18px;align-items:center;padding-block:12px}
+.nav .brand{min-width:0;justify-self:start}.nav .nav-end{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:8px;min-width:0;white-space:normal}
+.nav #hq-nav{grid-column:1/-1;grid-row:2;display:flex;flex-wrap:wrap;gap:5px 18px;overflow:visible;width:100%;order:initial;padding:0;white-space:normal}
+.nav #hq-nav a{display:inline-flex;align-items:center;min-height:36px;overflow-wrap:anywhere}
+.language-switch{display:inline-flex;align-items:center;gap:2px;padding:3px;border:1px solid var(--line);border-radius:10px;background:var(--sub);white-space:nowrap}
+.language-link{display:inline-flex;justify-content:center;align-items:center;min-height:32px;padding:4px 8px;border-radius:7px;font-size:12px;font-weight:700;color:var(--text)}
+.language-link[aria-current=page]{background:var(--accent);color:var(--surface);text-decoration:underline;text-underline-offset:3px}
+#frontier-menu{border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--text);padding:8px 12px;font-size:13px;font-weight:700;min-height:40px}
+#frontier-menu[hidden]{display:none!important}.locale-note{font-size:13px;color:var(--muted);padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--surface);margin-block:16px}
+html[lang=en] .section-head h2,html[lang=ja] .section-head h2{letter-spacing:-.025em;overflow-wrap:anywhere}
+html[lang=ja] body{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI","Hiragino Kaku Gothic ProN",Meiryo,sans-serif}
+.atlas-card,.question-card,.feature,.resource,.library-card,.domain-card{min-width:0;overflow-wrap:anywhere}
+.atlas-heading{flex-wrap:wrap}.atlas-symbol{background:radial-gradient(circle at 40% 40%,var(--surface),var(--sub));box-shadow:inset 0 0 0 3px var(--surface);width:42px;height:42px}
+.atlas-card:nth-child(3n+2) .atlas-symbol{border-radius:50%}.atlas-card:nth-child(3n) .atlas-symbol{border-radius:14px 5px}
+.research-chip,.research-stage,.tag{font-size:12px}.atlas-count{white-space:normal;overflow-wrap:anywhere}.question-card h3,.feature h3,.domain-line strong{overflow-wrap:anywhere}
+.hero h1{overflow-wrap:anywhere}.hero-actions .btn{max-width:100%;min-height:44px;white-space:normal;text-align:center;gap:10px}
+:where(.nav,.filter-panel,.library-filter,.constellation-controls,.pwa-actions) :is(button,select){min-height:40px;max-width:100%}
+:where(.nav,.filter-panel,.library-filter,.constellation-controls,.pwa-actions) :is(a,button,select,input):focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+#constellation-neighbors button{min-height:40px}.library-card code{overflow-wrap:anywhere}.pwa-panel summary{min-height:32px}.mission-statement,.manifesto{min-width:0;overflow-wrap:anywhere}
+@media(min-width:1101px){#frontier-menu{display:none!important}.nav #hq-nav{justify-content:space-between}.nav #hq-nav a{font-size:13px}}
+@media(max-width:1100px){.nav{grid-template-columns:minmax(0,1fr);gap:8px}.nav .nav-end{justify-content:flex-start}.nav #hq-nav{grid-row:auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 10px}.frontier-ready .nav #hq-nav:not(.frontier-open){display:none}.nav #hq-nav.frontier-open{max-height:min(45vh,360px);overflow-y:auto;padding:6px;border-top:1px solid var(--line)}.nav #hq-nav a{min-height:44px;padding:4px 8px;background:var(--sub);border-radius:7px}.nav .theme-label{display:none}.top{position:sticky}.atlas-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:650px){.nav{padding-block:8px}.nav .brand small{font-size:8px}.nav .nav-end{gap:6px}.language-link{font-size:12px;padding:3px 7px;min-height:34px}.nav .install-nav{min-height:40px;display:inline-flex;align-items:center}.nav #hq-nav a{font-size:13px}.hero h1{font-size:clamp(38px,10.6vw,58px)}.atlas-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.atlas-card{padding:12px}.section-head p{max-width:none}.pwa-panel{gap:12px}.loop-return p{min-width:0}.question-meta{flex-wrap:wrap}.feature-art span{max-width:calc(100% - 28px);overflow-wrap:anywhere}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.cg-center .cg-halo{animation:none!important}}
+
+@media(max-width:1100px){.nav .brand{grid-row:1}.nav .nav-end{grid-row:2}.nav #hq-nav{grid-row:3}html:not(.frontier-ready) .top{position:static}}

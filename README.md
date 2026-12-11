@@ -5,7 +5,13 @@
 <p align="center"><a href="https://teamprotofelix.github.io/">Visit HQ</a> · <a href="resources/PROJECTS.md">Project Directory</a> · <a href="resources/KNOWLEDGE_INDEX.md">Evidence Registry</a> · <a href="docs/VISION.md">Vision & Principles</a> · <a href="docs/CHARTER.md">Charter</a> · <a href="docs/RESEARCH_METHOD.md">Inquiry Loop</a> · <a href="docs/OPERATIONS.md">Operations</a></p>
 <p align="center"><img src="site/assets/hero.webp" width="800" alt="Original abstract constellation artwork"></p>
 
-[![Pages](https://github.com/teamprotofelix/teamprotofelix.github.io/actions/workflows/pages.yml/badge.svg)](https://github.com/teamprotofelix/teamprotofelix.github.io/actions/workflows/pages.yml) ![Version](https://img.shields.io/badge/version-0.5.0-blue)
+[![Pages](https://github.com/teamprotofelix/teamprotofelix.github.io/actions/workflows/pages.yml/badge.svg)](https://github.com/teamprotofelix/teamprotofelix.github.io/actions/workflows/pages.yml) ![Version](https://img.shields.io/badge/version-0.6.0-blue)
+
+## Global Frontier / 다국어 홈페이지
+
+[한국어](https://teamprotofelix.github.io/index.html) · [English](https://teamprotofelix.github.io/index.en.html) · [日本語](https://teamprotofelix.github.io/index.ja.html)
+
+v0.6.0은 한·영·일 정적 페이지를 생성합니다. 핵심 화면, 50개 프로젝트, 10개 질문 및 10개 문서 근거의 편집 요약과 지식 그래프를 번역하고 세 언어를 교차 검색할 수 있습니다. 원본 데이터, URL, 근거의 성격 및 한계는 유지합니다. 외부 원문 및 다운로드 자료는 원래 언어로 제공됩니다. [Global Frontier 번역·접근성 정책](docs/GLOBAL_FRONTIER.md).
 
 ## Who we are / 우리는 누구인가
 
@@ -91,6 +97,7 @@ Python 3.10+ (CI 3.12), Node.js는 JS 검사 및 모의 테스트에 사용. npm
 ```sh
 python tools/build.py
 python -m unittest discover -s tests -v
+node --check site/assets/frontier.js
 node --check site/assets/app.js
 node --check site/assets/pwa.js
 node --check site/assets/knowledge.js
