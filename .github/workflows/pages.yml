@@ -51,6 +51,8 @@ jobs:
           node --check site/assets/pwa.js
           node --check site/assets/knowledge.js
           node --check site/assets/constellation.js
+          node --check site/assets/frontier.js
+          node --check site/assets/evolution.js
           node --check site/recovery.js
           node --check tools/retire_worker.js
           node --check dist/sw.js
