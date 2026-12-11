@@ -15,9 +15,12 @@ v0.5.0은 연구 분야, 프로젝트, 질문, 문서 근거를 연결한다. �
 ```sh
 python tools/check_public.py
 python tools/check_public.py --baseline /path/to/previous-approved-report.json --output /path/to/new-report.json
+python tools/check_public.py --resume --baseline /path/to/previous-approved-report.json --output /path/to/new-report.json
 ```
 
-기존 공개 카탈로그에 이미 등록된 정확한 저장소만 무인증 GitHub 공개 API로 조회한다. 새 저장소 자동 탐색은 이번 버전 범위 밖이다. 명시적 public 여부 및 저장소 이름을 확인한 후 README blob SHA를 읽는다. 최초 비교 기준은 Evidence Registry의 README blob, 나머지는 `baseline_needed`이다. 이전 승인 보고서를 전달하면 그 SHA를 비교한다. 이는 README 변경 감지이며 모든 소스 커밋 변경 감지는 아니다. 웹사이트는 HTTPS HEAD 응답만 확인한다. HEAD 미지원, 리디렉션, 제한, 오류는 그대로 기록하고 대상 URL을 따라가지 않는다. 응답 본문 및 비공개 메타데이터·토큰·리디렉션 목적지를 저장하지 않는다. 허용 도메인(기존 MOIP·CAIPEX·HQ 및 GitHub API)과 공인 DNS IP만 허용하고 TLS 인증서 검증을 유지한다. 개별 연결 제한 시간은 8초이며 시스템 DNS 해석 시간은 별도다. API rate limit 발생 시 남은 저장소는 not_checked로 기록한다.
+기존 공개 카탈로그에 이미 등록된 정확한 저장소만 무인증 GitHub 공개 API로 조회한다. 새 저장소 자동 탐색은 이번 버전 범위 밖이다. 명시적 public 여부 및 저장소 이름을 확인한 후 README blob SHA를 읽는다. 최초 비교 기준은 Evidence Registry의 README blob, 나머지는 `baseline_needed`이다. 이전 승인 보고서를 전달하면 그 SHA를 비교한다. 이는 README 변경 감지이며 모든 소스 커밋 변경 감지는 아니다. 웹사이트는 HTTPS HEAD 응답만 확인한다. HEAD 미지원, 리디렉션, 제한, 오류는 그대로 기록하고 대상 URL을 따라가지 않는다. 응답 본문 및 비공개 메타데이터·토큰·리디렉션 목적지를 저장하지 않는다. 허용 도메인(기존 MOIP·CAIPEX·HQ 및 GitHub API)과 공인 DNS IP만 허용하고 TLS 인증서 검증을 유지한다. 개별 연결 제한 시간은 8초이며 시스템 DNS 해석 시간은 별도다.
+
+저장소마다 점검이 끝나면 출력 파일 옆에 `.checkpoint` 파일을 갱신한다. GitHub API 요청 한도에 도달하면 해당 저장소는 `rate_limited`, 이후 항목은 `not_checked`로 기록한 부분 보고서를 남긴다. GitHub가 재시도 가능 시각을 제공하면 UTC로 표시하며, 그 전에 `--resume`을 실행하면 API를 호출하지 않는다. 한도 제한이나 실행 중단 이후 같은 출력 경로와 비교 기준으로 `--resume`을 실행하면 완료한 항목을 건너뛴다. 모든 항목의 점검을 시도하고 보고서를 쓰면 체크포인트를 지운다. 같은 출력 경로로 새 점검을 시작하려면 `--resume`을 생략한다.
 
 보고서 `audit-report.json`은 검토 제안이며 저장소 데이터에 직접 쓰지 않는다. 권장: 저장소 외부의 경로로 출력하거나 기본 보고서를 커밋하지 않는다. 실행 실패, 404, 403, 429, 일시적 네트워크 오류를 저장소 삭제/비공개 전환의 확정 근거로 보지 않는다. HEAD 2xx도 실제 기능 정상 작동을 보장하지 않는다. 변경된 README의 정확한 내용과 공개 상태를 사람이 검토한다. 기존 공개 기록이 비공개로 전환된 것으로 확인되면 해당 카탈로그 항목 및 근거·질문·관계 연결을 정리하는 별도 PR을 만든다. 이전 Git 이력·Pages·PWA의 공개 사본은 별도로 점검하며 완전한 회수를 보장하지 않는다.
 
