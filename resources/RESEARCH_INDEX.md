@@ -1,7 +1,7 @@
 # Research Atlas & Question Lab
 
 HQ 편집 분류 및 질문 초안 · 2026-12-11. 원본 카탈로그 스냅샷은 2026-12-10.
-다중 태그는 중복 집계된다. 상태는 연구 관점의 편집 분류이며 실시간 가용성, 공식 권한, 측정 성과를 뜻하지 않는다. 근거 레지스트리는 v0.4.0 예정.
+다중 태그는 중복 집계된다. 상태는 연구 관점의 편집 분류이며 실시간 가용성, 공식 권한, 측정 성과를 뜻하지 않는다. [문서 근거 레지스트리](KNOWLEDGE_INDEX.md)는 실측 증거가 아니다.
 
 ## 연구 분야
 
@@ -62,7 +62,8 @@ AI는 심사 판단의 근거와 일관성을 어떻게 개선하도록 설계�
 
 - 분야: 특허·지식재산·법학, AI·인지과학, 공공행정·거버넌스
 - 방법 제안: 규칙·사례·근거 연결의 재현성과 전문가 검토를 비교한다.
-- 한계: 법률 판단의 정확도나 실제 업무 성과는 여기서 입증하지 않는다. 별도 근거 기록 없음.
+- 한계: 법률 판단의 정확도나 실제 업무 성과는 여기서 입증하지 않는다.
+- 문서 근거(실측 아님): [ev-peq](https://github.com/teamprotofelix/peqrule/blob/abded4890ec6a7fd14274e2c937dee3823e1d6ff/README.md)
 - 관련 프로젝트: [eqai](https://github.com/teamprotofelix/eqai), [peqrule](https://github.com/teamprotofelix/peqrule), [markush](https://github.com/teamprotofelix/markush)
 
 ### 업무 연속성 · CONCEPT
@@ -70,7 +71,8 @@ AI는 심사 판단의 근거와 일관성을 어떻게 개선하도록 설계�
 
 - 분야: 공공행정·거버넌스, 실용공학·일상, 특허·지식재산·법학
 - 방법 제안: 모의 업무 흐름과 권한 경계를 모델링한다.
-- 한계: 공식 기관 시스템이나 실제 공동 운영을 의미하지 않는다. 별도 근거 기록 없음.
+- 한계: 공식 기관 시스템이나 실제 공동 운영을 의미하지 않는다.
+- 문서 근거(실측 아님): [ev-ecosystem](https://github.com/teamprotofelix/EQAI_Ecosystem/blob/d3e676ed28adfb6df0576569dd13d43fc8beea28de3f56d41543dcb4ac340750/README.md)
 - 관련 프로젝트: [dummy](https://github.com/teamprotofelix/dummy), [EQAI_Ecosystem](https://github.com/teamprotofelix/EQAI_Ecosystem), [moipharmony](https://github.com/teamprotofelix/moipharmony)
 
 ### 시공간과 인과 · CONCEPT
@@ -78,7 +80,8 @@ AI는 심사 판단의 근거와 일관성을 어떻게 개선하도록 설계�
 
 - 분야: 현대물리학·수학, AI·인지과학
 - 방법 제안: 가정, 수식, 수치 오차 및 반증 가능한 비교 기준을 기록한다.
-- 한계: 새 물리 법칙의 발견 또는 실험적 검증을 주장하지 않는다. 별도 근거 기록 없음.
+- 한계: 새 물리 법칙의 발견 또는 실험적 검증을 주장하지 않는다.
+- 문서 근거(실측 아님): [ev-spacetime](https://github.com/teamprotofelix/AI_Spacetime_Lab/blob/87cec2f5cf81aa51422fea5d8c78b3fc0592e5f0/README.md)
 - 관련 프로젝트: [AI_Spacetime_Lab](https://github.com/teamprotofelix/AI_Spacetime_Lab)
 
 ### 검토 가능한 지능 · CONCEPT
@@ -86,7 +89,8 @@ AI는 심사 판단의 근거와 일관성을 어떻게 개선하도록 설계�
 
 - 분야: AI·인지과학, 심리학·기호학·철학
 - 방법 제안: 규칙 기반 예제와 오류 사례를 비교하고 추론 경로를 살핀다.
-- 한계: 범용지능이나 AI 의식의 입증은 아니다. 별도 근거 기록 없음.
+- 한계: 범용지능이나 AI 의식의 입증은 아니다.
+- 문서 근거(실측 아님): [ev-logos](https://github.com/teamprotofelix/Logos_Symbolic_AI/blob/f24121981656210a03347bf177cadc1c57d5c028/README.md)
 - 관련 프로젝트: [Logos_Symbolic_AI](https://github.com/teamprotofelix/Logos_Symbolic_AI), [protofelix](https://github.com/teamprotofelix/protofelix)
 
 ### 의미와 기억 · CONCEPT
@@ -94,7 +98,8 @@ AI는 심사 판단의 근거와 일관성을 어떻게 개선하도록 설계�
 
 - 분야: 심리학·기호학·철학, AI·인지과학, 디자인·미학·예술
 - 방법 제안: 개념 정의와 상호작용 설계를 기록하고 해석의 차이를 검토한다.
-- 한계: 심리학적 인과관계 또는 치료 효과를 주장하지 않는다. 별도 근거 기록 없음.
+- 한계: 심리학적 인과관계 또는 치료 효과를 주장하지 않는다.
+- 문서 근거(실측 아님): [ev-layer](https://github.com/teamprotofelix/layer/blob/550e91ebea5116b079f1f1c4c253550fefd6ec52/README.md), [ev-noema](https://github.com/teamprotofelix/Creative_LAB/blob/ed448b5a116a5bb3311b5fc771e775cef1745fea/README.md)
 - 관련 프로젝트: [layer](https://github.com/teamprotofelix/layer), [Creative_LAB](https://github.com/teamprotofelix/Creative_LAB), [MyrMyL](https://github.com/teamprotofelix/MyrMyL), [protofelix](https://github.com/teamprotofelix/protofelix)
 
 ### 코드와 미학 · CONCEPT
@@ -102,7 +107,8 @@ AI는 심사 판단의 근거와 일관성을 어떻게 개선하도록 설계�
 
 - 분야: 디자인·미학·예술, 심리학·기호학·철학
 - 방법 제안: 표현 의도, 사용성, 접근성 및 경험의 맥락을 비교한다.
-- 한계: 미적 경험의 보편적 우월성을 단정하지 않는다. 별도 근거 기록 없음.
+- 한계: 미적 경험의 보편적 우월성을 단정하지 않는다.
+- 문서 근거(실측 아님): [ev-noema](https://github.com/teamprotofelix/Creative_LAB/blob/ed448b5a116a5bb3311b5fc771e775cef1745fea/README.md)
 - 관련 프로젝트: [Creative_LAB](https://github.com/teamprotofelix/Creative_LAB), [MyrMyL](https://github.com/teamprotofelix/MyrMyL), [thumbnail](https://github.com/teamprotofelix/thumbnail)
 
 ### 세계의 규칙 · CONCEPT
@@ -110,7 +116,8 @@ AI는 심사 판단의 근거와 일관성을 어떻게 개선하도록 설계�
 
 - 분야: 가상 세계·세계관, 디자인·미학·예술
 - 방법 제안: 가상 세계 규칙과 상호작용을 모델링하고 일관성을 검토한다.
-- 한계: 창작 설정이며 실제 우주 항해나 물리 관측이 아니다. 별도 근거 기록 없음.
+- 한계: 창작 설정이며 실제 우주 항해나 물리 관측이 아니다.
+- 문서 근거(실측 아님): [ev-astra](https://github.com/teamprotofelix/AstraHo/blob/fe824388768fd398801bfa4a56cb7a668559dc72/README.md)
 - 관련 프로젝트: [AstraHo](https://github.com/teamprotofelix/AstraHo), [MarieWorld](https://github.com/teamprotofelix/MarieWorld), [SkuldLab](https://github.com/teamprotofelix/SkuldLab), [asteria_bridge](https://github.com/teamprotofelix/asteria_bridge)
 
 ### 위험의 이해 · CONCEPT
@@ -118,7 +125,8 @@ AI는 심사 판단의 근거와 일관성을 어떻게 개선하도록 설계�
 
 - 분야: 금융·경제, 게임·교육
 - 방법 제안: 교육용 시나리오와 가상 경제 모형의 가정을 구분한다.
-- 한계: 투자 자문이나 예측 성능, 수익 보장을 제공하지 않는다. 별도 근거 기록 없음.
+- 한계: 투자 자문이나 예측 성능, 수익 보장을 제공하지 않는다.
+- 문서 근거(실측 아님): [ev-chart](https://github.com/teamprotofelix/Chart-Edu/blob/918483d193abb6a9bf10fd9b353fb9142734a6c1/README.md)
 - 관련 프로젝트: [Chart-Edu](https://github.com/teamprotofelix/Chart-Edu), [Cafe_BARA_Tycoon](https://github.com/teamprotofelix/Cafe_BARA_Tycoon)
 
 ### 놀이와 학습 · CONCEPT
@@ -126,7 +134,8 @@ AI는 심사 판단의 근거와 일관성을 어떻게 개선하도록 설계�
 
 - 분야: 게임·교육, 특허·지식재산·법학
 - 방법 제안: 과제 설계와 피드백, 사용성 및 학습 평가 조건을 비교한다.
-- 한계: 실제 학습 효과에 대한 측정 결과는 이 기록에 없다. 별도 근거 기록 없음.
+- 한계: 실제 학습 효과에 대한 측정 결과는 이 기록에 없다.
+- 문서 근거(실측 아님): [ev-skill](https://github.com/teamprotofelix/Game_EQ_Skill/blob/80f2b8ec70d78715f0da5f60722034496f126b08/README.md)
 - 관련 프로젝트: [enter](https://github.com/teamprotofelix/enter), [Serena_Nihongo_Arcade](https://github.com/teamprotofelix/Serena_Nihongo_Arcade), [Game_EQ_Skill](https://github.com/teamprotofelix/Game_EQ_Skill)
 
 ### 생활 속 공학 · CONCEPT
@@ -134,6 +143,7 @@ AI는 심사 판단의 근거와 일관성을 어떻게 개선하도록 설계�
 
 - 분야: 실용공학·일상, AI·인지과학
 - 방법 제안: 로컬 처리, 기능 시험, 오류 복구 및 사용 편의성을 검토한다.
-- 한계: 보안·개인정보 보호의 독립 감사 결과는 아니다. 별도 근거 기록 없음.
+- 한계: 보안·개인정보 보호의 독립 감사 결과는 아니다.
+- 문서 근거(실측 아님): [ev-imgcomp](https://github.com/teamprotofelix/Imgcomp/blob/f304801394513963c2fb17d9c4b7216d87c50d76/README.md)
 - 관련 프로젝트: [Utility](https://github.com/teamprotofelix/Utility), [Imgcomp](https://github.com/teamprotofelix/Imgcomp), [movimgcomp](https://github.com/teamprotofelix/movimgcomp), [Orchid](https://github.com/teamprotofelix/Orchid), [DangDang_internet](https://github.com/teamprotofelix/DangDang_internet)
 

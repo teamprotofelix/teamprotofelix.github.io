@@ -6,11 +6,11 @@
 |---|---|---|
 | v0.1.0 | HQ Foundation | 대표 홈페이지, 공개 카탈로그, 정적 빌드 및 배포 기반 (기존 릴리스) |
 | v0.2.0 | Identity & Manifesto | 정체성, 헌장 초안, 연구 방법론, Hero 및 Mission, 기존 카탈로그 보존 (병합 완료) |
-| v0.3.0 | Research Atlas & Question Lab | 다중 분야 태그, 탐구 질문, 관계 대상과 필터 검증; 기존 ID/URL 유지; 공식 로고 PWA 설치·오프라인 HQ (현재 PR 후보) |
-| v0.4.0 | Knowledge Commons & Evidence | 자료 및 근거 인덱스, 연구·실험 기록, 출처·상태·한계·공개 검토 |
+| v0.3.0 | Research Atlas & Question Lab | 다중 분야 태그, 탐구 질문, 관계 대상과 필터 검증; 기존 ID/URL 유지; 공식 로고 PWA 설치·오프라인 HQ (병합 완료) |
+| v0.4.0 | Knowledge Commons & Evidence | 자료 및 문서 근거 인덱스, 기록 양식, 출처·상태·한계·공개 검토, PWA 복구 (현재 PR 후보) |
 | v0.5.0 | Connected Intelligence | 주제·근거 기반 지식 그래프, 승인형 카탈로그 갱신, 링크 검증 |
 | v0.6.0 | Global Frontier | 한·영·일 핵심 번역, 고화질 시각자료, 모바일·접근성 검증 |
 | v0.7.0 | Evolution Observatory | 질문→실험→증거→수정 연결, 실패 및 발견의 기록 |
 | v1.0.0 | Federated Research Headquarters | 통합 연구 탐색, 공개 범위 감사, 운영·보안·재현성 검토, P0/P1 미해결 0 |
 
-각 PR은 범위, 변경 이유, 테스트 증거, 미검증 사항을 기록한다. 실제 배포 완료는 main 병합 이후 Actions와 운영 사이트로 확인한다. 헌장 확정, 라이선스, 보호 설정은 관리자가 결정한다.
+각 PR은 범위, 변경 이유, 테스트 증거, 미검증 사항을 기록한다. 실제 배포 완료는 main 병합 이후 Actions와 운영 사이트로 확인한다. 헌장 확정, 라이선스, 보호 설정은 관리자가 결정한다. v0.4.0의 DOCUMENT 근거는 실측 결과가 아니며 측정 근거 유형과 독립 검토는 별도 확장 대상이다.

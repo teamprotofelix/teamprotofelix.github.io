@@ -17,8 +17,7 @@
 
 v0.2.0 이후에는 최신 `main`에서 PR 브랜치를 만들고 변경·추가 파일만 상대경로에 맞춰 덮어쓴다. `dist/`는 커밋하지 않는다. PR의 build가 통과한 뒤 검토·병합하고 운영 배포를 확인한다. `legacy-moip`와 기존 도메인 및 워크플로를 유지한다.
 
-
-`data/catalog.json` 수정 → `python tools/build.py --update-catalog` → `python -m unittest discover -s tests -v` → PR → 검토 → main 병합. 기존 문서 내용에 없는 사이트 주소나 성과는 추정하여 등록하지 않는다. 새 프로젝트의 공개 여부를 먼저 검토한다.
+`data/catalog.json` 및 연구·근거 데이터 수정 → `python tools/build.py --update-catalog` → `python -m unittest discover -s tests -v` → `node --test tests/*.test.cjs` → PR → 검토 → main 병합. 기존 문서 내용에 없는 사이트 주소나 성과는 추정하여 등록하지 않는다. 새 프로젝트의 공개 여부를 먼저 검토한다.
 
 권장 Ruleset: Require a pull request before merging, Require status checks to pass (`build`), Require conversation resolution, Block force pushes, Restrict deletions. PR에서는 deploy가 건너뛰어지므로 필수 검사로 지정하지 않는다. `github-pages` environment는 main만 배포하도록 제한한다.
 
@@ -26,12 +25,12 @@ Workflow는 기존 MOIP Gateway에서 사용한 SHA 형식 자동 인식과 브�
 
 ## 4. 검증 범위와 롤백
 
-CI는 카탈로그 무결성, HTML 생성, 파일 참조, CSV·JSON 일치 및 JS 문법을 검증한다. 사이트 링크의 가용성이나 실제 서비스의 안전성은 보장하지 않는다. 배포 후 브라우저에서 검색·테마·모바일·404 및 대표 서비스 링크를 확인한다.
+CI는 카탈로그·근거 무결성, HTML 생성, 파일 참조, CSV·JSON·Markdown 일치 및 JS 문법·서비스 워커 모의 동작을 검증한다. 사이트 링크의 가용성이나 실제 서비스의 안전성은 보장하지 않는다. 배포 후 브라우저에서 검색·테마·모바일·404 및 대표 서비스 링크를 확인한다.
 
-이전 배포로 되돌리려면 마지막 정상 HQ 커밋의 변경을 revert하는 PR을 사용한다. 구 MOIP 홈페이지로 무작정 되돌리거나 Custom domain을 옮기지 않는다. MOIP Gateway는 별도 프로젝트로 유지한다.
+이전 배포로 되돌리려면 마지막 정상 HQ 커밋의 변경을 revert하는 PR을 사용한다. PWA 최초 도입 이전 버전으로 되돌릴 때에는 단순 revert로 끝내지 말고 [PWA 복구 및 퇴역 절차](PWA_RECOVERY.md)를 따른다. 구 MOIP 홈페이지로 무작정 되돌리거나 Custom domain을 옮기지 않는다. MOIP Gateway는 별도 프로젝트로 유지한다.
 
 공식 문서: [Pages publishing source](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site), [custom workflow](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages).
 
-## v0.3.0 연구 자료 및 앱
+## v0.4.0 연구 자료 및 앱
 
-`data/domains.json`과 `data/questions.json` 수정 후 `python tools/build.py --update-catalog`를 실행해 두 Markdown 인덱스를 갱신한다. `node --check site/assets/pwa.js` 및 `node --check dist/sw.js`를 실행한다. PWA의 설치, 오프라인 및 업데이트는 [PWA 운영 정책](PWA.md)을 참고한다. 배포 후 HTTPS와 앱 설치 및 캐시 범위를 실제 기기에서 확인한다.
+`data/domains.json`, `data/questions.json`, `data/resources.json` 또는 `data/evidence.json` 수정 후 `python tools/build.py --update-catalog`를 실행해 세 Markdown 인덱스를 갱신한다. 원본 출처, 상태와 상호 참조는 [공개 지식 정책](KNOWLEDGE_POLICY.md)을 따른다. 배포 후 HTTPS와 앱 설치, 오프라인 요약, 업데이트 확인 및 복구 페이지를 실제 기기에서 확인한다. Actions에 JS 검사와 모의 테스트가 포함되나 실제 브라우저 검증을 대체하지 않는다.
