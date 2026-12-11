@@ -5,3 +5,6 @@ __pycache__/
 /preview-mobile.png
 .DS_Store
 Thumbs.db
+/preview-atlas*.png
+/preview-question.png
+/preview-pwa.png
