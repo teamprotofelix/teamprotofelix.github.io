@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.5.0 · Connected Intelligence (PR candidate) · 2026-12-11
+
+- Add Living Knowledge Constellation: deterministic public graph, neighbor exploration and relation-type filtering.
+- Distinguish thematic, documentary and proposed links; keep unknown projects isolated.
+- Add manual public README/link audit, review-only reports and approved timestamped snapshot; no automatic publication or network dependency in build.
+- Include graph and approved audit metadata in PWA cache; retain existing deployment and recovery scope.
+
 ## v0.4.0 · Knowledge Commons & Evidence (PR candidate) · 2026-12-11
 
 - Add ten pinned public README sources and ten documentary evidence records linked to all ten questions, without promoting any project to MEASURED.

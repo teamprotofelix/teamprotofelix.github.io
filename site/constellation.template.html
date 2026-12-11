@@ -1,0 +1,11 @@
+<section class="wrap section constellation-section" id="constellation" aria-labelledby="constellation-title">
+ <div class="section-head"><div><span class="kicker">05 / CONNECTED INTELLIGENCE</span><h2 id="constellation-title">Living Knowledge Constellation.</h2></div><p>분야를 넘어 이어지는 질문과 지식. 한 노드를 선택하면 직접 연결된 이웃과 근거를 탐색합니다.</p></div>
+ <div class="constellation-metrics"><span><strong>@@NODE_COUNT@@</strong> 노드</span><span><strong>@@EDGE_COUNT@@</strong> 관계</span><span>정적 공개 스냅샷 · 실시간 연동 아님</span></div>
+ <div id="constellation-interactive" hidden>
+  <div class="constellation-controls"><label>탐구 중심<select id="constellation-node">@@NODE_OPTIONS@@</select></label><label>관계 유형<select id="constellation-type"><option value="all">전체 관계</option><option value="thematic">주제상 연결</option><option value="documented">등록 문서 근거</option><option value="proposed">탐구 제안</option></select></label><button type="button" id="constellation-home">초기 중심</button></div>
+  <div class="constellation-layout"><div class="constellation-viewport"><svg id="constellation-svg" viewBox="0 0 680 540" role="img" aria-label="선택한 연구 노드와 인접 관계의 시각화"></svg><div class="constellation-legend"><span class="cg-domain">연구 분야</span><span class="cg-project">프로젝트</span><span class="cg-question">질문</span><span class="cg-evidence">문서 근거</span></div><p class="constellation-note">실선: 주제 · 이중/굵은 선: 문서 · 점선: 제안. 배치는 시각적 편의이며 거리나 크기는 중요도를 뜻하지 않습니다.</p></div><div class="constellation-detail"><p id="constellation-status" role="status"></p><h3 id="constellation-focus"></h3><p id="constellation-description"></p><a id="constellation-anchor" href="#atlas">원래 항목 보기 ↗</a><div id="constellation-neighbors" class="constellation-neighbors"></div></div></div>
+ </div>
+ <details class="constellation-fallback"><summary>전체 노드 목록 · JavaScript 없이 탐색</summary><div class="constellation-fallback-grid">@@FALLBACK@@</div></details>
+ <p class="note">주제상 연결은 편집 분류, 문서 연결은 등록된 README 근거, 제안은 아직 검증되지 않은 융합 아이디어입니다. <a href="graph.json" download>그래프 JSON ↓</a> · <a href="https://github.com/teamprotofelix/teamprotofelix.github.io/blob/main/resources/RELATIONS_INDEX.md">전체 관계 인덱스 ↗</a></p>
+ <script type="application/json" id="constellation-data">@@GRAPH_DATA@@</script>
+</section>

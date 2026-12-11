@@ -50,6 +50,7 @@ jobs:
           node --check site/assets/app.js
           node --check site/assets/pwa.js
           node --check site/assets/knowledge.js
+          node --check site/assets/constellation.js
           node --check site/recovery.js
           node --check tools/retire_worker.js
           node --check dist/sw.js

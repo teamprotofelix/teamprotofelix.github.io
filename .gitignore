@@ -8,3 +8,7 @@ Thumbs.db
 /preview-atlas*.png
 /preview-question.png
 /preview-pwa.png
+
+/audit-report.json
+/audit-report.json.checkpoint
+/preview-constellation*.png

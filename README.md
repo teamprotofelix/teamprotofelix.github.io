@@ -5,7 +5,7 @@
 <p align="center"><a href="https://teamprotofelix.github.io/">Visit HQ</a> · <a href="resources/PROJECTS.md">Project Directory</a> · <a href="resources/KNOWLEDGE_INDEX.md">Evidence Registry</a> · <a href="docs/VISION.md">Vision & Principles</a> · <a href="docs/CHARTER.md">Charter</a> · <a href="docs/RESEARCH_METHOD.md">Inquiry Loop</a> · <a href="docs/OPERATIONS.md">Operations</a></p>
 <p align="center"><img src="site/assets/hero.webp" width="800" alt="Original abstract constellation artwork"></p>
 
-[![Pages](https://github.com/teamprotofelix/teamprotofelix.github.io/actions/workflows/pages.yml/badge.svg)](https://github.com/teamprotofelix/teamprotofelix.github.io/actions/workflows/pages.yml) ![Version](https://img.shields.io/badge/version-0.4.0-blue)
+[![Pages](https://github.com/teamprotofelix/teamprotofelix.github.io/actions/workflows/pages.yml/badge.svg)](https://github.com/teamprotofelix/teamprotofelix.github.io/actions/workflows/pages.yml) ![Version](https://img.shields.io/badge/version-0.5.0-blue)
 
 ## Who we are / 우리는 누구인가
 
@@ -78,6 +78,12 @@ v0.4.0은 10개 공개 프로젝트의 고정 커밋 README를 문서 자료로 
 | [CHANGELOG](CHANGELOG.md) | 버전 변경 이력 |
 | [VALIDATION_V0.4.0](docs/VALIDATION_V0.4.0.md) | 이번 PR의 검증 결과와 제한 |
 
+## Connected Intelligence / 지식망
+
+연구 분야·프로젝트·질문·문서 근거를 연결하는 Living Knowledge Constellation을 제공합니다. 각 노드의 직접 연결을 탐색하고 주제상 연결·등록 문서 근거·미검증 탐구 제안을 구분합니다. 전체 관계는 [관계 인덱스](resources/RELATIONS_INDEX.md), 운영 및 점검 절차는 [Connected Intelligence](docs/CONNECTED_INTELLIGENCE.md)를 참고하세요. 정적 그래프이므로 API 연결 없이 작동하며 PWA의 공개 스냅샷에 포함됩니다.
+
+공개 저장소 README 변경 및 사이트 HEAD 점검은 선택적으로 `python tools/check_public.py`를 실행합니다. 보고서는 자동 공개·병합되지 않습니다. 승인 전에는 현재의 검토된 스냅샷을 유지합니다.
+
 ## Build / 빌드
 
 Python 3.10+ (CI 3.12), Node.js는 JS 검사 및 모의 테스트에 사용. npm 설치·API 키·CDN 없이 빌드합니다.
@@ -88,6 +94,7 @@ python -m unittest discover -s tests -v
 node --check site/assets/app.js
 node --check site/assets/pwa.js
 node --check site/assets/knowledge.js
+node --check site/assets/constellation.js
 node --check site/recovery.js
 node --check tools/retire_worker.js
 node --check dist/sw.js
@@ -97,7 +104,7 @@ python -m http.server 8000 --directory dist
 
 Browse `http://localhost:8000/`. `dist/` is generated and not committed. Only `dist/` is deployed; documentation stays in the repository, with public links from the site. All public catalog entries and evidence cards are rendered at build time, so the website remains readable without JavaScript.
 
-Edit `data/catalog.json`, `data/domains.json`, `data/questions.json`, `data/resources.json` or `data/evidence.json`, then run `python tools/build.py --update-catalog` to regenerate all three Markdown indexes and build the site. Commit JSON and generated indexes together. The registry rejects nonpublic or unreviewed records and inconsistent references. Keep sensitive drafts outside this public repository; schema checks are not a content confidentiality scanner.
+Edit `data/catalog.json`, `data/domains.json`, `data/questions.json`, `data/resources.json` or `data/evidence.json`, `data/relations.json`, or `data/link_snapshot.json`, then run `python tools/build.py --update-catalog` to regenerate all four Markdown indexes and derived graph relations and build the site. Commit JSON and generated indexes together. The registry rejects nonpublic or unreviewed records and inconsistent references. Keep sensitive drafts outside this public repository; schema checks are not a content confidentiality scanner.
 
 ## Deployment / 배포
 

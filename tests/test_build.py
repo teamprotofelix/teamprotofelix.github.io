@@ -41,11 +41,11 @@ class TestBuild(unittest.TestCase):
    b=p.read_bytes();self.assertEqual(b[:4],b'RIFF');self.assertEqual(b[8:12],b'WEBP');self.assertLess(len(b),300000)
   self.assertEqual(len(list((build.DIST/'assets').glob('*.webp'))),len(self.d['categories'])+1)
  def test_output_isolated(self):
-  self.assertEqual({p.name for p in build.DIST.iterdir()},{'index.html','404.html','assets','.nojekyll','robots.txt','sitemap.xml','catalog.json','catalog.csv','domains.json','questions.json','manifest.webmanifest','sw.js','resources.json','evidence.json','recovery.html','recovery.js'})
+  self.assertEqual({p.name for p in build.DIST.iterdir()},{'index.html','404.html','assets','.nojekyll','robots.txt','sitemap.xml','catalog.json','catalog.csv','domains.json','questions.json','manifest.webmanifest','sw.js','resources.json','evidence.json','recovery.html','recovery.js','graph.json','link_snapshot.json'})
  def test_no_template_tokens(self):self.assertIsNone(re.search(r'@@[A-Z_]+@@',self.html))
  def test_no_private_or_remote_script(self):self.assertNotIn('https://', (ROOT/'site/assets/app.js').read_text());self.assertNotIn('<script src="https:',self.html)
  def test_mission_order(self):
-  order=['top','mission','method','atlas','questions','domains','featured','catalog','knowledge','pwa']
+  order=['top','mission','method','atlas','questions','constellation','domains','featured','catalog','knowledge','pwa']
   self.assertEqual([x for x in self.p.ids if x in order],order)
   self.assertIn('Beyond Human Boundaries',self.html)
   self.assertIn('범학문적',self.html)

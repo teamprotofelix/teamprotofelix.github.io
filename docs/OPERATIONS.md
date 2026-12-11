@@ -34,3 +34,7 @@ CI는 카탈로그·근거 무결성, HTML 생성, 파일 참조, CSV·JSON·Mar
 ## v0.4.0 연구 자료 및 앱
 
 `data/domains.json`, `data/questions.json`, `data/resources.json` 또는 `data/evidence.json` 수정 후 `python tools/build.py --update-catalog`를 실행해 세 Markdown 인덱스를 갱신한다. 원본 출처, 상태와 상호 참조는 [공개 지식 정책](KNOWLEDGE_POLICY.md)을 따른다. 배포 후 HTTPS와 앱 설치, 오프라인 요약, 업데이트 확인 및 복구 페이지를 실제 기기에서 확인한다. Actions에 JS 검사와 모의 테스트가 포함되나 실제 브라우저 검증을 대체하지 않는다.
+
+## v0.5.0 지식망 및 공개 점검
+
+데이터 변경 후 `python tools/build.py --update-catalog`로 관계와 네 인덱스를 갱신한다. `python tools/check_public.py`는 별도 온라인 점검이며 검토용 보고서만 만든다. 실패해도 기존 배포 데이터는 유지한다. 승인된 점검 기록의 반영은 별도 PR로 진행한다. [세부 절차](CONNECTED_INTELLIGENCE.md).
