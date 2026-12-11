@@ -1,0 +1,1209 @@
+{
+  "schema_version": 1,
+  "relations": [
+    {
+      "from": "domain:aesthetics",
+      "to": "project:AstraHo",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:aesthetics",
+      "to": "project:Cafe_BARA_Danaka",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:aesthetics",
+      "to": "project:Cafe_BARA_Tycoon",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:aesthetics",
+      "to": "project:Creative_LAB",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:aesthetics",
+      "to": "project:Game-Witch-VS",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:aesthetics",
+      "to": "project:Game_LostDutchman",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:aesthetics",
+      "to": "project:Game_Spider_Card",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:aesthetics",
+      "to": "project:Game_Witch_Ara",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:aesthetics",
+      "to": "project:Game_Witch_Heal",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:aesthetics",
+      "to": "project:Games_Collection",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:aesthetics",
+      "to": "project:Jarvis_Astraho",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:aesthetics",
+      "to": "project:MarieWorld",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:aesthetics",
+      "to": "project:MyrMyL",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:aesthetics",
+      "to": "project:SkuldLab",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:aesthetics",
+      "to": "project:Starlight_Princess_Games",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:aesthetics",
+      "to": "project:asteria_bridge",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:aesthetics",
+      "to": "project:games",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:aesthetics",
+      "to": "project:mine",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:aesthetics",
+      "to": "project:thumbnail",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:aesthetics",
+      "to": "question:aesthetic-code",
+      "relation_type": "thematic",
+      "rationale": "탐구 질문의 편집 연구 분야",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:aesthetics",
+      "to": "question:living-worlds",
+      "relation_type": "thematic",
+      "rationale": "탐구 질문의 편집 연구 분야",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:aesthetics",
+      "to": "question:meaning-memory",
+      "relation_type": "thematic",
+      "rationale": "탐구 질문의 편집 연구 분야",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:engineering",
+      "to": "project:DangDang_internet",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:engineering",
+      "to": "project:Imgcomp",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:engineering",
+      "to": "project:MOIP_Gateway",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:engineering",
+      "to": "project:Orchid",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:engineering",
+      "to": "project:Utility",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:engineering",
+      "to": "project:dummy",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:engineering",
+      "to": "project:movimgcomp",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:engineering",
+      "to": "project:teamprotofelix.github.io",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:engineering",
+      "to": "project:thumbnail",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:engineering",
+      "to": "question:continuity",
+      "relation_type": "thematic",
+      "rationale": "탐구 질문의 편집 연구 분야",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:engineering",
+      "to": "question:useful-code",
+      "relation_type": "thematic",
+      "rationale": "탐구 질문의 편집 연구 분야",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:finance",
+      "to": "project:Cafe_BARA_Tycoon",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:finance",
+      "to": "project:Chart-Edu",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:finance",
+      "to": "question:risk-learning",
+      "relation_type": "thematic",
+      "rationale": "탐구 질문의 편집 연구 분야",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:governance",
+      "to": "project:AI_Invention_Office",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:governance",
+      "to": "project:EQAI_Ecosystem",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:governance",
+      "to": "project:MOIP_Gateway",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:governance",
+      "to": "project:dummy",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:governance",
+      "to": "project:eqai",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:governance",
+      "to": "project:moipharmony",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:governance",
+      "to": "project:peqrule",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:governance",
+      "to": "question:continuity",
+      "relation_type": "thematic",
+      "rationale": "탐구 질문의 편집 연구 분야",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:governance",
+      "to": "question:evidence-judgment",
+      "relation_type": "thematic",
+      "rationale": "탐구 질문의 편집 연구 분야",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:intelligence",
+      "to": "project:AI_Invention_Office",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:intelligence",
+      "to": "project:AI_Spacetime_Lab",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:intelligence",
+      "to": "project:DangDang_internet",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:intelligence",
+      "to": "project:EQAI_Ecosystem",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:intelligence",
+      "to": "project:Logos_Symbolic_AI",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:intelligence",
+      "to": "project:caipex",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:intelligence",
+      "to": "project:eqai",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:intelligence",
+      "to": "project:layer",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:intelligence",
+      "to": "project:markush",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:intelligence",
+      "to": "project:peqrule",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:intelligence",
+      "to": "project:protofelix",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:intelligence",
+      "to": "project:research",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:intelligence",
+      "to": "project:teamprotofelix.github.io",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:intelligence",
+      "to": "question:causal-universe",
+      "relation_type": "thematic",
+      "rationale": "탐구 질문의 편집 연구 분야",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:intelligence",
+      "to": "question:evidence-judgment",
+      "relation_type": "thematic",
+      "rationale": "탐구 질문의 편집 연구 분야",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:intelligence",
+      "to": "question:inspectable-intelligence",
+      "relation_type": "thematic",
+      "rationale": "탐구 질문의 편집 연구 분야",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:intelligence",
+      "to": "question:meaning-memory",
+      "relation_type": "thematic",
+      "rationale": "탐구 질문의 편집 연구 분야",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:intelligence",
+      "to": "question:useful-code",
+      "relation_type": "thematic",
+      "rationale": "탐구 질문의 편집 연구 분야",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:ip-law",
+      "to": "project:AI_Invention_Office",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:ip-law",
+      "to": "project:EQAI_Ecosystem",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:ip-law",
+      "to": "project:Game-Pe-Puzzle.",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:ip-law",
+      "to": "project:Game_EQ_Skill",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:ip-law",
+      "to": "project:Game_Patent_Examiner_VS",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:ip-law",
+      "to": "project:MOIP_Gateway",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:ip-law",
+      "to": "project:caipex",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:ip-law",
+      "to": "project:enter",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:ip-law",
+      "to": "project:eqai",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:ip-law",
+      "to": "project:markush",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:ip-law",
+      "to": "project:moipharmony",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:ip-law",
+      "to": "project:peqrule",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:ip-law",
+      "to": "project:research",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:ip-law",
+      "to": "question:continuity",
+      "relation_type": "thematic",
+      "rationale": "탐구 질문의 편집 연구 분야",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:ip-law",
+      "to": "question:evidence-judgment",
+      "relation_type": "thematic",
+      "rationale": "탐구 질문의 편집 연구 분야",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:ip-law",
+      "to": "question:play-to-learn",
+      "relation_type": "thematic",
+      "rationale": "탐구 질문의 편집 연구 분야",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:learning",
+      "to": "project:AI_Spacetime_Lab",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:learning",
+      "to": "project:Cafe_BARA_Danaka",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:learning",
+      "to": "project:Cafe_BARA_Tycoon",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:learning",
+      "to": "project:Chart-Edu",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:learning",
+      "to": "project:Game-Pe-Puzzle.",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:learning",
+      "to": "project:Game-Witch-VS",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:learning",
+      "to": "project:Game_EQ_Skill",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:learning",
+      "to": "project:Game_LostDutchman",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:learning",
+      "to": "project:Game_Patent_Examiner_VS",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:learning",
+      "to": "project:Game_Spider_Card",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:learning",
+      "to": "project:Game_Witch_Ara",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:learning",
+      "to": "project:Game_Witch_Heal",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:learning",
+      "to": "project:Games_Collection",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:learning",
+      "to": "project:Serena_Nihongo_Arcade",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:learning",
+      "to": "project:Starlight_Princess_Games",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:learning",
+      "to": "project:enter",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:learning",
+      "to": "project:games",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:learning",
+      "to": "project:mine",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:learning",
+      "to": "question:play-to-learn",
+      "relation_type": "thematic",
+      "rationale": "탐구 질문의 편집 연구 분야",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:learning",
+      "to": "question:risk-learning",
+      "relation_type": "thematic",
+      "rationale": "탐구 질문의 편집 연구 분야",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:meaning",
+      "to": "project:Creative_LAB",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:meaning",
+      "to": "project:Logos_Symbolic_AI",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:meaning",
+      "to": "project:MyrMyL",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:meaning",
+      "to": "project:layer",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:meaning",
+      "to": "project:protofelix",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:meaning",
+      "to": "question:aesthetic-code",
+      "relation_type": "thematic",
+      "rationale": "탐구 질문의 편집 연구 분야",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:meaning",
+      "to": "question:inspectable-intelligence",
+      "relation_type": "thematic",
+      "rationale": "탐구 질문의 편집 연구 분야",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:meaning",
+      "to": "question:meaning-memory",
+      "relation_type": "thematic",
+      "rationale": "탐구 질문의 편집 연구 분야",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:physics",
+      "to": "project:AI_Spacetime_Lab",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:physics",
+      "to": "project:asteria_bridge",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:physics",
+      "to": "question:causal-universe",
+      "relation_type": "thematic",
+      "rationale": "탐구 질문의 편집 연구 분야",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:worlds",
+      "to": "project:AstraHo",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:worlds",
+      "to": "project:Creative_LAB",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:worlds",
+      "to": "project:Jarvis_Astraho",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:worlds",
+      "to": "project:MarieWorld",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:worlds",
+      "to": "project:MyrMyL",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:worlds",
+      "to": "project:SkuldLab",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:worlds",
+      "to": "project:asteria_bridge",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:worlds",
+      "to": "project:layer",
+      "relation_type": "thematic",
+      "rationale": "공개 카탈로그의 편집 연구 분야 태그",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:worlds",
+      "to": "question:living-worlds",
+      "relation_type": "thematic",
+      "rationale": "탐구 질문의 편집 연구 분야",
+      "evidence_ref": null
+    },
+    {
+      "from": "evidence:ev-astra",
+      "to": "project:AstraHo",
+      "relation_type": "documented",
+      "rationale": "고정 커밋 README에 등록된 문서 근거; 실측 아님",
+      "evidence_ref": "ev-astra"
+    },
+    {
+      "from": "evidence:ev-astra",
+      "to": "question:living-worlds",
+      "relation_type": "documented",
+      "rationale": "질문에 연결된 문서 근거; 가설 검증 아님",
+      "evidence_ref": "ev-astra"
+    },
+    {
+      "from": "evidence:ev-chart",
+      "to": "project:Chart-Edu",
+      "relation_type": "documented",
+      "rationale": "고정 커밋 README에 등록된 문서 근거; 실측 아님",
+      "evidence_ref": "ev-chart"
+    },
+    {
+      "from": "evidence:ev-chart",
+      "to": "question:risk-learning",
+      "relation_type": "documented",
+      "rationale": "질문에 연결된 문서 근거; 가설 검증 아님",
+      "evidence_ref": "ev-chart"
+    },
+    {
+      "from": "evidence:ev-ecosystem",
+      "to": "project:EQAI_Ecosystem",
+      "relation_type": "documented",
+      "rationale": "고정 커밋 README에 등록된 문서 근거; 실측 아님",
+      "evidence_ref": "ev-ecosystem"
+    },
+    {
+      "from": "evidence:ev-ecosystem",
+      "to": "question:continuity",
+      "relation_type": "documented",
+      "rationale": "질문에 연결된 문서 근거; 가설 검증 아님",
+      "evidence_ref": "ev-ecosystem"
+    },
+    {
+      "from": "evidence:ev-imgcomp",
+      "to": "project:Imgcomp",
+      "relation_type": "documented",
+      "rationale": "고정 커밋 README에 등록된 문서 근거; 실측 아님",
+      "evidence_ref": "ev-imgcomp"
+    },
+    {
+      "from": "evidence:ev-imgcomp",
+      "to": "question:useful-code",
+      "relation_type": "documented",
+      "rationale": "질문에 연결된 문서 근거; 가설 검증 아님",
+      "evidence_ref": "ev-imgcomp"
+    },
+    {
+      "from": "evidence:ev-layer",
+      "to": "project:layer",
+      "relation_type": "documented",
+      "rationale": "고정 커밋 README에 등록된 문서 근거; 실측 아님",
+      "evidence_ref": "ev-layer"
+    },
+    {
+      "from": "evidence:ev-layer",
+      "to": "question:meaning-memory",
+      "relation_type": "documented",
+      "rationale": "질문에 연결된 문서 근거; 가설 검증 아님",
+      "evidence_ref": "ev-layer"
+    },
+    {
+      "from": "evidence:ev-logos",
+      "to": "project:Logos_Symbolic_AI",
+      "relation_type": "documented",
+      "rationale": "고정 커밋 README에 등록된 문서 근거; 실측 아님",
+      "evidence_ref": "ev-logos"
+    },
+    {
+      "from": "evidence:ev-logos",
+      "to": "question:inspectable-intelligence",
+      "relation_type": "documented",
+      "rationale": "질문에 연결된 문서 근거; 가설 검증 아님",
+      "evidence_ref": "ev-logos"
+    },
+    {
+      "from": "evidence:ev-noema",
+      "to": "project:Creative_LAB",
+      "relation_type": "documented",
+      "rationale": "고정 커밋 README에 등록된 문서 근거; 실측 아님",
+      "evidence_ref": "ev-noema"
+    },
+    {
+      "from": "evidence:ev-noema",
+      "to": "question:aesthetic-code",
+      "relation_type": "documented",
+      "rationale": "질문에 연결된 문서 근거; 가설 검증 아님",
+      "evidence_ref": "ev-noema"
+    },
+    {
+      "from": "evidence:ev-noema",
+      "to": "question:meaning-memory",
+      "relation_type": "documented",
+      "rationale": "질문에 연결된 문서 근거; 가설 검증 아님",
+      "evidence_ref": "ev-noema"
+    },
+    {
+      "from": "evidence:ev-peq",
+      "to": "project:peqrule",
+      "relation_type": "documented",
+      "rationale": "고정 커밋 README에 등록된 문서 근거; 실측 아님",
+      "evidence_ref": "ev-peq"
+    },
+    {
+      "from": "evidence:ev-peq",
+      "to": "question:evidence-judgment",
+      "relation_type": "documented",
+      "rationale": "질문에 연결된 문서 근거; 가설 검증 아님",
+      "evidence_ref": "ev-peq"
+    },
+    {
+      "from": "evidence:ev-skill",
+      "to": "project:Game_EQ_Skill",
+      "relation_type": "documented",
+      "rationale": "고정 커밋 README에 등록된 문서 근거; 실측 아님",
+      "evidence_ref": "ev-skill"
+    },
+    {
+      "from": "evidence:ev-skill",
+      "to": "question:play-to-learn",
+      "relation_type": "documented",
+      "rationale": "질문에 연결된 문서 근거; 가설 검증 아님",
+      "evidence_ref": "ev-skill"
+    },
+    {
+      "from": "evidence:ev-spacetime",
+      "to": "project:AI_Spacetime_Lab",
+      "relation_type": "documented",
+      "rationale": "고정 커밋 README에 등록된 문서 근거; 실측 아님",
+      "evidence_ref": "ev-spacetime"
+    },
+    {
+      "from": "evidence:ev-spacetime",
+      "to": "question:causal-universe",
+      "relation_type": "documented",
+      "rationale": "질문에 연결된 문서 근거; 가설 검증 아님",
+      "evidence_ref": "ev-spacetime"
+    },
+    {
+      "from": "project:AI_Spacetime_Lab",
+      "to": "question:causal-universe",
+      "relation_type": "thematic",
+      "rationale": "탐구 질문에 등록된 주제상 관련 프로젝트",
+      "evidence_ref": null
+    },
+    {
+      "from": "project:AstraHo",
+      "to": "question:living-worlds",
+      "relation_type": "thematic",
+      "rationale": "탐구 질문에 등록된 주제상 관련 프로젝트",
+      "evidence_ref": null
+    },
+    {
+      "from": "project:Cafe_BARA_Tycoon",
+      "to": "question:risk-learning",
+      "relation_type": "thematic",
+      "rationale": "탐구 질문에 등록된 주제상 관련 프로젝트",
+      "evidence_ref": null
+    },
+    {
+      "from": "project:Chart-Edu",
+      "to": "question:risk-learning",
+      "relation_type": "thematic",
+      "rationale": "탐구 질문에 등록된 주제상 관련 프로젝트",
+      "evidence_ref": null
+    },
+    {
+      "from": "project:Creative_LAB",
+      "to": "question:aesthetic-code",
+      "relation_type": "thematic",
+      "rationale": "탐구 질문에 등록된 주제상 관련 프로젝트",
+      "evidence_ref": null
+    },
+    {
+      "from": "project:Creative_LAB",
+      "to": "question:meaning-memory",
+      "relation_type": "thematic",
+      "rationale": "탐구 질문에 등록된 주제상 관련 프로젝트",
+      "evidence_ref": null
+    },
+    {
+      "from": "project:DangDang_internet",
+      "to": "question:useful-code",
+      "relation_type": "thematic",
+      "rationale": "탐구 질문에 등록된 주제상 관련 프로젝트",
+      "evidence_ref": null
+    },
+    {
+      "from": "project:EQAI_Ecosystem",
+      "to": "question:continuity",
+      "relation_type": "thematic",
+      "rationale": "탐구 질문에 등록된 주제상 관련 프로젝트",
+      "evidence_ref": null
+    },
+    {
+      "from": "project:Game_EQ_Skill",
+      "to": "question:play-to-learn",
+      "relation_type": "thematic",
+      "rationale": "탐구 질문에 등록된 주제상 관련 프로젝트",
+      "evidence_ref": null
+    },
+    {
+      "from": "project:Imgcomp",
+      "to": "question:useful-code",
+      "relation_type": "thematic",
+      "rationale": "탐구 질문에 등록된 주제상 관련 프로젝트",
+      "evidence_ref": null
+    },
+    {
+      "from": "project:Logos_Symbolic_AI",
+      "to": "question:inspectable-intelligence",
+      "relation_type": "thematic",
+      "rationale": "탐구 질문에 등록된 주제상 관련 프로젝트",
+      "evidence_ref": null
+    },
+    {
+      "from": "project:MarieWorld",
+      "to": "question:living-worlds",
+      "relation_type": "thematic",
+      "rationale": "탐구 질문에 등록된 주제상 관련 프로젝트",
+      "evidence_ref": null
+    },
+    {
+      "from": "project:MyrMyL",
+      "to": "question:aesthetic-code",
+      "relation_type": "thematic",
+      "rationale": "탐구 질문에 등록된 주제상 관련 프로젝트",
+      "evidence_ref": null
+    },
+    {
+      "from": "project:MyrMyL",
+      "to": "question:meaning-memory",
+      "relation_type": "thematic",
+      "rationale": "탐구 질문에 등록된 주제상 관련 프로젝트",
+      "evidence_ref": null
+    },
+    {
+      "from": "project:Orchid",
+      "to": "question:useful-code",
+      "relation_type": "thematic",
+      "rationale": "탐구 질문에 등록된 주제상 관련 프로젝트",
+      "evidence_ref": null
+    },
+    {
+      "from": "project:Serena_Nihongo_Arcade",
+      "to": "question:play-to-learn",
+      "relation_type": "thematic",
+      "rationale": "탐구 질문에 등록된 주제상 관련 프로젝트",
+      "evidence_ref": null
+    },
+    {
+      "from": "project:SkuldLab",
+      "to": "question:living-worlds",
+      "relation_type": "thematic",
+      "rationale": "탐구 질문에 등록된 주제상 관련 프로젝트",
+      "evidence_ref": null
+    },
+    {
+      "from": "project:Utility",
+      "to": "question:useful-code",
+      "relation_type": "thematic",
+      "rationale": "탐구 질문에 등록된 주제상 관련 프로젝트",
+      "evidence_ref": null
+    },
+    {
+      "from": "project:asteria_bridge",
+      "to": "question:living-worlds",
+      "relation_type": "thematic",
+      "rationale": "탐구 질문에 등록된 주제상 관련 프로젝트",
+      "evidence_ref": null
+    },
+    {
+      "from": "project:dummy",
+      "to": "question:continuity",
+      "relation_type": "thematic",
+      "rationale": "탐구 질문에 등록된 주제상 관련 프로젝트",
+      "evidence_ref": null
+    },
+    {
+      "from": "project:enter",
+      "to": "question:play-to-learn",
+      "relation_type": "thematic",
+      "rationale": "탐구 질문에 등록된 주제상 관련 프로젝트",
+      "evidence_ref": null
+    },
+    {
+      "from": "project:eqai",
+      "to": "question:evidence-judgment",
+      "relation_type": "thematic",
+      "rationale": "탐구 질문에 등록된 주제상 관련 프로젝트",
+      "evidence_ref": null
+    },
+    {
+      "from": "project:layer",
+      "to": "question:meaning-memory",
+      "relation_type": "thematic",
+      "rationale": "탐구 질문에 등록된 주제상 관련 프로젝트",
+      "evidence_ref": null
+    },
+    {
+      "from": "project:markush",
+      "to": "question:evidence-judgment",
+      "relation_type": "thematic",
+      "rationale": "탐구 질문에 등록된 주제상 관련 프로젝트",
+      "evidence_ref": null
+    },
+    {
+      "from": "project:moipharmony",
+      "to": "question:continuity",
+      "relation_type": "thematic",
+      "rationale": "탐구 질문에 등록된 주제상 관련 프로젝트",
+      "evidence_ref": null
+    },
+    {
+      "from": "project:movimgcomp",
+      "to": "question:useful-code",
+      "relation_type": "thematic",
+      "rationale": "탐구 질문에 등록된 주제상 관련 프로젝트",
+      "evidence_ref": null
+    },
+    {
+      "from": "project:peqrule",
+      "to": "question:evidence-judgment",
+      "relation_type": "thematic",
+      "rationale": "탐구 질문에 등록된 주제상 관련 프로젝트",
+      "evidence_ref": null
+    },
+    {
+      "from": "project:protofelix",
+      "to": "question:inspectable-intelligence",
+      "relation_type": "thematic",
+      "rationale": "탐구 질문에 등록된 주제상 관련 프로젝트",
+      "evidence_ref": null
+    },
+    {
+      "from": "project:protofelix",
+      "to": "question:meaning-memory",
+      "relation_type": "thematic",
+      "rationale": "탐구 질문에 등록된 주제상 관련 프로젝트",
+      "evidence_ref": null
+    },
+    {
+      "from": "project:thumbnail",
+      "to": "question:aesthetic-code",
+      "relation_type": "thematic",
+      "rationale": "탐구 질문에 등록된 주제상 관련 프로젝트",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:aesthetics",
+      "to": "domain:physics",
+      "relation_type": "proposed",
+      "rationale": "물리 모델을 시각 예술로 표현하는 탐구 가능성. 공동 구현이나 실측 근거 없음.",
+      "evidence_ref": null
+    },
+    {
+      "from": "domain:finance",
+      "to": "domain:meaning",
+      "relation_type": "proposed",
+      "rationale": "불확실성에 대한 인지와 금융 의사결정의 관계를 탐구할 수 있다는 제안. 검증되지 않음.",
+      "evidence_ref": null
+    }
+  ]
+}

@@ -36,3 +36,7 @@ v0.2.0은 [비전](VISION.md), [헌장 초안](CHARTER.md), [TPF Inquiry Loop](R
 ## 연구 및 PWA 확장
 
 질문과 프로젝트는 주제 기반 연결이며 문서 근거를 연결해도 실측 상태로 승격되지 않는다. `site/sw.template.js`는 공개 산출물만 지정한 해시 기반 worker로 변환되며 외부 서비스 및 다른 프로젝트 경로를 가로채지 않는다. `recovery.html`과 `recovery.js`는 사전 캐시에서 제외한다. 정상 운영 산출물에 긴급 퇴역 템플릿을 포함하지 않는다. [PWA 정책](PWA.md) · [복구 절차](PWA_RECOVERY.md).
+
+## v0.5.0 지식망
+
+`tools/constellation.py`는 검토된 메타데이터와 `data/relations.json`을 대조하여 `dist/graph.json`과 정적 탐색 UI 및 관계 인덱스를 생성한다. 주제·문서·제안 관계는 별도로 표시한다. 공개 점검 도구는 빌드와 분리되며 승인된 `data/link_snapshot.json`만 웹에 표시한다. [운영 정책](CONNECTED_INTELLIGENCE.md).

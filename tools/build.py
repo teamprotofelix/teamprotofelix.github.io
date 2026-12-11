@@ -3,7 +3,7 @@ from pathlib import Path
 from html import escape
 from urllib.parse import urlsplit
 import csv, json, shutil, re, io, hashlib
-import research, knowledge
+import research, knowledge, constellation, check_public
 ROOT=Path(__file__).resolve().parents[1]; SITE=ROOT/'site'; DIST=ROOT/'dist'; OWNER='teamprotofelix'; BASE='https://github.com/teamprotofelix/teamprotofelix.github.io/blob/main/'
 def e(x):return escape(str(x),quote=True)
 def load():
@@ -24,7 +24,9 @@ def load():
         if p['website']:
             u=urlsplit(p['website']);assert u.scheme=='https' and u.hostname and not u.username and not u.password and not u.fragment
         assert isinstance(p['website'],(str,type(None)))
-    research.load(d)
+    rd,rq=research.load(d); _,ev=knowledge.load(d,rd,rq)
+    constellation.validate(d,rd,rq,ev)
+    check_public.validate(json.loads((ROOT/'data/link_snapshot.json').read_text(encoding='utf-8')),d)
     return d
 
 def link(p):
@@ -45,6 +47,7 @@ def resources():
         ('10 / PWA','앱 설치 및 오프라인','설치 방법, 캐시 범위 및 업데이트 정책.','docs/PWA.md'),
         ('11 / DOWNLOAD','CSV 다운로드','공개 저장소의 이름, 분류, 소개, 확인된 링크.','catalog.csv'),
         ('12 / EVIDENCE','공개 문서 근거','출처와 한계가 기록된 자료 인덱스.','resources/KNOWLEDGE_INDEX.md'),
+        ('14 / GRAPH','지식 관계 인덱스','주제·문서·제안 관계의 전체 기록.','resources/RELATIONS_INDEX.md'),
         ('13 / POLICY','지식 공개 및 검토','공개 승인·근거 수준·연구 기록 기준.','docs/KNOWLEDGE_POLICY.md'),
     ]
 
@@ -59,6 +62,8 @@ def render(d):
     res=''.join(f'<a class="resource" href="{e(BASE+path if path.endswith(".md") else path)}"'+(' target="_blank" rel="noopener noreferrer"' if path.endswith('.md') else ' download')+f'><small>{e(k)}</small><h3>{e(title)}</h3><p>{e(desc)}</p><span>자료 열기 ↗</span></a>' for k,title,desc,path in resources())
     replacements={'COUNT':len(ps),'DOMAINS':len(cats),'LINKS':sum(bool(p['website']) and p['source']!='new' for p in ps),'VERSION':d['version'],'SNAPSHOT':d['snapshot'],'DOMAIN_CARDS':domains,'FEATURED':featured,'FILTERS':filters,'DIRECTORY':directory,'RESOURCES':res,'LIBRARY':knowledge.render(d,rd,rq,kr,ev)}
     replacements.update(research.render(d,rd,rq))
+    replacements['CONSTELLATION']=constellation.render(constellation.validate(d,rd,rq,ev))
+    replacements['AUDIT']=constellation.audit_render(d)
     html=(SITE/'index.template.html').read_text(encoding='utf-8')
     for k,v in replacements.items():html=html.replace('@@'+k+'@@',str(v))
     assert not re.search(r'@@[A-Z_]+@@',html)
@@ -79,7 +84,7 @@ def markdown(d):
 
 def indexes(d):
     rd,rq=research.load(d);kr,ev=knowledge.load(d,rd,rq)
-    return {'PROJECTS.md':markdown(d),'RESEARCH_INDEX.md':research.markdown(d,rd,rq),'KNOWLEDGE_INDEX.md':knowledge.markdown(d,rd,rq,kr,ev)}
+    return {'PROJECTS.md':markdown(d),'RESEARCH_INDEX.md':research.markdown(d,rd,rq),'KNOWLEDGE_INDEX.md':knowledge.markdown(d,rd,rq,kr,ev),'RELATIONS_INDEX.md':constellation.markdown(constellation.validate(d,rd,rq,ev))}
 
 def build():
     d=load(); html=render(d); expected=indexes(d)
@@ -92,6 +97,9 @@ def build():
     (DIST/'index.html').write_text(html,encoding='utf-8');shutil.copyfile(SITE/'404.html',DIST/'404.html')
     (DIST/'.nojekyll').touch();(DIST/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: https://teamprotofelix.github.io/sitemap.xml\n');(DIST/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://teamprotofelix.github.io/</loc></url></urlset>')
     for name in ('catalog.json','domains.json','questions.json','resources.json','evidence.json'): shutil.copyfile(ROOT/'data'/name,DIST/name)
+    rd,rq=research.load(d); _,ev=knowledge.load(d,rd,rq)
+    (DIST/'graph.json').write_text(json.dumps(constellation.validate(d,rd,rq,ev),ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+    shutil.copyfile(ROOT/'data/link_snapshot.json',DIST/'link_snapshot.json')
     shutil.copyfile(SITE/'manifest.webmanifest',DIST/'manifest.webmanifest')
     shutil.copyfile(SITE/'recovery.html',DIST/'recovery.html')
     shutil.copyfile(SITE/'recovery.js',DIST/'recovery.js')
@@ -102,7 +110,7 @@ def build():
 
 def make_worker():
     # Recovery page is intentionally never cached. Only reviewed public artifacts are cached.
-    paths=['index.html','manifest.webmanifest','catalog.json','catalog.csv','domains.json','questions.json','resources.json','evidence.json']+sorted(p.relative_to(DIST).as_posix() for p in (DIST/'assets').rglob('*') if p.is_file())
+    paths=['index.html','manifest.webmanifest','catalog.json','catalog.csv','domains.json','questions.json','resources.json','evidence.json','graph.json','link_snapshot.json']+sorted(p.relative_to(DIST).as_posix() for p in (DIST/'assets').rglob('*') if p.is_file())
     template=(SITE/'sw.template.js').read_text(encoding='utf-8')
     h=hashlib.sha256(template.encode())
     for path in paths:
@@ -112,5 +120,7 @@ def make_worker():
 if __name__=='__main__':
     import sys
     if '--update-catalog' in sys.argv:
+        d=json.loads((ROOT/'data/catalog.json').read_text(encoding='utf-8')); rd,rq=research.load(d); _,ev=knowledge.load(d,rd,rq)
+        constellation.regenerate(d,rd,rq,ev)
         for name,content in indexes(load()).items():(ROOT/'resources'/name).write_text(content,encoding='utf-8')
     build()
