@@ -46,7 +46,11 @@ jobs:
       - name: Validate generated site
         run: python -m unittest discover -s tests -v
       - name: Check JavaScript syntax
-        run: node --check site/assets/app.js
+        run: |
+          node --check site/assets/app.js
+          node --check site/assets/pwa.js
+          node --check dist/sw.js
+          node --test tests/service_worker.test.cjs
       - name: Upload Pages artifact
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v3

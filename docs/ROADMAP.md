@@ -5,8 +5,8 @@
 | 버전 | 개발 단계 | 완료 기준 |
 |---|---|---|
 | v0.1.0 | HQ Foundation | 대표 홈페이지, 공개 카탈로그, 정적 빌드 및 배포 기반 (기존 릴리스) |
-| v0.2.0 | Identity & Manifesto | 정체성, 헌장 초안, 연구 방법론, Hero 및 Mission, 기존 카탈로그 보존 (현재 PR 후보) |
-| v0.3.0 | Research Atlas & Question Lab | 다중 분야 태그, 탐구 질문, 관계 대상과 필터 검증; 기존 ID/URL 유지 |
+| v0.2.0 | Identity & Manifesto | 정체성, 헌장 초안, 연구 방법론, Hero 및 Mission, 기존 카탈로그 보존 (병합 완료) |
+| v0.3.0 | Research Atlas & Question Lab | 다중 분야 태그, 탐구 질문, 관계 대상과 필터 검증; 기존 ID/URL 유지; 공식 로고 PWA 설치·오프라인 HQ (현재 PR 후보) |
 | v0.4.0 | Knowledge Commons & Evidence | 자료 및 근거 인덱스, 연구·실험 기록, 출처·상태·한계·공개 검토 |
 | v0.5.0 | Connected Intelligence | 주제·근거 기반 지식 그래프, 승인형 카탈로그 갱신, 링크 검증 |
 | v0.6.0 | Global Frontier | 한·영·일 핵심 번역, 고화질 시각자료, 모바일·접근성 검증 |

@@ -5,7 +5,7 @@
 <p align="center"><a href="https://teamprotofelix.github.io/">Visit HQ</a> · <a href="resources/PROJECTS.md">Project Directory</a> · <a href="docs/VISION.md">Vision & Principles</a> · <a href="docs/CHARTER.md">Charter</a> · <a href="docs/RESEARCH_METHOD.md">Inquiry Loop</a> · <a href="docs/OPERATIONS.md">Operations</a></p>
 <p align="center"><img src="site/assets/hero.webp" width="800" alt="Original abstract constellation artwork"></p>
 
-[![Pages](https://github.com/teamprotofelix/teamprotofelix.github.io/actions/workflows/pages.yml/badge.svg)](https://github.com/teamprotofelix/teamprotofelix.github.io/actions/workflows/pages.yml) ![Version](https://img.shields.io/badge/version-0.2.0-blue)
+[![Pages](https://github.com/teamprotofelix/teamprotofelix.github.io/actions/workflows/pages.yml/badge.svg)](https://github.com/teamprotofelix/teamprotofelix.github.io/actions/workflows/pages.yml) ![Version](https://img.shields.io/badge/version-0.3.0-blue)
 
 ## Who we are / 우리는 누구인가
 
@@ -45,6 +45,14 @@ HQ는 전체 연구·창작 방향, 공개 프로젝트와 공통 지식을 연�
 
 전체 공개 목록 50개(2026-12-10 스냅샷)는 [프로젝트 카탈로그](resources/PROJECTS.md)에서 확인할 수 있습니다. 분류와 요약은 HQ의 편집 관점이며, 주소는 원본 문서에서 확인한 값입니다. 현재 서비스 가용성, 성능, 제휴나 공식 권한을 보장하지 않습니다. 비공개 저장소는 목록에 포함하지 않습니다.
 
+## Research Atlas & Question Lab / 연구 탐색
+
+10개 연구 분야의 복수 태그, 7개 연구 방법과 기록 상태로 기존 공개 프로젝트를 탐색합니다. 10개 초기 질문은 연구 방법과 한계, 관련 프로젝트를 연결한 HQ 편집 초안입니다. `MEASURED` 결과를 등록하지 않았으며 상세 미확인 프로젝트는 `UNKNOWN`으로 유지합니다. 다중 태그 통계는 중복 집계될 수 있습니다. [연구 인덱스](resources/RESEARCH_INDEX.md) · [분야 데이터](data/domains.json) · [질문 데이터](data/questions.json).
+
+## Install as an app / PWA
+
+공식 로고 기반 앱 아이콘과 manifest, service worker를 제공합니다. 설치 지원 브라우저에서 앱으로 추가할 수 있으며 최초 온라인 저장 이후 HQ의 프로젝트 목록 및 연구 질문을 오프라인 탐색할 수 있습니다. 외부 서비스와 GitHub 문서는 인터넷 연결이 필요합니다. [설치 및 캐시 정책](docs/PWA.md).
+
 ## Knowledge commons / 지식자료
 
 | 문서 | 내용 |
@@ -70,16 +78,19 @@ Python 3.10+ (CI 3.12), Node.js는 JS 문법 검사에만 사용. npm 설치·AP
 python tools/build.py
 python -m unittest discover -s tests -v
 node --check site/assets/app.js
+node --check site/assets/pwa.js
+node --check dist/sw.js
+node --test tests/service_worker.test.cjs
 python -m http.server 8000 --directory dist
 ```
 
 Browse `http://localhost:8000/`. `dist/` is generated and not committed. Only `dist/` is deployed; documentation stays in the repository, with public links from the site. All public catalog entries are rendered at build time, so the website remains readable without JavaScript.
 
-Edit `data/catalog.json`, then run `python tools/build.py --update-catalog` to regenerate the Markdown index and build the site. Commit the JSON and generated Markdown together.
+Edit `data/catalog.json`, `data/domains.json`, or `data/questions.json`, then run `python tools/build.py --update-catalog` to regenerate the Markdown index and build the site. Commit the JSON and both generated Markdown indexes together.
 
 ## Deployment / 배포
 
-For v0.2.0 and later changes, create a branch from current `main`, overlay only the changed/new files, and open a pull request. Keep the existing `.github/workflows/pages.yml`. Merge only after review and successful build checks. In **Settings → Pages → Source**, select **GitHub Actions**. Keep the user-site custom domain empty if using `teamprotofelix.github.io`; `moip.ai.kr` belongs to `MOIP_Gateway`. Run the workflow on main. See [operations](docs/OPERATIONS.md).
+For v0.2.0 and later changes, create a branch from current `main`, overlay only the changed/new files, and open a pull request. The existing `.github/workflows/pages.yml` additionally checks PWA scripts and mocked service-worker tests. Merge only after review and successful build checks. In **Settings → Pages → Source**, select **GitHub Actions**. Keep the user-site custom domain empty if using `teamprotofelix.github.io`; `moip.ai.kr` belongs to `MOIP_Gateway`. Run the workflow on main. See [operations](docs/OPERATIONS.md).
 
 The workflow validates pull requests and deploys only main. It detects SHA-1/SHA-256 and checks the checked-out commit against the triggering commit, following the MOIP Gateway deployment fix. This release package does not directly change GitHub settings or deploy to production.
 

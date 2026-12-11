@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.3.0 · Research Atlas & Question Lab + PWA (PR candidate) · 2026-12-11
+
+- Add ten research domains, seven methods, editorial stages and ten question drafts with explicit limitations.
+- Preserve all 50 catalog records, existing links and twelve featured cards. Generate HTML, JSON, CSV and Markdown indexes from validated metadata.
+- Add official-logo PNG icons, manifest, offline HQ snapshot and install/update UI. No external-service caching.
+- Expand regression and PWA tests; main-only deployment remains unchanged.
+
 ## v0.2.0 · Identity & Manifesto (PR candidate) · 2026-12-11
 
 - Adopt Beyond Human Boundaries as the primary positioning; retain the constellation artwork.
