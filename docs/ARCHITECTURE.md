@@ -40,3 +40,7 @@ v0.2.0은 [비전](VISION.md), [헌장 초안](CHARTER.md), [TPF Inquiry Loop](R
 ## v0.5.0 지식망
 
 `tools/constellation.py`는 검토된 메타데이터와 `data/relations.json`을 대조하여 `dist/graph.json`과 정적 탐색 UI 및 관계 인덱스를 생성한다. 주제·문서·제안 관계는 별도로 표시한다. 공개 점검 도구는 빌드와 분리되며 승인된 `data/link_snapshot.json`만 웹에 표시한다. [운영 정책](CONNECTED_INTELLIGENCE.md).
+
+## v0.6.0 Global Frontier
+
+`tools/frontier.py`는 검증된 기존 한국어 HTML과 `data/translations.json`에서 3개 정적 언어 화면을 생성한다. ID와 URL, 공개 원본 데이터 및 근거 수준은 동일하다. `site/assets/frontier.js`가 언어 선택·저장·내비게이션·실시간 메시지를 지원한다. 기존 캐시의 명시적 허용 목록에 언어별 HTML을 추가하며 원본 복구 페이지는 네트워크 전용으로 유지한다. [번역 및 접근성 정책](GLOBAL_FRONTIER.md).

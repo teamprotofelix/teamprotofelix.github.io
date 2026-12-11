@@ -3,7 +3,7 @@ from pathlib import Path
 from html import escape
 from urllib.parse import urlsplit
 import csv, json, shutil, re, io, hashlib
-import research, knowledge, constellation, check_public
+import research, knowledge, constellation, check_public, frontier
 ROOT=Path(__file__).resolve().parents[1]; SITE=ROOT/'site'; DIST=ROOT/'dist'; OWNER='teamprotofelix'; BASE='https://github.com/teamprotofelix/teamprotofelix.github.io/blob/main/'
 def e(x):return escape(str(x),quote=True)
 def load():
@@ -49,6 +49,7 @@ def resources():
         ('12 / EVIDENCE','공개 문서 근거','출처와 한계가 기록된 자료 인덱스.','resources/KNOWLEDGE_INDEX.md'),
         ('14 / GRAPH','지식 관계 인덱스','주제·문서·제안 관계의 전체 기록.','resources/RELATIONS_INDEX.md'),
         ('13 / POLICY','지식 공개 및 검토','공개 승인·근거 수준·연구 기록 기준.','docs/KNOWLEDGE_POLICY.md'),
+        ('15 / GLOBAL','번역 및 국제 접근성','언어 전환, 검색, 원문 보존 및 접근성 정책.','docs/GLOBAL_FRONTIER.md'),
     ]
 
 def render(d):
@@ -94,8 +95,13 @@ def build():
         if p.endswith('.md'):assert (ROOT/p).is_file(),p
     if DIST.exists():shutil.rmtree(DIST)
     DIST.mkdir();shutil.copytree(SITE/'assets',DIST/'assets')
-    (DIST/'index.html').write_text(html,encoding='utf-8');shutil.copyfile(SITE/'404.html',DIST/'404.html')
-    (DIST/'.nojekyll').touch();(DIST/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: https://teamprotofelix.github.io/sitemap.xml\n');(DIST/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://teamprotofelix.github.io/</loc></url></urlset>')
+    translations=frontier.load()
+    rd,_=research.load(d)
+    search=frontier.search_indexes(d,rd,knowledge.read('resources.json'),knowledge.read('evidence.json'),translations)
+    for lang,path in frontier.LANGS.items():
+        (DIST/path).write_text(frontier.render(html,lang,translations,search),encoding='utf-8')
+    shutil.copyfile(SITE/'404.html',DIST/'404.html')
+    (DIST/'.nojekyll').touch();(DIST/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: https://teamprotofelix.github.io/sitemap.xml\n');(DIST/'sitemap.xml').write_text(frontier.sitemap(),encoding='utf-8')
     for name in ('catalog.json','domains.json','questions.json','resources.json','evidence.json'): shutil.copyfile(ROOT/'data'/name,DIST/name)
     rd,rq=research.load(d); _,ev=knowledge.load(d,rd,rq)
     (DIST/'graph.json').write_text(json.dumps(constellation.validate(d,rd,rq,ev),ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
@@ -110,7 +116,7 @@ def build():
 
 def make_worker():
     # Recovery page is intentionally never cached. Only reviewed public artifacts are cached.
-    paths=['index.html','manifest.webmanifest','catalog.json','catalog.csv','domains.json','questions.json','resources.json','evidence.json','graph.json','link_snapshot.json']+sorted(p.relative_to(DIST).as_posix() for p in (DIST/'assets').rglob('*') if p.is_file())
+    paths=[*frontier.LANGS.values(),'manifest.webmanifest','catalog.json','catalog.csv','domains.json','questions.json','resources.json','evidence.json','graph.json','link_snapshot.json']+sorted(p.relative_to(DIST).as_posix() for p in (DIST/'assets').rglob('*') if p.is_file())
     template=(SITE/'sw.template.js').read_text(encoding='utf-8')
     h=hashlib.sha256(template.encode())
     for path in paths:
