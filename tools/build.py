@@ -3,7 +3,7 @@ from pathlib import Path
 from html import escape
 from urllib.parse import urlsplit
 import csv, json, shutil, re, io, hashlib
-import research
+import research, knowledge
 ROOT=Path(__file__).resolve().parents[1]; SITE=ROOT/'site'; DIST=ROOT/'dist'; OWNER='teamprotofelix'; BASE='https://github.com/teamprotofelix/teamprotofelix.github.io/blob/main/'
 def e(x):return escape(str(x),quote=True)
 def load():
@@ -44,18 +44,20 @@ def resources():
         ('09 / RESEARCH','연구 지도 및 질문 인덱스','다중 분야 분류, 질문과 관련 프로젝트.','resources/RESEARCH_INDEX.md'),
         ('10 / PWA','앱 설치 및 오프라인','설치 방법, 캐시 범위 및 업데이트 정책.','docs/PWA.md'),
         ('11 / DOWNLOAD','CSV 다운로드','공개 저장소의 이름, 분류, 소개, 확인된 링크.','catalog.csv'),
+        ('12 / EVIDENCE','공개 문서 근거','출처와 한계가 기록된 자료 인덱스.','resources/KNOWLEDGE_INDEX.md'),
+        ('13 / POLICY','지식 공개 및 검토','공개 승인·근거 수준·연구 기록 기준.','docs/KNOWLEDGE_POLICY.md'),
     ]
 
 def render(d):
-    rd,rq=research.load(d)
+    rd,rq=research.load(d); kr,ev=knowledge.load(d,rd,rq)
     cats=d['categories'];ps=d['projects']; by={x['id']:x for x in cats}
     counts={c['id']:sum(p['category']==c['id'] for p in ps) for c in cats}
     domains=''.join(f'<a class="domain-card" href="#catalog" data-domain="{e(c["id"])}"><img loading="lazy" src="assets/{e(c["id"])}.webp" alt="" width="1600" height="900"><div class="domain-content"><div class="domain-line"><strong>{e(c["title"])}</strong><span class="count">{counts[c["id"]]:02}</span></div><small>{e(c["en"])}</small><p>{e(c["description"])}</p></div></a>' for c in cats)
     featured=''.join(f'<article class="feature"><div class="feature-art"><img src="assets/{e(p["category"])}.webp" alt="" width="1600" height="900" loading="lazy"><span>{e(by[p["category"]]["en"])}</span></div><div class="feature-body"><h3>{e(p["title"])}</h3><p>{e(p["summary"])}</p>{link(p)}</div></article>' for p in ps if p['featured'])
-    directory=''.join(f'<article class="project" id="{e(research.project_id(p["repo"]))}" data-category="{e(p["category"])}" data-research="{e(" ".join(p["domains"]))}" data-methods="{e(" ".join(p["methods"]))}" data-stage="{e(p["stage"])}"><span class="tag">{e(by[p["category"]]["title"])}</span><h3>{e(p["title"])}</h3><div class="repo">{e(p["repo"])}</div><p>{e(p["summary"])}</p>{research.labels(p,rd)}{link(p)}</article>' for p in ps)
+    directory=''.join(f'<article class="project" id="{e(research.project_id(p["repo"]))}" data-category="{e(p["category"])}" data-research="{e(" ".join(p["domains"]))}" data-methods="{e(" ".join(p["methods"]))}" data-stage="{e(p["stage"])}"><span class="tag">{e(by[p["category"]]["title"])}</span><h3>{e(p["title"])}</h3><div class="repo">{e(p["repo"])}</div><p>{e(p["summary"])}</p>{research.labels(p,rd)}{knowledge.links(p["evidence_refs"],ev)}{link(p)}</article>' for p in ps)
     filters='<button type="button" data-filter="all" aria-pressed="true">전체 '+str(len(ps))+'</button>'+''.join(f'<button type="button" data-filter="{e(c["id"])}" aria-pressed="false">{e(c["title"])} {counts[c["id"]]}</button>' for c in cats)
     res=''.join(f'<a class="resource" href="{e(BASE+path if path.endswith(".md") else path)}"'+(' target="_blank" rel="noopener noreferrer"' if path.endswith('.md') else ' download')+f'><small>{e(k)}</small><h3>{e(title)}</h3><p>{e(desc)}</p><span>자료 열기 ↗</span></a>' for k,title,desc,path in resources())
-    replacements={'COUNT':len(ps),'DOMAINS':len(cats),'LINKS':sum(bool(p['website']) and p['source']!='new' for p in ps),'VERSION':d['version'],'SNAPSHOT':d['snapshot'],'DOMAIN_CARDS':domains,'FEATURED':featured,'FILTERS':filters,'DIRECTORY':directory,'RESOURCES':res}
+    replacements={'COUNT':len(ps),'DOMAINS':len(cats),'LINKS':sum(bool(p['website']) and p['source']!='new' for p in ps),'VERSION':d['version'],'SNAPSHOT':d['snapshot'],'DOMAIN_CARDS':domains,'FEATURED':featured,'FILTERS':filters,'DIRECTORY':directory,'RESOURCES':res,'LIBRARY':knowledge.render(d,rd,rq,kr,ev)}
     replacements.update(research.render(d,rd,rq))
     html=(SITE/'index.template.html').read_text(encoding='utf-8')
     for k,v in replacements.items():html=html.replace('@@'+k+'@@',str(v))
@@ -66,33 +68,41 @@ def markdown(d):
     lines=['# 공개 프로젝트 카탈로그','',f'공개 저장소 스냅샷: **{d["snapshot"]}** · 총 **{len(d["projects"])}개**.','', '분류와 요약은 HQ의 편집 관점입니다. 원본 README 및 CNAME은 각 저장소에서 확인할 수 있습니다. `listing`은 상세 소개 미확인, `new`는 이번 HQ 신규 기획입니다. 링크는 실시간 운영 상태가 아닙니다.','']
     rd,_=research.load(d); dn={x['id']:x['title'] for x in rd['domains']}; mn={x['id']:x['title'] for x in rd['methods']}
     for c in d['categories']:
-        lines += [f'## {c["title"]} · {c["en"]}','','| 저장소 | 소개 | 웹사이트 | 근거 | 연구 분야 | 방법 | 상태 |','| --- | --- | --- | --- | --- | --- | --- |']
+        lines += [f'## {c["title"]} · {c["en"]}','','| 저장소 | 소개 | 웹사이트 | 근거 | 연구 분야 | 방법 | 상태 | 문서 근거 ID |','| --- | --- | --- | --- | --- | --- | --- | --- |']
         for p in d['projects']:
             if p['category']!=c['id']:continue
             website=f'[웹사이트]({p["website"]})' if p['website'] else '—'
-            lines.append(f'| [{p["repo"]}]({p["github"]}) | {p["summary"].replace("|","/")} | {website} | {p["source"]} | {", ".join(dn[v] for v in p["domains"]) or "—"} | {", ".join(mn[v] for v in p["methods"]) or "—"} | {p["stage"]} |')
+            lines.append(f'| [{p["repo"]}]({p["github"]}) | {p["summary"].replace("|","/")} | {website} | {p["source"]} | {", ".join(dn[v] for v in p["domains"]) or "—"} | {", ".join(mn[v] for v in p["methods"]) or "—"} | {p["stage"]} | {", ".join(p["evidence_refs"]) or "—"} |')
         lines.append('')
+    lines += ['문서 근거 ID의 원본·한계는 [KNOWLEDGE_INDEX](KNOWLEDGE_INDEX.md) 참조. 실측 증거가 아니다.','']
     return '\n'.join(lines)+'\n'
+
+def indexes(d):
+    rd,rq=research.load(d);kr,ev=knowledge.load(d,rd,rq)
+    return {'PROJECTS.md':markdown(d),'RESEARCH_INDEX.md':research.markdown(d,rd,rq),'KNOWLEDGE_INDEX.md':knowledge.markdown(d,rd,rq,kr,ev)}
+
 def build():
-    d=load(); html=render(d); md=markdown(d); rd,rq=research.load(d)
-    assert (ROOT/'resources/RESEARCH_INDEX.md').read_text(encoding='utf-8')==research.markdown(d,rd,rq), 'Regenerate research index' 
-    assert (ROOT/'resources/PROJECTS.md').read_text(encoding='utf-8').replace('\r\n','\n')==md,'Run python tools/build.py --update-catalog and commit resources/PROJECTS.md'
+    d=load(); html=render(d); expected=indexes(d)
+    for name,content in expected.items():
+        assert (ROOT/'resources'/name).read_text(encoding='utf-8')==content, 'Regenerate '+name+' with --update-catalog'
     for _,_,_,p in resources():
         if p.endswith('.md'):assert (ROOT/p).is_file(),p
     if DIST.exists():shutil.rmtree(DIST)
     DIST.mkdir();shutil.copytree(SITE/'assets',DIST/'assets')
     (DIST/'index.html').write_text(html,encoding='utf-8');shutil.copyfile(SITE/'404.html',DIST/'404.html')
     (DIST/'.nojekyll').touch();(DIST/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: https://teamprotofelix.github.io/sitemap.xml\n');(DIST/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://teamprotofelix.github.io/</loc></url></urlset>')
-    shutil.copyfile(ROOT/'data/catalog.json',DIST/'catalog.json')
-    for name in ('domains.json','questions.json'): shutil.copyfile(ROOT/'data'/name,DIST/name)
+    for name in ('catalog.json','domains.json','questions.json','resources.json','evidence.json'): shutil.copyfile(ROOT/'data'/name,DIST/name)
     shutil.copyfile(SITE/'manifest.webmanifest',DIST/'manifest.webmanifest')
+    shutil.copyfile(SITE/'recovery.html',DIST/'recovery.html')
+    shutil.copyfile(SITE/'recovery.js',DIST/'recovery.js')
     with (DIST/'catalog.csv').open('w',encoding='utf-8-sig',newline='') as f:
         fields=['repo','category','title','summary','website','github','source','domains','methods','stage','evidence_refs','source_refs','reviewed_at'];w=csv.DictWriter(f,fieldnames=fields,extrasaction='ignore');w.writeheader();w.writerows({k:json.dumps(v,ensure_ascii=False) if isinstance(v,list) else v for k,v in p.items()} for p in d['projects'])
     make_worker()
     print(f'Build OK: {len(d["projects"])} repositories; {sum(p["featured"] for p in d["projects"])} featured; {len(list(DIST.rglob("*.webp")))} WebP assets')
+
 def make_worker():
-    # Only generated public assets and explicit catalog files are cached.
-    paths=['index.html','manifest.webmanifest','catalog.json','catalog.csv','domains.json','questions.json']+sorted(p.relative_to(DIST).as_posix() for p in (DIST/'assets').rglob('*') if p.is_file())
+    # Recovery page is intentionally never cached. Only reviewed public artifacts are cached.
+    paths=['index.html','manifest.webmanifest','catalog.json','catalog.csv','domains.json','questions.json','resources.json','evidence.json']+sorted(p.relative_to(DIST).as_posix() for p in (DIST/'assets').rglob('*') if p.is_file())
     template=(SITE/'sw.template.js').read_text(encoding='utf-8')
     h=hashlib.sha256(template.encode())
     for path in paths:
@@ -102,7 +112,5 @@ def make_worker():
 if __name__=='__main__':
     import sys
     if '--update-catalog' in sys.argv:
-        d=load(); rd,rq=research.load(d)
-        (ROOT/'resources/PROJECTS.md').write_text(markdown(d),encoding='utf-8')
-        (ROOT/'resources/RESEARCH_INDEX.md').write_text(research.markdown(d,rd,rq),encoding='utf-8')
+        for name,content in indexes(load()).items():(ROOT/'resources'/name).write_text(content,encoding='utf-8')
     build()

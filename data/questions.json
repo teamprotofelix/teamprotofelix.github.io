@@ -17,7 +17,9 @@
       ],
       "approach": "규칙·사례·근거 연결의 재현성과 전문가 검토를 비교한다.",
       "stage": "CONCEPT",
-      "evidence_refs": [],
+      "evidence_refs": [
+        "ev-peq"
+      ],
       "limitations": "법률 판단의 정확도나 실제 업무 성과는 여기서 입증하지 않는다."
     },
     {
@@ -36,7 +38,9 @@
       ],
       "approach": "모의 업무 흐름과 권한 경계를 모델링한다.",
       "stage": "CONCEPT",
-      "evidence_refs": [],
+      "evidence_refs": [
+        "ev-ecosystem"
+      ],
       "limitations": "공식 기관 시스템이나 실제 공동 운영을 의미하지 않는다."
     },
     {
@@ -52,7 +56,9 @@
       ],
       "approach": "가정, 수식, 수치 오차 및 반증 가능한 비교 기준을 기록한다.",
       "stage": "CONCEPT",
-      "evidence_refs": [],
+      "evidence_refs": [
+        "ev-spacetime"
+      ],
       "limitations": "새 물리 법칙의 발견 또는 실험적 검증을 주장하지 않는다."
     },
     {
@@ -69,7 +75,9 @@
       ],
       "approach": "규칙 기반 예제와 오류 사례를 비교하고 추론 경로를 살핀다.",
       "stage": "CONCEPT",
-      "evidence_refs": [],
+      "evidence_refs": [
+        "ev-logos"
+      ],
       "limitations": "범용지능이나 AI 의식의 입증은 아니다."
     },
     {
@@ -89,7 +97,10 @@
       ],
       "approach": "개념 정의와 상호작용 설계를 기록하고 해석의 차이를 검토한다.",
       "stage": "CONCEPT",
-      "evidence_refs": [],
+      "evidence_refs": [
+        "ev-layer",
+        "ev-noema"
+      ],
       "limitations": "심리학적 인과관계 또는 치료 효과를 주장하지 않는다."
     },
     {
@@ -107,7 +118,9 @@
       ],
       "approach": "표현 의도, 사용성, 접근성 및 경험의 맥락을 비교한다.",
       "stage": "CONCEPT",
-      "evidence_refs": [],
+      "evidence_refs": [
+        "ev-noema"
+      ],
       "limitations": "미적 경험의 보편적 우월성을 단정하지 않는다."
     },
     {
@@ -126,7 +139,9 @@
       ],
       "approach": "가상 세계 규칙과 상호작용을 모델링하고 일관성을 검토한다.",
       "stage": "CONCEPT",
-      "evidence_refs": [],
+      "evidence_refs": [
+        "ev-astra"
+      ],
       "limitations": "창작 설정이며 실제 우주 항해나 물리 관측이 아니다."
     },
     {
@@ -143,7 +158,9 @@
       ],
       "approach": "교육용 시나리오와 가상 경제 모형의 가정을 구분한다.",
       "stage": "CONCEPT",
-      "evidence_refs": [],
+      "evidence_refs": [
+        "ev-chart"
+      ],
       "limitations": "투자 자문이나 예측 성능, 수익 보장을 제공하지 않는다."
     },
     {
@@ -161,7 +178,9 @@
       ],
       "approach": "과제 설계와 피드백, 사용성 및 학습 평가 조건을 비교한다.",
       "stage": "CONCEPT",
-      "evidence_refs": [],
+      "evidence_refs": [
+        "ev-skill"
+      ],
       "limitations": "실제 학습 효과에 대한 측정 결과는 이 기록에 없다."
     },
     {
@@ -181,7 +200,9 @@
       ],
       "approach": "로컬 처리, 기능 시험, 오류 복구 및 사용 편의성을 검토한다.",
       "stage": "CONCEPT",
-      "evidence_refs": [],
+      "evidence_refs": [
+        "ev-imgcomp"
+      ],
       "limitations": "보안·개인정보 보호의 독립 감사 결과는 아니다."
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "version": "0.3.0",
+  "version": "0.4.0",
   "snapshot": "2026-12-10",
   "categories": [
     {
@@ -114,7 +114,9 @@
         "analysis"
       ],
       "stage": "CONCEPT",
-      "evidence_refs": [],
+      "evidence_refs": [
+        "ev-ecosystem"
+      ],
       "source_refs": [
         "https://github.com/teamprotofelix/EQAI_Ecosystem"
       ],
@@ -164,7 +166,9 @@
         "workflow"
       ],
       "stage": "PROTOTYPE",
-      "evidence_refs": [],
+      "evidence_refs": [
+        "ev-peq"
+      ],
       "source_refs": [
         "https://github.com/teamprotofelix/peqrule"
       ],
@@ -372,7 +376,9 @@
         "engineering"
       ],
       "stage": "PROTOTYPE",
-      "evidence_refs": [],
+      "evidence_refs": [
+        "ev-logos"
+      ],
       "source_refs": [
         "https://github.com/teamprotofelix/Logos_Symbolic_AI"
       ],
@@ -397,7 +403,9 @@
         "interaction"
       ],
       "stage": "PROTOTYPE",
-      "evidence_refs": [],
+      "evidence_refs": [
+        "ev-spacetime"
+      ],
       "source_refs": [
         "https://github.com/teamprotofelix/AI_Spacetime_Lab"
       ],
@@ -422,7 +430,9 @@
         "analysis"
       ],
       "stage": "PROTOTYPE",
-      "evidence_refs": [],
+      "evidence_refs": [
+        "ev-layer"
+      ],
       "source_refs": [
         "https://github.com/teamprotofelix/layer"
       ],
@@ -471,7 +481,9 @@
         "interaction"
       ],
       "stage": "PROTOTYPE",
-      "evidence_refs": [],
+      "evidence_refs": [
+        "ev-noema"
+      ],
       "source_refs": [
         "https://github.com/teamprotofelix/Creative_LAB"
       ],
@@ -495,7 +507,9 @@
         "simulation"
       ],
       "stage": "NARRATIVE",
-      "evidence_refs": [],
+      "evidence_refs": [
+        "ev-astra"
+      ],
       "source_refs": [
         "https://github.com/teamprotofelix/AstraHo"
       ],
@@ -711,7 +725,9 @@
         "interaction"
       ],
       "stage": "PROTOTYPE",
-      "evidence_refs": [],
+      "evidence_refs": [
+        "ev-chart"
+      ],
       "source_refs": [
         "https://github.com/teamprotofelix/Chart-Edu"
       ],
@@ -735,7 +751,9 @@
         "creative"
       ],
       "stage": "PROTOTYPE",
-      "evidence_refs": [],
+      "evidence_refs": [
+        "ev-skill"
+      ],
       "source_refs": [
         "https://github.com/teamprotofelix/Game_EQ_Skill"
       ],
@@ -1084,7 +1102,9 @@
         "engineering"
       ],
       "stage": "PROTOTYPE",
-      "evidence_refs": [],
+      "evidence_refs": [
+        "ev-imgcomp"
+      ],
       "source_refs": [
         "https://github.com/teamprotofelix/Imgcomp"
       ],

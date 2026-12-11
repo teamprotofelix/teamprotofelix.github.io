@@ -2,10 +2,10 @@
 <h1 align="center">TeamProtoFelix — Research & Creation Headquarters</h1>
 <p align="center"><strong>Beyond Human Boundaries</strong></p>
 <p align="center">Explore Everything. Question Everything. Create Beyond.</p>
-<p align="center"><a href="https://teamprotofelix.github.io/">Visit HQ</a> · <a href="resources/PROJECTS.md">Project Directory</a> · <a href="docs/VISION.md">Vision & Principles</a> · <a href="docs/CHARTER.md">Charter</a> · <a href="docs/RESEARCH_METHOD.md">Inquiry Loop</a> · <a href="docs/OPERATIONS.md">Operations</a></p>
+<p align="center"><a href="https://teamprotofelix.github.io/">Visit HQ</a> · <a href="resources/PROJECTS.md">Project Directory</a> · <a href="resources/KNOWLEDGE_INDEX.md">Evidence Registry</a> · <a href="docs/VISION.md">Vision & Principles</a> · <a href="docs/CHARTER.md">Charter</a> · <a href="docs/RESEARCH_METHOD.md">Inquiry Loop</a> · <a href="docs/OPERATIONS.md">Operations</a></p>
 <p align="center"><img src="site/assets/hero.webp" width="800" alt="Original abstract constellation artwork"></p>
 
-[![Pages](https://github.com/teamprotofelix/teamprotofelix.github.io/actions/workflows/pages.yml/badge.svg)](https://github.com/teamprotofelix/teamprotofelix.github.io/actions/workflows/pages.yml) ![Version](https://img.shields.io/badge/version-0.3.0-blue)
+[![Pages](https://github.com/teamprotofelix/teamprotofelix.github.io/actions/workflows/pages.yml/badge.svg)](https://github.com/teamprotofelix/teamprotofelix.github.io/actions/workflows/pages.yml) ![Version](https://img.shields.io/badge/version-0.4.0-blue)
 
 ## Who we are / 우리는 누구인가
 
@@ -49,9 +49,13 @@ HQ는 전체 연구·창작 방향, 공개 프로젝트와 공통 지식을 연�
 
 10개 연구 분야의 복수 태그, 7개 연구 방법과 기록 상태로 기존 공개 프로젝트를 탐색합니다. 10개 초기 질문은 연구 방법과 한계, 관련 프로젝트를 연결한 HQ 편집 초안입니다. `MEASURED` 결과를 등록하지 않았으며 상세 미확인 프로젝트는 `UNKNOWN`으로 유지합니다. 다중 태그 통계는 중복 집계될 수 있습니다. [연구 인덱스](resources/RESEARCH_INDEX.md) · [분야 데이터](data/domains.json) · [질문 데이터](data/questions.json).
 
+## Knowledge Commons & Evidence / 공동 지식과 근거
+
+v0.4.0은 10개 공개 프로젝트의 고정 커밋 README를 문서 자료로 연결하고, 10개 탐구 질문에서 관련 근거와 그 한계를 확인할 수 있게 합니다. `DOCUMENT`는 원문 설명에 관한 기록이며 실측 성과나 독립 검증을 의미하지 않습니다. 자료 확인일과 Git 커밋/blob ID를 보존합니다. 모든 질문은 CONCEPT 상태입니다. 홈페이지의 자료 검색과 분야 필터, 자료/근거 JSON 다운로드는 정적 빌드로 제공됩니다. [지식 인덱스](resources/KNOWLEDGE_INDEX.md) · [자료 원본 데이터](data/resources.json) · [근거 데이터](data/evidence.json) · [검토 정책](docs/KNOWLEDGE_POLICY.md) · [연구 기록 양식](research/templates/).
+
 ## Install as an app / PWA
 
-공식 로고 기반 앱 아이콘과 manifest, service worker를 제공합니다. 설치 지원 브라우저에서 앱으로 추가할 수 있으며 최초 온라인 저장 이후 HQ의 프로젝트 목록 및 연구 질문을 오프라인 탐색할 수 있습니다. 외부 서비스와 GitHub 문서는 인터넷 연결이 필요합니다. [설치 및 캐시 정책](docs/PWA.md).
+공식 로고 기반 앱 아이콘과 manifest, service worker를 제공합니다. 최초 온라인 저장 이후 HQ의 프로젝트 목록, 연구 질문, 문서 근거 요약을 오프라인 탐색할 수 있도록 설계했습니다. 외부 서비스와 GitHub 문서는 인터넷 연결이 필요합니다. v0.4.0은 업데이트 확인과 HQ 전용 복구 페이지를 제공합니다. [설치 및 캐시 정책](docs/PWA.md) · [긴급 복구 절차](docs/PWA_RECOVERY.md) · [복구 페이지](https://teamprotofelix.github.io/recovery.html).
 
 ## Knowledge commons / 지식자료
 
@@ -65,32 +69,39 @@ HQ는 전체 연구·창작 방향, 공개 프로젝트와 공통 지식을 연�
 | [OPERATIONS](docs/OPERATIONS.md) | 빌드·배포·보호·이전·롤백 가이드 |
 | [ROADMAP](docs/ROADMAP.md) | 발전 계획 및 완료 기준 |
 | [DATA_POLICY](docs/DATA_POLICY.md) | 공개 데이터 검토와 비공개 정보 보호 |
+| [KNOWLEDGE_POLICY](docs/KNOWLEDGE_POLICY.md) | 공개 문서 근거와 연구 기록 관리 |
+| [PWA_RECOVERY](docs/PWA_RECOVERY.md) | 앱 업데이트·특정 기기 복구·긴급 중단 |
 | [PROJECTS](resources/PROJECTS.md) | 전체 공개 저장소 카탈로그 |
+| [KNOWLEDGE_INDEX](resources/KNOWLEDGE_INDEX.md) | 문서 근거의 출처·내용·한계 |
 | [catalog.json](data/catalog.json) | 기계 판독 가능한 카탈로그 원본 |
 | [CONTRIBUTING](CONTRIBUTING.md) | 기여 및 PR 검토 지침 |
 | [CHANGELOG](CHANGELOG.md) | 버전 변경 이력 |
+| [VALIDATION_V0.4.0](docs/VALIDATION_V0.4.0.md) | 이번 PR의 검증 결과와 제한 |
 
 ## Build / 빌드
 
-Python 3.10+ (CI 3.12), Node.js는 JS 문법 검사에만 사용. npm 설치·API 키·CDN 없이 빌드합니다.
+Python 3.10+ (CI 3.12), Node.js는 JS 검사 및 모의 테스트에 사용. npm 설치·API 키·CDN 없이 빌드합니다.
 
 ```sh
 python tools/build.py
 python -m unittest discover -s tests -v
 node --check site/assets/app.js
 node --check site/assets/pwa.js
+node --check site/assets/knowledge.js
+node --check site/recovery.js
+node --check tools/retire_worker.js
 node --check dist/sw.js
-node --test tests/service_worker.test.cjs
+node --test tests/*.test.cjs
 python -m http.server 8000 --directory dist
 ```
 
-Browse `http://localhost:8000/`. `dist/` is generated and not committed. Only `dist/` is deployed; documentation stays in the repository, with public links from the site. All public catalog entries are rendered at build time, so the website remains readable without JavaScript.
+Browse `http://localhost:8000/`. `dist/` is generated and not committed. Only `dist/` is deployed; documentation stays in the repository, with public links from the site. All public catalog entries and evidence cards are rendered at build time, so the website remains readable without JavaScript.
 
-Edit `data/catalog.json`, `data/domains.json`, or `data/questions.json`, then run `python tools/build.py --update-catalog` to regenerate the Markdown index and build the site. Commit the JSON and both generated Markdown indexes together.
+Edit `data/catalog.json`, `data/domains.json`, `data/questions.json`, `data/resources.json` or `data/evidence.json`, then run `python tools/build.py --update-catalog` to regenerate all three Markdown indexes and build the site. Commit JSON and generated indexes together. The registry rejects nonpublic or unreviewed records and inconsistent references. Keep sensitive drafts outside this public repository; schema checks are not a content confidentiality scanner.
 
 ## Deployment / 배포
 
-For v0.2.0 and later changes, create a branch from current `main`, overlay only the changed/new files, and open a pull request. The existing `.github/workflows/pages.yml` additionally checks PWA scripts and mocked service-worker tests. Merge only after review and successful build checks. In **Settings → Pages → Source**, select **GitHub Actions**. Keep the user-site custom domain empty if using `teamprotofelix.github.io`; `moip.ai.kr` belongs to `MOIP_Gateway`. Run the workflow on main. See [operations](docs/OPERATIONS.md).
+For v0.2.0 and later changes, create a branch from current `main`, overlay only the changed/new files, and open a pull request. The existing `.github/workflows/pages.yml` checks PWA scripts and mocked service-worker tests. Merge only after review and successful build checks. In **Settings → Pages → Source**, select **GitHub Actions**. Keep the user-site custom domain empty if using `teamprotofelix.github.io`; `moip.ai.kr` belongs to `MOIP_Gateway`. Run the workflow on main. See [operations](docs/OPERATIONS.md).
 
 The workflow validates pull requests and deploys only main. It detects SHA-1/SHA-256 and checks the checked-out commit against the triggering commit, following the MOIP Gateway deployment fix. This release package does not directly change GitHub settings or deploy to production.
 

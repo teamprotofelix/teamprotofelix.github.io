@@ -38,7 +38,7 @@ class ResearchPWA(unittest.TestCase):
   self.assertEqual(struct.unpack('>II',(build.DIST/'assets/icons/icon-180.png').read_bytes()[16:24]),(180,180))
  def test_cache_allowlist(self):
   paths=json.loads(re.search(r'const PATHS = (\[.*\]);',self.sw).group(1));self.assertEqual(len(paths),len(set(paths)))
-  self.assertEqual(set(paths),{'index.html','manifest.webmanifest','catalog.json','catalog.csv','domains.json','questions.json'}|{p.relative_to(build.DIST).as_posix() for p in (build.DIST/'assets').rglob('*') if p.is_file()})
+  self.assertEqual(set(paths),{'index.html','manifest.webmanifest','catalog.json','catalog.csv','domains.json','questions.json','resources.json','evidence.json'}|{p.relative_to(build.DIST).as_posix() for p in (build.DIST/'assets').rglob('*') if p.is_file()})
   self.assertTrue(all(not p.startswith('/') and '..' not in p.split('/') and (build.DIST/p).is_file() for p in paths));self.assertIn('if (!urls.has(target)) return;',self.sw)
  def test_cache_revision(self):
   self.assertRegex(self.sw,r'const CACHE = PREFIX \+ "[0-9a-f]{24}";');build.build();self.assertEqual(self.sw,(build.DIST/'sw.js').read_text())

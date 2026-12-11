@@ -1,0 +1,206 @@
+{
+  "schema_version": 1,
+  "evidence": [
+    {
+      "id": "ev-peq",
+      "kind": "DOCUMENT",
+      "resource_id": "src-peq",
+      "source_url": "https://github.com/teamprotofelix/peqrule/blob/abded4890ec6a7fd14274e2c937dee3823e1d6ff/README.md",
+      "source_commit": "abded4890ec6a7fd14274e2c937dee3823e1d6ff",
+      "source_blob": "798235a25d880b463ca6f9e948d778558fd6907d",
+      "checked_at": "2026-12-11",
+      "method": "고정 커밋의 공개 README 도입부를 읽고 문서에 명시된 설명 및 범위를 요약",
+      "result_summary": "README는 LLM 보조 규칙 기반 진단과 Evidence Trace Lab을 소개하며 사례·데이터를 가상 DEMO로 한정한다.",
+      "limitations": "실제 특허 데이터·KIPRIS 호출이나 심사 정확도 검증을 입증하지 않는다.",
+      "visibility": "public",
+      "review_status": "approved",
+      "project_ids": [
+        "peqrule"
+      ],
+      "question_ids": [
+        "evidence-judgment"
+      ]
+    },
+    {
+      "id": "ev-ecosystem",
+      "kind": "DOCUMENT",
+      "resource_id": "src-ecosystem",
+      "source_url": "https://github.com/teamprotofelix/EQAI_Ecosystem/blob/d3e676ed28adfb6df0576569dd13d43fc8beea28de3f56d41543dcb4ac340750/README.md",
+      "source_commit": "d3e676ed28adfb6df0576569dd13d43fc8beea28de3f56d41543dcb4ac340750",
+      "source_blob": "837f372fbca720f6b6cafaa063765c85c652a340e48d937b751aa154ba944f67",
+      "checked_at": "2026-12-11",
+      "method": "고정 커밋의 공개 README 도입부를 읽고 문서에 명시된 설명 및 범위를 요약",
+      "result_summary": "README는 독립 서비스, 지식, 연구와 인간 감독을 연결하는 문서·메타데이터 기반 설계도라고 정의한다.",
+      "limitations": "실제 평가 엔진·공식 권한·배포된 시스템 통합 또는 가용성 측정의 증거가 아니다.",
+      "visibility": "public",
+      "review_status": "approved",
+      "project_ids": [
+        "EQAI_Ecosystem"
+      ],
+      "question_ids": [
+        "continuity"
+      ]
+    },
+    {
+      "id": "ev-spacetime",
+      "kind": "DOCUMENT",
+      "resource_id": "src-spacetime",
+      "source_url": "https://github.com/teamprotofelix/AI_Spacetime_Lab/blob/87cec2f5cf81aa51422fea5d8c78b3fc0592e5f0/README.md",
+      "source_commit": "87cec2f5cf81aa51422fea5d8c78b3fc0592e5f0",
+      "source_blob": "bbdfe905cce84af60dc03662558dad6058cea0c2",
+      "checked_at": "2026-12-11",
+      "method": "고정 커밋의 공개 README 도입부를 읽고 문서에 명시된 설명 및 범위를 요약",
+      "result_summary": "README는 상대론·우주론·인과성을 계산 실험으로 탐구하며 GENESIS-C가 단순 모델의 시공간 유사 거동 가능성을 연구한다고 소개한다.",
+      "limitations": "새 물리 법칙의 발견이나 수치 모델의 실제 타당성을 입증하지 않는다.",
+      "visibility": "public",
+      "review_status": "approved",
+      "project_ids": [
+        "AI_Spacetime_Lab"
+      ],
+      "question_ids": [
+        "causal-universe"
+      ]
+    },
+    {
+      "id": "ev-logos",
+      "kind": "DOCUMENT",
+      "resource_id": "src-logos",
+      "source_url": "https://github.com/teamprotofelix/Logos_Symbolic_AI/blob/f24121981656210a03347bf177cadc1c57d5c028/README.md",
+      "source_commit": "f24121981656210a03347bf177cadc1c57d5c028",
+      "source_blob": "2242829bb73a65152979a90180087c2681b8ee8f",
+      "checked_at": "2026-12-11",
+      "method": "고정 커밋의 공개 README 도입부를 읽고 문서에 명시된 설명 및 범위를 요약",
+      "result_summary": "README는 브라우저 기반 기호주의 AI 후보 버전이며 실행 시 LLM·모델 가중치·백엔드를 사용하지 않고 PR로 지식과 알고리즘을 갱신한다고 설명한다.",
+      "limitations": "실행 성능·범용지능·자율 자기수정·AI 의식의 증거가 아니다.",
+      "visibility": "public",
+      "review_status": "approved",
+      "project_ids": [
+        "Logos_Symbolic_AI"
+      ],
+      "question_ids": [
+        "inspectable-intelligence"
+      ]
+    },
+    {
+      "id": "ev-layer",
+      "kind": "DOCUMENT",
+      "resource_id": "src-layer",
+      "source_url": "https://github.com/teamprotofelix/layer/blob/550e91ebea5116b079f1f1c4c253550fefd6ec52/README.md",
+      "source_commit": "550e91ebea5116b079f1f1c4c253550fefd6ec52",
+      "source_blob": "205d90bd407615e773dd719e82cb4bc50741ed9f",
+      "checked_at": "2026-12-11",
+      "method": "고정 커밋의 공개 README 도입부를 읽고 문서에 명시된 설명 및 범위를 요약",
+      "result_summary": "README는 합성 데이터와 결정적 규칙으로 체험을 구현하며 VM 여행 시각화는 실제 마이그레이션 측정이 아니라고 명시한다.",
+      "limitations": "창의성·자기진화·심리학적 효과의 실측 증거가 아니다.",
+      "visibility": "public",
+      "review_status": "approved",
+      "project_ids": [
+        "layer"
+      ],
+      "question_ids": [
+        "meaning-memory"
+      ]
+    },
+    {
+      "id": "ev-noema",
+      "kind": "DOCUMENT",
+      "resource_id": "src-noema",
+      "source_url": "https://github.com/teamprotofelix/Creative_LAB/blob/ed448b5a116a5bb3311b5fc771e775cef1745fea/README.md",
+      "source_commit": "ed448b5a116a5bb3311b5fc771e775cef1745fea",
+      "source_blob": "a26cff9edfeb9dbc9e3eace30f2b263ca9d71cd2",
+      "checked_at": "2026-12-11",
+      "method": "고정 커밋의 공개 README 도입부를 읽고 문서에 명시된 설명 및 범위를 요약",
+      "result_summary": "README는 NOEMA의 브라우저 기반 창작 세계에서 지각·기억·시간·상상력을 질문하며 관람자의 행동을 경험 일부로 삼는다고 설명한다.",
+      "limitations": "미적 경험의 보편적 우월성이나 AI의 주관적 경험을 입증하지 않는다.",
+      "visibility": "public",
+      "review_status": "approved",
+      "project_ids": [
+        "Creative_LAB"
+      ],
+      "question_ids": [
+        "aesthetic-code",
+        "meaning-memory"
+      ]
+    },
+    {
+      "id": "ev-astra",
+      "kind": "DOCUMENT",
+      "resource_id": "src-astra",
+      "source_url": "https://github.com/teamprotofelix/AstraHo/blob/fe824388768fd398801bfa4a56cb7a668559dc72/README.md",
+      "source_commit": "fe824388768fd398801bfa4a56cb7a668559dc72",
+      "source_blob": "1d77707fe5b49fc04861773425b7ff19aec2e79e",
+      "checked_at": "2026-12-11",
+      "method": "고정 커밋의 공개 README 도입부를 읽고 문서에 명시된 설명 및 범위를 요약",
+      "result_summary": "README는 여섯 목적지의 세계수 및 갤러리 카드 연결을 설명하고 JS 없이도 링크가 작동하도록 설계했다고 소개한다.",
+      "limitations": "실제 우주 항해·천체 관측이나 운영 접속 시험 결과가 아니다.",
+      "visibility": "public",
+      "review_status": "approved",
+      "project_ids": [
+        "AstraHo"
+      ],
+      "question_ids": [
+        "living-worlds"
+      ]
+    },
+    {
+      "id": "ev-chart",
+      "kind": "DOCUMENT",
+      "resource_id": "src-chart",
+      "source_url": "https://github.com/teamprotofelix/Chart-Edu/blob/918483d193abb6a9bf10fd9b353fb9142734a6c1/README.md",
+      "source_commit": "918483d193abb6a9bf10fd9b353fb9142734a6c1",
+      "source_blob": "322b69fac2dd9c76eb3628e6d46442cd803a4a38",
+      "checked_at": "2026-12-11",
+      "method": "고정 커밋의 공개 README 도입부를 읽고 문서에 명시된 설명 및 범위를 요약",
+      "result_summary": "README는 금융 교육용 수치 실험과 시각적 설명으로 추세·지표·위험을 탐구하며 가격 예측을 약속하지 않는다고 설명한다.",
+      "limitations": "실제 투자 수익·예측 정확도·투자 자문을 입증하지 않는다.",
+      "visibility": "public",
+      "review_status": "approved",
+      "project_ids": [
+        "Chart-Edu"
+      ],
+      "question_ids": [
+        "risk-learning"
+      ]
+    },
+    {
+      "id": "ev-skill",
+      "kind": "DOCUMENT",
+      "resource_id": "src-skill",
+      "source_url": "https://github.com/teamprotofelix/Game_EQ_Skill/blob/80f2b8ec70d78715f0da5f60722034496f126b08/README.md",
+      "source_commit": "80f2b8ec70d78715f0da5f60722034496f126b08",
+      "source_blob": "77f9dc538826b1ccfa59670e4eab667a74d9a8c5",
+      "checked_at": "2026-12-11",
+      "method": "고정 커밋의 공개 README 도입부를 읽고 문서에 명시된 설명 및 범위를 요약",
+      "result_summary": "README는 AI 스킬·판본·규칙·피드백의 관계를 학습하는 오프라인 HTML5 게임과 가상 시나리오를 설명한다.",
+      "limitations": "실제 학습 효과 또는 법적 판단의 정확도 측정이 아니다.",
+      "visibility": "public",
+      "review_status": "approved",
+      "project_ids": [
+        "Game_EQ_Skill"
+      ],
+      "question_ids": [
+        "play-to-learn"
+      ]
+    },
+    {
+      "id": "ev-imgcomp",
+      "kind": "DOCUMENT",
+      "resource_id": "src-imgcomp",
+      "source_url": "https://github.com/teamprotofelix/Imgcomp/blob/f304801394513963c2fb17d9c4b7216d87c50d76/README.md",
+      "source_commit": "f304801394513963c2fb17d9c4b7216d87c50d76",
+      "source_blob": "cb36941700c0fad5fc2c96636c0d5a35cf6efda0",
+      "checked_at": "2026-12-11",
+      "method": "고정 커밋의 공개 README 도입부를 읽고 문서에 명시된 설명 및 범위를 요약",
+      "result_summary": "README는 로컬 폴더의 동일·유사 미디어를 브라우저에서 탐색하는 설계와 직접 삭제의 영구성을 명시한다.",
+      "limitations": "개인정보 보호·보안의 독립 감사나 유사 파일의 교환 가능성 증거가 아니다.",
+      "visibility": "public",
+      "review_status": "approved",
+      "project_ids": [
+        "Imgcomp"
+      ],
+      "question_ids": [
+        "useful-code"
+      ]
+    }
+  ]
+}

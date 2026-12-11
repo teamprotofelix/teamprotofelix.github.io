@@ -1,5 +1,14 @@
 # Changelog
 
+## v0.4.0 · Knowledge Commons & Evidence (PR candidate) · 2026-12-11
+
+- Add ten pinned public README sources and ten documentary evidence records linked to all ten questions, without promoting any project to MEASURED.
+- Add searchable evidence library, provenance details, limitations, JSON exports, generated indexes, and four research record templates.
+- Enforce approved-public registry records, exact source paths, reciprocal references and stage restrictions before publishing.
+- Preserve existing catalog IDs, project fields (except evidence links), categories, questions, images and official PWA icons.
+- Add update check, prominent update notice, scoped recovery page and emergency retirement template. Active service-worker policy remains allowlisted.
+- Manual PR package; actual main merge, GitHub Actions and operating-browser PWA verification remain pending.
+
 ## v0.3.0 · Research Atlas & Question Lab + PWA (PR candidate) · 2026-12-11
 
 - Add ten research domains, seven methods, editorial stages and ten question drafts with explicit limitations.
