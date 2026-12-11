@@ -1,0 +1,26 @@
+/* Uses the existing HQ theme; no external assets or animations. */
+.evo {scroll-margin-top: 1rem;}
+.evo [hidden] {display:none!important;}
+.evo-notice,.evo-track,.evo-history .evo-record,.evo-controls {border:1px solid var(--line);border-radius:16px;background:var(--surface);padding:clamp(14px,2vw,24px);}
+.evo-notice {border-inline-start:4px solid var(--accent);line-height:1.65;}
+.evo-meta {color:var(--muted);font-size:.87rem;overflow-wrap:anywhere;}
+.evo-controls {display:flex;align-items:end;flex-wrap:wrap;gap:12px;margin-block:20px;}
+.evo-controls label {display:grid;gap:5px;flex:1 1 180px;font-size:.9rem;min-width:0;}
+.evo-controls :is(input,select,button) {font:inherit;min-height:44px;max-width:100%;border:1px solid var(--line);border-radius:8px;background:var(--sub);color:var(--text);padding:8px 12px;}
+.evo-controls p {margin:0;flex-basis:100%;}
+.evo-track {margin-block:16px;}
+.evo-track h3,.evo h4 {margin:0;overflow-wrap:anywhere;}
+.evo-links {display:flex;flex-wrap:wrap;gap:8px 16px;margin-block:12px;}
+.evo-links a,.evo-history a {color:var(--accent);text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere;}
+.evo-links a {display:inline-flex;align-items:center;min-height:44px;}
+.evo-steps {list-style:none;padding:0;margin:16px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;}
+.evo-steps .evo-record {min-width:0;border:1px solid var(--line);border-radius:12px;padding:16px;background:var(--sub);}
+.evo-record p {line-height:1.65;margin:10px 0 0;overflow-wrap:anywhere;}
+.evo-phase {display:flex;align-items:center;gap:10px;margin-bottom:8px;}
+.evo-number {font-variant-numeric:tabular-nums;color:var(--accent);font-weight:700;}
+.evo-status {display:inline-block;border:1px solid var(--line);border-radius:6px;padding:3px 8px;font-size:.78rem;max-width:100%;overflow-wrap:anywhere;}
+.evo-history {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;}
+.evo-history h4 {margin:8px 0;}.evo-history a {display:inline-block;margin-top:10px;}
+.evo :is(a,button,input,select):focus-visible {outline:3px solid var(--accent);outline-offset:3px;}
+@media(max-width:900px){.evo-steps{grid-template-columns:repeat(2,minmax(0,1fr));}}
+@media(max-width:560px){.evo-steps,.evo-history{grid-template-columns:minmax(0,1fr);}.evo-controls{align-items:stretch;}}
