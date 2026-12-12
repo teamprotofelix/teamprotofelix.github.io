@@ -105,7 +105,7 @@ def build():
     graph=constellation.validate(d,rd,rq,ev)
     for lang,path in frontier.LANGS.items():
         page=observatory.render_page(frontier.render(html,lang,translations,search),lang,evolution,ev)
-        (DIST/path).write_text(federated.render_page(page,lang,d,graph,evolution,ev,resources(),translations),encoding='utf-8')
+        (DIST/path).write_text(federated.render_page(page,lang,d,graph,evolution,ev,resources(),translations,rd,rq,knowledge.read('resources.json')),encoding='utf-8')
     shutil.copyfile(SITE/'404.html',DIST/'404.html')
     (DIST/'.nojekyll').touch();(DIST/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: https://teamprotofelix.github.io/sitemap.xml\n');(DIST/'sitemap.xml').write_text(frontier.sitemap(),encoding='utf-8')
     for name in ('catalog.json','domains.json','questions.json','resources.json','evidence.json'): shutil.copyfile(ROOT/'data'/name,DIST/name)

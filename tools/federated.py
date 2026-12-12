@@ -32,6 +32,14 @@ LABELS={
  'graph':('선택한 그래프 노드로 탐색','Explore selected graph node','選択したグラフノードから探索'),
  'node':('그래프에서 보기','View in graph','グラフで表示'),
  'source':('출처','Source','出典'),
+ 'background':('참고 문헌 · 실험 결과 아님','Background document · not an experimental result','参考文献・実験結果ではない'),
+ 'documentary':('문서 근거 · 실측 아님','Documentary evidence · not measurement','文書根拠・実測ではない'),
+ 'related_domains':('관련 연구 분야','Related research domains','関連研究分野'),
+ 'related_projects':('관련 프로젝트','Related projects','関連プロジェクト'),
+ 'methods':('연구 방법','Research methods','研究方法'),
+ 'thematic':('주제상 연결','Thematic connection','主題上の接続'),
+ 'documented':('문서 근거 연결','Documentary connection','文書根拠の接続'),
+ 'proposed':('미검증 제안','Unverified proposal','未検証の提案'),
  'date':('카탈로그 기준일','Catalog cutoff','カタログ基準日'),
  'release':('릴리스','Release','リリース'),
  'paths':('등록된 연구 연결 경로','Registered research paths','登録済み研究経路'),
@@ -45,22 +53,22 @@ def translated(s,m):return {l:frontier.t(s,l,m) for l in LANGS}
 
 def records(graph,evolution,evidence,docs,m):
     ns={n['id']:n for n in graph['nodes']};out=[]
-    def add(key,kind,title,summary,href,status='',source='',nodes=()):
-        out.append(dict(id=key,kind=kind,title=title,summary=summary,href=href,status=status,source=source,nodes=list(dict.fromkeys(nodes))))
+    def add(key,kind,title,summary,href,status='',source='',nodes=(),source_role='source'):
+        out.append(dict(id=key,kind=kind,title=title,summary=summary,href=href,status=status,source=source,source_role=source_role,nodes=list(dict.fromkeys(nodes))))
     for n in graph['nodes']:
         key=n['id'];kind=n['kind'];links=[x['to'] if x['from']==key else x['from'] for x in graph['relations'] if key in (x['from'],x['to'])]
         source=evidence[key.split(':',1)[1]]['source_url'] if kind=='evidence' else ('https://github.com/teamprotofelix/'+key.split(':',1)[1] if kind=='project' else '')
-        add(key,kind,translated(n['title'],m),translated(n['description'],m),n['anchor'],n['status'],source,[key,*links])
+        add(key,kind,translated(n['title'],m),translated(n['description'],m),n['anchor'],n['status'],source,[key,*links], 'documentary' if kind=='evidence' else 'source')
     for i,x in enumerate(graph['relations']):
         a,b=ns[x['from']],ns[x['to']]
         title={l:frontier.t(a['title'],l,m)+' → '+frontier.t(b['title'],l,m) for l in LANGS}
         source=evidence[x['evidence_ref']]['source_url'] if x.get('evidence_ref') else ''
-        add('relation:'+str(i),'relation',title,translated(x['rationale'],m),'#constellation',x['relation_type'],source,[a['id'],b['id']])
+        add('relation:'+str(i),'relation',title,translated(x['rationale'],m),'#constellation',x['relation_type'],source,[a['id'],b['id']], 'documentary' if x['relation_type']=='documented' else 'background')
     for t in evolution['tracks']:
         for stage in t['stages']:
             phase=stage['phase'];key='evo-'+t['id']+'-'+phase
             title={l:t['title'][l]+' · '+observatory.LABELS[phase][LANGS.index(l)] for l in LANGS}
-            add(key,'evolution',title,stage['text'],'#'+key,stage['status'],evidence[t['evidence']]['source_url'],['project:'+t['project'],'question:'+t['question'],'evidence:'+t['evidence']])
+            add(key,'evolution',title,stage['text'],'#'+key,stage['status'],evidence[t['evidence']]['source_url'],['project:'+t['project'],'question:'+t['question'],'evidence:'+t['evidence']], 'documentary' if phase=='evidence' else 'background')
     for event in evolution['events']:
         key='evo-'+event['id']
         add(key,'evolution',event['title'],event['text'],'#'+key,event['status'],observatory.BASE+event['source_path'])
@@ -85,7 +93,63 @@ class IDs(HTMLParser):
         a=dict(attrs)
         if 'id' in a:self.ids.add(a['id'])
 
-def render_page(html,l,catalog,graph,evolution,evidence,docs,m):
+def localized_index(data, lang, catalog, graph, domains, questions, resources, evidence, m):
+    """Context derives from validated catalog/registry fields, not inferred edges."""
+    domain_by={d['id']:d for d in domains['domains']}
+    project_by={p['repo']:p for p in catalog['projects']}
+    method_by={v['id']:v for v in domains['methods']}
+    resource_by={r['id']:r for r in resources['resources']}
+    question_by={q['id']:q for q in questions['questions']}
+    ns={n['id']:n for n in graph['nodes']}
+    def uniq(items):return list(dict.fromkeys(items))
+    def context(node_id):
+        kind, key=node_id.split(':',1)
+        if kind=='project':
+            p=project_by[key]
+            return p['domains'],[key],p['methods']
+        if kind=='question':
+            q=question_by[key]
+            return q['domain_ids'],q['project_ids'],[]
+        if kind=='evidence':
+            ev=evidence[key];r=resource_by[ev['resource_id']]
+            return r['domain_ids'],ev['project_ids'],[]
+        if kind=='domain':
+            return [key],[p['repo'] for p in catalog['projects'] if key in p['domains']],[]
+        return [],[],[]
+    def names(ids, table):
+        return [dict(id=k,title=frontier.t(table[k]['title'],lang,m)) for k in ids]
+    index=[]
+    for r in data:
+        # Node records use their own registered metadata; relation/evolution records use their explicit endpoints.
+        seeds=[r['id']] if r['id'] in ns else r['nodes']
+        refs=[context(n) for n in seeds if n in ns]
+        ds,ps,ms=(uniq(k for ref in refs for k in ref[i]) for i in range(3))
+        related_domains=names(ds,domain_by)
+        related_projects=names(ps,project_by)
+        methods=names(ms,method_by)
+        terms=[r['id'],r['status'],*r['title'].values(),*r['summary'].values(),*r['nodes'],*LABELS[r['kind']]]
+        for ids,table in ((ds,domain_by),(ps,project_by),(ms,method_by)):
+            for key in ids:
+                terms.extend([key,*translated(table[key]['title'],m).values()])
+                if table[key].get('en'):terms.append(table[key]['en'])
+        if r['kind']=='project':
+            p=project_by[r['id'].split(':',1)[1]]
+            cat=next(c for c in catalog['categories'] if c['id']==p['category'])
+            terms.extend([cat['id'],cat['en'],*translated(cat['title'],m).values()])
+        if r['kind']=='relation':
+            status=label(r['status'],lang)
+            terms.extend(LABELS[r['status']])
+        elif r['kind']=='evolution':
+            status=observatory.LABELS[r['status']][LANGS.index(lang)]
+            terms.extend(observatory.LABELS[r['status']])
+        else:status=r['status']
+        index.append(dict(id=r['id'],kind=r['kind'],title=r['title'][lang],summary=r['summary'][lang],
+                          href=r['href'],status=r['status'],status_label=status,source=r['source'],
+                          source_role=r['source_role'],nodes=r['nodes'],related_domains=related_domains,
+                          related_projects=related_projects,methods=methods,search=' '.join(uniq(terms))))
+    return index
+
+def render_page(html,l,catalog,graph,evolution,evidence,docs,m,domains,questions,resources):
     L=lambda k:e(label(k,l))
     T=lambda s:e(frontier.t(s,l,m))
     ns={n['id']:n for n in graph['nodes']}
@@ -93,7 +157,7 @@ def render_page(html,l,catalog,graph,evolution,evidence,docs,m):
     parser=IDs();parser.feed(html);parser.close()
     for r in data:
         if r['href'].startswith('#') and r['href'][1:] not in parser.ids:raise ValueError('missing explorer target '+r['href'])
-    index=[dict(id=r['id'],kind=r['kind'],title=r['title'][l],summary=r['summary'][l],href=r['href'],status=r['status'],source=r['source'],nodes=r['nodes'],search=' '.join([r['id'],r['status'],*r['title'].values(),*r['summary'].values(),*r['nodes'],*LABELS[r['kind']]])) for r in data]
+    index=localized_index(data,l,catalog,graph,domains,questions,resources,evidence,m)
     counts={k:sum(r['kind']==k for r in data) for k in KINDS}
     overview='<section class="wrap section fed" id="hq-overview"><h2>'+L('overview')+'</h2><p>'+L('notice')+'</p><dl class="fed-grid">'
     overview+=''.join('<div><dt>'+L(k)+'</dt><dd>'+str(counts[k])+'</dd></div>' for k in KINDS if k!='document')
@@ -109,7 +173,7 @@ def render_page(html,l,catalog,graph,evolution,evidence,docs,m):
     for d,q,p,ev,t in paths(graph,evolution):
         items=['<a href="'+e(ns[n]['anchor'])+'">'+T(ns[n]['title'])+'</a>' for n in (d,q,p,ev)]
         title=next(x['title'][l] for x in evolution['tracks'] if x['id']==t)
-        federation+='<li>'+' <span aria-hidden="true">→</span> '.join(items+['<a href="#evo-'+e(t)+'">'+e(title)+'</a>'])+' <small>thematic / documented</small></li>'
+        federation+='<li>'+' <span aria-hidden="true">→</span> '.join(items+['<a href="#evo-'+e(t)+'">'+e(title)+'</a>'])+' <small>'+L('thematic')+' / '+L('documented')+'</small></li>'
     federation+='</ul></section>'
     timeline='<section class="wrap section fed" id="research-timeline"><h2>'+L('timeline')+'</h2><p>'+L('recorded')+'</p><ol>'
     for r in sorted(evolution['tracks']+evolution['events'],key=lambda r:(r['recorded_at'],r['id']),reverse=True):

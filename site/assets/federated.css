@@ -13,3 +13,7 @@
 .fed-result a,.fed-result button {display:inline-block;margin:.3rem .7rem .3rem 0}
 .fed-paths li {margin:.8rem 0;overflow-wrap:anywhere}
 .fed [hidden] {display:none!important}
+
+.fed-context {margin:.6rem 0;font-size:.9rem;overflow-wrap:anywhere}
+.fed-context dt {font-weight:600;margin-top:.35rem}
+.fed-context dd {margin:0}

@@ -1,4 +1,4 @@
-import sys, unittest, json, re
+import sys, unittest, json, re, unicodedata
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'tools'))
@@ -43,3 +43,42 @@ class FederatedTests(unittest.TestCase):
         with self.assertRaises(ValueError):federated.validate_draft(r,self.graph)
     def test_script_escape(self):
         self.assertNotIn('</script>',frontier.json_script({'x':'</script><script>'}))
+
+    def index(self,lang):
+        html=(build.DIST/frontier.LANGS[lang]).read_text()
+        return {r['id']:r for r in json.loads(re.search(r'<script type="application/json" id="fed-data">(.*?)</script>',html).group(1))['records']}
+
+    def test_real_project_search_metadata_all_locales(self):
+        rd,_=research.load(self.c)
+        domain=next(d for d in rd['domains'] if d['id']=='physics')
+        project=next(p for p in self.c['projects'] if p['repo']=='AI_Spacetime_Lab')
+        method=next(d for d in rd['methods'] if d['id']==project['methods'][0])
+        norm=lambda s:unicodedata.normalize('NFKC',s).lower()
+        for lang in frontier.LANGS:
+            r=self.index(lang)['project:AI_Spacetime_Lab']
+            self.assertIn('physics',[d['id'] for d in r['related_domains']])
+            self.assertEqual(next(d['title'] for d in r['related_domains'] if d['id']=='physics'),frontier.t(domain['title'],lang,self.m))
+            self.assertEqual(r['related_projects'][0]['id'],project['repo'])
+            for query_lang in frontier.LANGS:
+                for query in (frontier.t(domain['title'],query_lang,self.m),frontier.t(method['title'],query_lang,self.m),frontier.t(project['title'],query_lang,self.m)):
+                    self.assertIn(norm(query),norm(r['search']),(lang,query))
+            self.assertIn(method['id'],[v['id'] for v in r['methods']])
+
+    def test_registered_context_and_source_roles(self):
+        rd,rq=research.load(self.c)
+        question=next(q for q in rq['questions'] if q['id']=='causal-universe')
+        for lang in frontier.LANGS:
+            by=self.index(lang)
+            row=by['question:causal-universe']
+            self.assertEqual([d['id'] for d in row['related_domains']],question['domain_ids'])
+            self.assertEqual([p['id'] for p in row['related_projects']],question['project_ids'])
+            for track in self.evo['tracks']:
+                for stage in track['stages']:
+                    item=by['evo-'+track['id']+'-'+stage['phase']]
+                    self.assertEqual(item['source_role'],'documentary' if stage['phase']=='evidence' else 'background')
+                    self.assertEqual(item['status'],stage['status'])
+                    self.assertEqual(item['status_label'],observatory.LABELS[stage['status']][federated.LANGS.index(lang)])
+                    self.assertIn(track['project'],[p['id'] for p in item['related_projects']])
+            unknown=next(p for p in self.c['projects'] if p['stage']=='UNKNOWN')
+            self.assertEqual(by['project:'+unknown['repo']]['related_domains'],[])
+            self.assertEqual(by['project:'+unknown['repo']]['methods'],[])

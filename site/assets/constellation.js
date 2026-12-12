@@ -10,7 +10,7 @@
  const initial=by.has('domain:intelligence')?'domain:intelligence':graph.nodes[0].id;
  const ns='http://www.w3.org/2000/svg';
  function shape(tag,attrs,parent=svg){const el=document.createElementNS(ns,tag);for(const [k,v] of Object.entries(attrs))el.setAttribute(k,String(v));parent.append(el);return el;}
- function focusNode(id){if(!by.has(id))return;select.value=id;render();}
+ function focusNode(id){if(!by.has(id))return;select.value=id;select.dispatchEvent(new Event('change',{bubbles:true}));}
  function textAt(label,x,y,klass,parent=svg){const el=shape('text',{x,y,'text-anchor':'middle',class:klass},parent);el.textContent=label;return el;}
  function node(n,x,y,center=false,showLabel=false){const g=shape('g',{class:`cg-node cg-${n.kind}${center?' cg-center':''}`,transform:`translate(${x} ${y})`});const r=center?24:11;shape('circle',{r:r+6,class:'cg-halo'},g);shape('circle',{r,class:'cg-dot'},g);const t=shape('title',{},g);t.textContent=n.title; if(center){textAt(n.title.length>22?n.title.slice(0,21)+'…':n.title,0,44,'cg-label',g);}else{if(showLabel)textAt(n.title.length>15?n.title.slice(0,14)+'…':n.title,0,30,'cg-small-label',g);g.addEventListener('click',()=>focusNode(n.id));g.setAttribute('aria-hidden','true');}}
  function render(){

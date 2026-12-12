@@ -58,6 +58,12 @@ jobs:
           node --check tools/retire_worker.js
           node --check dist/sw.js
           node --test tests/*.test.cjs
+      - name: Install browser QA dependencies
+        run: |
+          python -m pip install playwright==1.56.0
+          python -m playwright install --with-deps chromium
+      - name: Verify federated search and graph in Chromium
+        run: python tests/browser_federated.py
       - name: Prepare exact PR upload files
         if: github.event_name == 'pull_request'
         env:

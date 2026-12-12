@@ -22,18 +22,25 @@
   function render(){
     const visible=data.records.filter(r=>matches(r,query.value,type.value,node));
     get('fed-count').textContent=labels.results+': '+visible.length+(node?' · '+(graph?.selectedOptions[0]?.textContent||node):'');
+    get('fed-count').dataset.graphNode=node;
     get('fed-empty').hidden=visible.length!==0;more.hidden=visible.length<=limit;results.replaceChildren();
     for(const r of visible.slice(0,limit)){
-      const card=make('article');card.className='fed-result';
-      card.append(make('p',labels[r.kind]+(r.status?' · '+r.status:'')),make('h3',r.title),make('p',r.summary));
+      const card=make('article');card.className='fed-result';card.dataset.recordId=r.id;
+      card.append(make('p',labels[r.kind]+(r.status_label?' · '+r.status_label:'')),make('h3',r.title),make('p',r.summary));
+      const context=make('dl');context.className='fed-context';
+      for(const [key,items] of [['related_domains',r.related_domains],['related_projects',r.related_projects],['methods',r.methods]]){
+        if(!items.length)continue;
+        context.append(make('dt',labels[key]),make('dd',items.map(item=>item.title).join(' · ')));
+      }
+      if(context.childElementCount)card.append(context);
       const a=make('a',labels.open);a.href=r.href;
       if(r.href.startsWith('#'))a.addEventListener('click',()=>reveal(r.href));
       else {a.target='_blank';a.rel='noopener noreferrer';}
       card.append(a);
-      if(r.source){const s=make('a',labels.source);s.href=r.source;s.target='_blank';s.rel='noopener noreferrer';card.append(s);}
+      if(r.source){const s=make('a',labels[r.source_role]||labels.source);s.dataset.sourceRole=r.source_role;s.href=r.source;s.target='_blank';s.rel='noopener noreferrer';card.append(s);}
       const focus=r.kind==='relation'?r.nodes[0]:r.id;
       if(graph&&[...graph.options].some(o=>o.value===focus)){
-        const b=make('button',labels.node);b.type='button';b.addEventListener('click',()=>{graph.value=focus;graph.dispatchEvent(new Event('change'));location.hash='constellation';graph.focus();});card.append(b);
+        const b=make('button',labels.node);b.type='button';b.addEventListener('click',()=>{graph.value=focus;graph.dispatchEvent(new Event('change',{bubbles:true}));location.hash='constellation';graph.focus();});card.append(b);
       }
       results.append(card);
     }
