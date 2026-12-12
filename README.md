@@ -5,7 +5,11 @@
 <p align="center"><a href="https://teamprotofelix.github.io/">Visit HQ</a> · <a href="resources/PROJECTS.md">Project Directory</a> · <a href="resources/KNOWLEDGE_INDEX.md">Evidence Registry</a> · <a href="docs/VISION.md">Vision & Principles</a> · <a href="docs/CHARTER.md">Charter</a> · <a href="docs/RESEARCH_METHOD.md">Inquiry Loop</a> · <a href="docs/OPERATIONS.md">Operations</a></p>
 <p align="center"><img src="site/assets/hero.webp" width="800" alt="Original abstract constellation artwork"></p>
 
-[![Pages](https://github.com/teamprotofelix/teamprotofelix.github.io/actions/workflows/pages.yml/badge.svg)](https://github.com/teamprotofelix/teamprotofelix.github.io/actions/workflows/pages.yml) ![Version](https://img.shields.io/badge/version-0.7.0-blue)
+[![Pages](https://github.com/teamprotofelix/teamprotofelix.github.io/actions/workflows/pages.yml/badge.svg)](https://github.com/teamprotofelix/teamprotofelix.github.io/actions/workflows/pages.yml) ![Version](https://img.shields.io/badge/version-1.0.0-blue)
+
+## Federated Research Headquarters / 연합형 연구 본부
+
+v1.0.0 draft adds a unified multilingual explorer, derived research paths, HQ overview and research record timeline. [Architecture and governance](docs/FEDERATED_HEADQUARTERS.md) · [Validation gate](docs/VALIDATION_V1.0.0.md).
 
 ## Evolution Observatory / 연구 진화 관측소
 

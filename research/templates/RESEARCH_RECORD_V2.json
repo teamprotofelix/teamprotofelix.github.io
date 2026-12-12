@@ -1,0 +1,21 @@
+{
+  "schema_version": 2,
+  "id": "example-draft",
+  "question_id": "inspectable-intelligence",
+  "project_id": "Logos_Symbolic_AI",
+  "hypothesis": "",
+  "method": "",
+  "environment": "",
+  "inputs": {},
+  "expected": "",
+  "actual": null,
+  "reproduction": "",
+  "mismatch": "",
+  "evidence_level": "PROPOSED",
+  "limitations": "",
+  "review_status": "draft",
+  "visibility": "private",
+  "source_commit": "",
+  "source_url": "",
+  "next_steps": ""
+}

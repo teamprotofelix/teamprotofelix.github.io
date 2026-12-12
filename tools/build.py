@@ -3,7 +3,7 @@ from pathlib import Path
 from html import escape
 from urllib.parse import urlsplit
 import csv, json, shutil, re, io, hashlib
-import research, knowledge, constellation, check_public, frontier, observatory
+import research, knowledge, constellation, check_public, frontier, observatory, federated
 ROOT=Path(__file__).resolve().parents[1]; SITE=ROOT/'site'; DIST=ROOT/'dist'; OWNER='teamprotofelix'; BASE='https://github.com/teamprotofelix/teamprotofelix.github.io/blob/main/'
 def e(x):return escape(str(x),quote=True)
 def load():
@@ -102,8 +102,10 @@ def build():
     evolution=observatory.load(d,rq,ev)
     shutil.copyfile(ROOT/'data/evolution.json',DIST/'assets/evolution.json')
     search=frontier.search_indexes(d,rd,knowledge.read('resources.json'),knowledge.read('evidence.json'),translations)
+    graph=constellation.validate(d,rd,rq,ev)
     for lang,path in frontier.LANGS.items():
-        (DIST/path).write_text(observatory.render_page(frontier.render(html,lang,translations,search),lang,evolution,ev),encoding='utf-8')
+        page=observatory.render_page(frontier.render(html,lang,translations,search),lang,evolution,ev)
+        (DIST/path).write_text(federated.render_page(page,lang,d,graph,evolution,ev,resources(),translations,rd,rq,knowledge.read('resources.json')),encoding='utf-8')
     shutil.copyfile(SITE/'404.html',DIST/'404.html')
     (DIST/'.nojekyll').touch();(DIST/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: https://teamprotofelix.github.io/sitemap.xml\n');(DIST/'sitemap.xml').write_text(frontier.sitemap(),encoding='utf-8')
     for name in ('catalog.json','domains.json','questions.json','resources.json','evidence.json'): shutil.copyfile(ROOT/'data'/name,DIST/name)

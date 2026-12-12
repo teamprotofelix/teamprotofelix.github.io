@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.0.0 · Federated Research Headquarters (PR candidate) · 2026-12-12
+
+- Add deterministic multilingual explorer, HQ overview, registered federation paths and research record timeline.
+- Preserve approved public records; add a private draft-only v2 template.
+- Extend CI syntax coverage and create a direct-upload review artifact. Production approval remains pending.
+
 ## v0.7.0 · Evolution Observatory (PR candidate) · 2026-12-11
 
 - Add three reviewed documentary research paths with six phases and explicit proposed/documented/limitation states.

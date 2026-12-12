@@ -26,4 +26,4 @@ class ObservatoryIntegration(unittest.TestCase):
             self.assertIn('evolution',p.refs);self.assertTrue(set(p.refs)<=set(p.ids))
             self.assertEqual(html.count('data-evo-status='),sum(len(t['stages']) for t in self.data['tracks'])+len(self.data['events']))
     def test_version_and_catalog_counts(self):
-        self.assertEqual(self.c['version'],'0.7.0');self.assertEqual(len(self.c['projects']),50);self.assertEqual(sum(p['featured'] for p in self.c['projects']),12)
+        self.assertEqual(self.c['version'],'1.0.0');self.assertEqual(len(self.c['projects']),50);self.assertEqual(sum(p['featured'] for p in self.c['projects']),12)
